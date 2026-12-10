@@ -4,7 +4,7 @@
 
 marca:
   nome: "Best Picks For You"
-  arroba: "@bestpicksforyou"     # troque se o @ do Instagram for outro
+  arroba: "@bestpicksforyou__"
   # Cores em hexadecimal. Troque pelas cores da sua marca.
   cor_fundo: "#0B0B0B"      # preto do logo
   cor_card: "#FFFFFF"       # cartão onde fica a foto do produto

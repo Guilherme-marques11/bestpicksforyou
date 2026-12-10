@@ -1,11 +1,12 @@
 name: Postar ofertas do dia
 
 on:
-  schedule:
+  # schedule:
     # Horário em UTC. 0:07 UTC = 7:07 PM em Nova York no inverno (8:07 PM no horário de verão)
     # e 9:07 PM em Brasília. Para postar mais vezes, adicione linhas.
     # Ex.: "7 17 * * *" = 12:07 PM em Nova York (inverno).
-    - cron: "7 0 * * *"
+    # PAUSADO até terminar a configuração. Para ligar, apague o "#" da linha abaixo.
+    # - cron: "7 0 * * *"
   workflow_dispatch:
     inputs:
       modo_teste:

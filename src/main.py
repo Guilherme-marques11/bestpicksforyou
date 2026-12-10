@@ -1,0 +1,124 @@
+"""Robô de posts da bestpicksforyou.
+
+Uso:
+  python -m src.main preparar   # escolhe ofertas, gera imagens, legendas e site
+  python -m src.main publicar   # publica o post preparado no Instagram e no Facebook
+
+Com MODO_TESTE=1, "publicar" só mostra o que seria postado.
+"""
+from __future__ import annotations
+
+import os
+import sys
+
+from .comum import ARQ_PENDENTE, DOCS, agora, carregar_config, ler_json, salvar_json
+from .imagens import gerar_carrossel
+from .legendas import gancho, legenda_facebook, legenda_instagram
+from .meta import ErroMeta, Meta, esperar_urls_publicas
+from .ofertas import carregar_estado, escolher_ofertas, marcar_postadas, salvar_estado
+from .site import gerar_site, limpar_imagens_antigas
+
+
+def modo_teste() -> bool:
+    return os.environ.get("MODO_TESTE", "").lower() in ("1", "true", "sim")
+
+
+def preparar() -> bool:
+    cfg = carregar_config()
+    estado = carregar_estado()
+    ofertas = escolher_ofertas(cfg, estado)
+    if not ofertas:
+        print("Nenhuma oferta nova na planilha. Nada para postar hoje.")
+        gerar_site(cfg, estado, [])
+        salvar_estado(estado)
+        ARQ_PENDENTE.unlink(missing_ok=True)
+        return False
+
+    quando = agora()
+    nome_pasta = quando.strftime("%Y-%m-%d-%H%M")
+    pasta = DOCS / "posts" / nome_pasta
+    arquivos = gerar_carrossel(cfg, ofertas, pasta, quando)
+    urls = [f"{cfg['site_url']}/posts/{nome_pasta}/{a.name}" for a in arquivos]
+
+    abertura = gancho(cfg, ofertas, quando.timetuple().tm_yday)
+    pendente = {
+        "criado_em": quando.isoformat(),
+        "imagens": urls,
+        "arquivos": [str(a.relative_to(DOCS.parent)) for a in arquivos],
+        "links": [o["link"] for o in ofertas],
+        "numeros": [o["numero"] for o in ofertas],
+        "legenda_instagram": legenda_instagram(cfg, ofertas, abertura),
+        "legenda_facebook": legenda_facebook(cfg, ofertas, abertura),
+    }
+    salvar_estado(estado)
+    gerar_site(cfg, estado, pendente["numeros"])
+    limpar_imagens_antigas(cfg)
+    salvar_json(ARQ_PENDENTE, pendente)
+
+    print(f"Post preparado com {len(ofertas)} ofertas: {', '.join('#' + str(n) for n in pendente['numeros'])}")
+    print(f"Imagens em docs/posts/{nome_pasta}/")
+    print("\n----- LEGENDA INSTAGRAM -----\n" + pendente["legenda_instagram"])
+    print("\n----- LEGENDA FACEBOOK -----\n" + pendente["legenda_facebook"])
+    return True
+
+
+def publicar() -> int:
+    cfg = carregar_config()
+    pendente = ler_json(ARQ_PENDENTE, None)
+    if not pendente:
+        print("Nada preparado para publicar.")
+        return 0
+    if modo_teste():
+        print("MODO_TESTE ligado: nada foi publicado. Imagens:")
+        print("\n".join(pendente["imagens"]))
+        return 0
+
+    if "SEU-USUARIO" in cfg["site_url"]:
+        print("[ERRO] Configure o endereço do site (SITE_URL) antes de publicar.", file=sys.stderr)
+        return 1
+    esperar_urls_publicas(pendente["imagens"])
+    meta = Meta(cfg["publicar"]["graph_versao"])
+    falhas, sucesso = [], False
+
+    if cfg["publicar"].get("instagram"):
+        try:
+            pid = meta.instagram_carrossel(os.environ["IG_USER_ID"], pendente["imagens"], pendente["legenda_instagram"])
+            print(f"Instagram publicado: {pid}")
+            sucesso = True
+        except (ErroMeta, KeyError) as e:
+            falhas.append(f"Instagram: {e}")
+
+    if cfg["publicar"].get("facebook"):
+        try:
+            pid = meta.facebook_fotos(os.environ["FB_PAGE_ID"], pendente["imagens"], pendente["legenda_facebook"])
+            print(f"Facebook publicado: {pid}")
+            sucesso = True
+        except (ErroMeta, KeyError) as e:
+            falhas.append(f"Facebook: {e}")
+
+    if sucesso:
+        # se pelo menos uma rede publicou, as ofertas contam como postadas
+        estado = carregar_estado()
+        marcar_postadas(estado, pendente["links"])
+        salvar_estado(estado)
+        gerar_site(cfg, estado, [])
+        ARQ_PENDENTE.unlink(missing_ok=True)
+
+    for f in falhas:
+        print(f"[ERRO] {f}", file=sys.stderr)
+    return 1 if falhas else 0
+
+
+if __name__ == "__main__":
+    comando = sys.argv[1] if len(sys.argv) > 1 else ""
+    if comando == "preparar":
+        tem_post = preparar()
+        saida = os.environ.get("GITHUB_OUTPUT")
+        if saida:
+            with open(saida, "a") as f:
+                f.write(f"tem_post={'true' if tem_post else 'false'}\n")
+    elif comando == "publicar":
+        sys.exit(publicar())
+    else:
+        print(__doc__)
+        sys.exit(2)

@@ -1,0 +1,50 @@
+# ============================================================
+#  Configuração do robô de posts da bestpicksforyou
+# ============================================================
+
+marca:
+  nome: "Best Picks For You"
+  arroba: "@bestpicksforyou"     # troque se o @ do Instagram for outro
+  # Cores em hexadecimal. Troque pelas cores da sua marca.
+  cor_fundo: "#0B0B0B"      # preto do logo
+  cor_card: "#FFFFFF"       # cartão onde fica a foto do produto
+  cor_destaque: "#FF5A14"   # laranja da chama: preço, selos, número da oferta
+  cor_texto: "#FFFFFF"
+  cor_texto_suave: "#A3A3A3"
+
+# Endereço público do site (GitHub Pages ou seu domínio).
+# Pode ser sobrescrito pelo secret/variável SITE_URL no GitHub.
+# Ex.: "https://seuusuario.github.io/bestpicks" ou "https://bestpicksforyou.com"
+site_url: "https://go.bestpicksforyou.com"
+
+ofertas:
+  # Sua tag de Associado da Amazon. Se um link amazon.com da planilha vier sem
+  # tag (ou com outra), o robô coloca esta automaticamente.
+  amazon_tag: "downsview03-20"
+  # De onde ler as ofertas. Se a variável OFERTAS_CSV_URL estiver definida
+  # (link de planilha do Google publicada como CSV), ela tem prioridade.
+  arquivo_csv: "ofertas.csv"
+  por_post: 5               # quantas ofertas entram em cada carrossel (1 a 8)
+  exigir_aprovacao: false   # true = só posta linhas com "sim" na coluna aprovado
+  repetir_apos_dias: 30     # a mesma oferta (mesmo link) pode voltar depois de X dias
+
+site:
+  dias_na_vitrine: 30       # quantos dias uma oferta fica listada na página da bio
+  apagar_imagens_apos_dias: 14
+
+legenda:
+  usar_claude: true         # só funciona se o secret ANTHROPIC_API_KEY existir
+  modelo: "claude-haiku-5-5"
+  hashtags:
+    - "#deals"
+    - "#amazondeals"
+    - "#amazonfinds"
+    - "#sale"
+    - "#bestpicksforyou"
+  # Frase obrigatória do Programa de Associados da Amazon + aviso de anúncio (FTC)
+  aviso_publi: "#ad As an Amazon Associate I earn from qualifying purchases."
+
+publicar:
+  instagram: true
+  facebook: true
+  graph_versao: "v24.0"

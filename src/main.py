@@ -15,8 +15,8 @@ from .comum import ARQ_PENDENTE, DOCS, agora, carregar_config, ler_json, salvar_
 from .imagens import gerar_carrossel
 from .legendas import gancho, legenda_facebook, legenda_instagram
 from .meta import ErroMeta, Meta, esperar_urls_publicas
-from .ofertas import carregar_estado, escolher_ofertas, marcar_postadas, salvar_estado
-from .site import gerar_site, limpar_imagens_antigas
+from .ofertas import carregar_estado, chave, escolher_ofertas, marcar_postadas, salvar_estado
+from .site import gerar_pagina_hoje, gerar_site, limpar_imagens_antigas
 
 
 def modo_teste() -> bool:
@@ -28,7 +28,7 @@ def preparar() -> bool:
     estado = carregar_estado()
     ofertas = escolher_ofertas(cfg, estado)
     if not ofertas:
-        print("Nenhuma oferta nova na planilha. Nada para postar hoje.")
+        print("Nenhuma oferta nova encontrada. Nada para postar hoje.")
         gerar_site(cfg, estado, [])
         salvar_estado(estado)
         ARQ_PENDENTE.unlink(missing_ok=True)
@@ -45,7 +45,7 @@ def preparar() -> bool:
         "criado_em": quando.isoformat(),
         "imagens": urls,
         "arquivos": [str(a.relative_to(DOCS.parent)) for a in arquivos],
-        "links": [o["link"] for o in ofertas],
+        "chaves": [chave(o) for o in ofertas],
         "numeros": [o["numero"] for o in ofertas],
         "legenda_instagram": legenda_instagram(cfg, ofertas, abertura),
         "legenda_facebook": legenda_facebook(cfg, ofertas, abertura),
@@ -54,6 +54,7 @@ def preparar() -> bool:
     gerar_site(cfg, estado, pendente["numeros"])
     limpar_imagens_antigas(cfg)
     salvar_json(ARQ_PENDENTE, pendente)
+    gerar_pagina_hoje(cfg, pendente)
 
     print(f"Post preparado com {len(ofertas)} ofertas: {', '.join('#' + str(n) for n in pendente['numeros'])}")
     print(f"Imagens em docs/posts/{nome_pasta}/")
@@ -76,6 +77,14 @@ def publicar() -> int:
     if "SEU-USUARIO" in cfg["site_url"]:
         print("[ERRO] Configure o endereço do site (SITE_URL) antes de publicar.", file=sys.stderr)
         return 1
+    if not os.environ.get("META_PAGE_TOKEN"):
+        # modo semiautomático: o post fica pronto em /hoje para postar à mão
+        print(f"Sem token da Meta: modo manual. Post pronto em {cfg['site_url']}/hoje/")
+        estado = carregar_estado()
+        marcar_postadas(estado, pendente["chaves"])
+        salvar_estado(estado)
+        ARQ_PENDENTE.unlink(missing_ok=True)
+        return 0
     esperar_urls_publicas(pendente["imagens"])
     meta = Meta(cfg["publicar"]["graph_versao"])
     falhas, sucesso = [], False
@@ -99,7 +108,7 @@ def publicar() -> int:
     if sucesso:
         # se pelo menos uma rede publicou, as ofertas contam como postadas
         estado = carregar_estado()
-        marcar_postadas(estado, pendente["links"])
+        marcar_postadas(estado, pendente["chaves"])
         salvar_estado(estado)
         gerar_site(cfg, estado, [])
         ARQ_PENDENTE.unlink(missing_ok=True)

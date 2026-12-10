@@ -156,7 +156,7 @@ class Slides:
         self._marca(d)
 
         # cartão com a foto
-        cx0, cy0, cx1, cy1 = MARGEM, 150, W - MARGEM, 760
+        cx0, cy0, cx1, cy1 = MARGEM, 150, W - MARGEM, 720
         d.rounded_rectangle([cx0, cy0, cx1, cy1], radius=40, fill=self.card)
         if o.get("_img") is not None:
             t = caber(o["_img"], cx1 - cx0 - 80, cy1 - cy0 - 80)
@@ -178,7 +178,7 @@ class Slides:
             d.text((cx - tw / 2, cy - 40), txt, font=f, fill=self.fundo)
 
         # loja + nome
-        y = 790
+        y = 752
         if o.get("loja"):
             d.text((MARGEM, y), o["loja"].upper(), font=fonte("Bold", 28), fill=self.suave)
             y += 44
@@ -203,8 +203,12 @@ class Slides:
         d.text((MARGEM + d.textlength("now ", font=f_now), y - 40), moeda(o["preco_por"]), font=f_por, fill=self.dest)
         y += 110
 
+        x = MARGEM
+        if o.get("oferta_relampago"):
+            w, _ = pill(d, x, y, "LIMITED-TIME DEAL", fonte("Bold", 34), self.dest, self.fundo, pad_y=12)
+            x += w + 16
         if o.get("cupom"):
-            pill(d, MARGEM, y, f"CODE: {o['cupom']}", fonte("Bold", 34), self.texto, self.fundo, pad_y=12)
+            pill(d, x, y, f"CODE: {o['cupom']}", fonte("Bold", 34), self.texto, self.fundo, pad_y=12)
 
         # rodapé com link curto
         d.line([MARGEM, H - 150, W - MARGEM, H - 150], fill=(*self.suave,), width=2)

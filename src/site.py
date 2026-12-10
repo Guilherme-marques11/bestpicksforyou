@@ -173,3 +173,33 @@ function ir(e){{e.preventDefault();const n=document.getElementById('n').value.tr
 </script>
 </body></html>
 """
+
+
+def gerar_pagina_hoje(cfg: dict, pendente: dict) -> None:
+    """Página privada (não listada) com o post do dia pronto para postar à mão:
+    go.bestpicksforyou.com/hoje"""
+    m = cfg["marca"]
+    imgs = "".join(
+        f'<a href="../{html.escape(a.removeprefix("docs/"))}" download><img src="../{html.escape(a.removeprefix("docs/"))}" alt="slide {i}"></a>'
+        for i, a in enumerate(pendente["arquivos"], 1))
+    pagina = f"""<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Post de hoje</title>
+<style>body{{margin:0;background:{m['cor_fundo']};color:#fff;font-family:system-ui,sans-serif;padding:16px;max-width:640px;margin:auto}}
+h1{{font-size:22px}} h2{{font-size:16px;margin:24px 0 8px;color:{m['cor_destaque']}}}
+.imgs{{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}} .imgs img{{width:100%;border-radius:8px}}
+textarea{{width:100%;height:220px;border-radius:10px;padding:10px;font:14px system-ui;box-sizing:border-box}}
+button{{background:{m['cor_destaque']};color:#000;border:0;border-radius:999px;padding:10px 18px;font-weight:700;margin-top:8px}}
+p{{color:#aaa;font-size:13px}}</style></head><body>
+<h1>Post de hoje ({len(pendente['arquivos'])} imagens)</h1>
+<p>Toque e segure cada imagem para salvar, na ordem. Depois copie a legenda.</p>
+<div class="imgs">{imgs}</div>
+<h2>Legenda Instagram</h2><textarea id="ig">{html.escape(pendente['legenda_instagram'])}</textarea>
+<button onclick="cp('ig',this)">Copiar legenda do Instagram</button>
+<h2>Legenda Facebook</h2><textarea id="fb">{html.escape(pendente['legenda_facebook'])}</textarea>
+<button onclick="cp('fb',this)">Copiar legenda do Facebook</button>
+<script>function cp(id,b){{navigator.clipboard.writeText(document.getElementById(id).value).then(()=>{{b.textContent='Copiado!'}})}}</script>
+</body></html>"""
+    pasta = DOCS / "hoje"
+    pasta.mkdir(parents=True, exist_ok=True)
+    (pasta / "index.html").write_text(pagina, encoding="utf-8")

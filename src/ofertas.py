@@ -78,35 +78,64 @@ def salvar_estado(estado: dict) -> None:
     salvar_json(ARQ_OFERTAS, estado)
 
 
-def escolher_ofertas(cfg: dict, estado: dict) -> list[dict]:
-    """Pega as primeiras ofertas da planilha que não foram postadas recentemente
-    e dá um número fixo a cada uma (o mesmo link sempre mantém o mesmo número)."""
-    limite = max(1, min(8, int(cfg["ofertas"]["por_post"])))
+def chave(o: dict) -> str:
+    """Identidade da oferta: o ASIN quando vem da Amazon, senão o link."""
+    return o.get("asin") or o["link"]
+
+
+def _usadas_recentemente(cfg: dict, estado: dict) -> set[str]:
     repetir = timedelta(days=int(cfg["ofertas"]["repetir_apos_dias"]))
     hoje = agora()
+    return {k for k, r in estado["ofertas"].items()
+            if r.get("postado_em") and hoje - datetime.fromisoformat(r["postado_em"]) < repetir}
+
+
+def candidatas(cfg: dict, estado: dict) -> list[dict]:
+    fonte = cfg["ofertas"].get("fonte", "planilha")
+    usadas = _usadas_recentemente(cfg, estado)
+    lista: list[dict] = []
+    if fonte in ("planilha", "ambos"):
+        try:
+            lista += ler_planilha(cfg)
+        except Exception as e:
+            if fonte == "planilha":
+                raise
+            print(f"[aviso] não consegui ler a planilha: {e}")
+    if fonte in ("amazon", "ambos"):
+        from . import amazon
+        if amazon.disponivel():
+            lista += amazon.buscar_ofertas(cfg, agora().timetuple().tm_yday, usadas)
+        else:
+            print("[aviso] fonte Amazon ligada, mas faltam AMAZON_CLIENT_ID / AMAZON_CLIENT_SECRET")
+    return [o for o in lista if chave(o) not in usadas]
+
+
+def escolher_ofertas(cfg: dict, estado: dict) -> list[dict]:
+    """Escolhe as ofertas do post e dá um número fixo a cada uma
+    (o mesmo produto sempre mantém o mesmo número)."""
+    limite = max(1, min(8, int(cfg["ofertas"]["por_post"])))
+    hoje = agora()
     escolhidas = []
-    for o in ler_planilha(cfg):
-        reg = estado["ofertas"].get(o["link"])
-        if reg and reg.get("postado_em"):
-            if hoje - datetime.fromisoformat(reg["postado_em"]) < repetir:
-                continue
-        if any(e["link"] == o["link"] for e in escolhidas):
+    for o in candidatas(cfg, estado):
+        k = chave(o)
+        if any(chave(e) == k for e in escolhidas):
             continue
+        reg = estado["ofertas"].get(k)
         if reg:
             numero = reg["numero"]
         else:
             numero = estado["proximo_numero"]
             estado["proximo_numero"] += 1
         o["numero"] = numero
-        estado["ofertas"][o["link"]] = {**(reg or {}), **o, "preparado_em": hoje.isoformat()}
+        estado["ofertas"][k] = {**(reg or {}), **o, "preparado_em": hoje.isoformat()}
         escolhidas.append(o)
         if len(escolhidas) >= limite:
             break
     return escolhidas
 
 
-def marcar_postadas(estado: dict, links: list[str]) -> None:
+def marcar_postadas(estado: dict, chaves: list[str]) -> None:
     quando = agora().isoformat()
-    for link in links:
-        if link in estado["ofertas"]:
-            estado["ofertas"][link]["postado_em"] = quando
+    for k in chaves:
+        if k in estado["ofertas"]:
+            estado["ofertas"][k]["postado_em"] = quando

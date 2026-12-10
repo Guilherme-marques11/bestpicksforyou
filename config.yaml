@@ -18,6 +18,11 @@ marca:
 site_url: "https://go.bestpicksforyou.com"
 
 ofertas:
+  # De onde vêm as ofertas:
+  #   amazon   = busca sozinho na Creators API (precisa dos secrets da Amazon)
+  #   planilha = só o que você colocar no ofertas.csv / Google Sheets
+  #   ambos    = primeiro as da planilha (suas escolhas), depois completa com a Amazon
+  fonte: "ambos"
   # Sua tag de Associado da Amazon. Se um link amazon.com da planilha vier sem
   # tag (ou com outra), o robô coloca esta automaticamente.
   amazon_tag: "downsview03-20"
@@ -27,6 +32,33 @@ ofertas:
   por_post: 5               # quantas ofertas entram em cada carrossel (1 a 8)
   exigir_aprovacao: false   # true = só posta linhas com "sim" na coluna aprovado
   repetir_apos_dias: 30     # a mesma oferta (mesmo link) pode voltar depois de X dias
+
+amazon:
+  marketplace: "www.amazon.com"
+  desconto_minimo: 25       # só ofertas com pelo menos X% de desconto
+  nota_minima: 4            # só produtos com avaliação 4 estrelas ou mais
+  so_prime: false
+  buscas_por_dia: 4         # quantas buscas abaixo ele roda por dia (alterna todo dia)
+  # Categorias (searchIndex) válidas nos EUA: All, Electronics, HomeAndKitchen,
+  # Beauty, ToysAndGames, SportsAndOutdoors, ToolsAndHomeImprovement,
+  # OfficeProducts, VideoGames, PetSupplies, Automotive, Fashion, Baby...
+  buscas:
+    - { palavras: "wireless earbuds", categoria: "Electronics" }
+    - { palavras: "air fryer", categoria: "HomeAndKitchen" }
+    - { palavras: "smart watch", categoria: "Electronics" }
+    - { palavras: "skincare", categoria: "Beauty" }
+    - { palavras: "kitchen gadgets", categoria: "HomeAndKitchen" }
+    - { palavras: "bluetooth speaker", categoria: "Electronics" }
+    - { palavras: "water bottle", categoria: "SportsAndOutdoors" }
+    - { palavras: "phone accessories", categoria: "Electronics" }
+    - { palavras: "home organization", categoria: "HomeAndKitchen" }
+    - { palavras: "toys", categoria: "ToysAndGames" }
+    - { palavras: "power tools", categoria: "ToolsAndHomeImprovement" }
+    - { palavras: "hair care", categoria: "Beauty" }
+    - { palavras: "gaming accessories", categoria: "VideoGames" }
+    - { palavras: "dog supplies", categoria: "PetSupplies" }
+    - { palavras: "fitness equipment", categoria: "SportsAndOutdoors" }
+    - { palavras: "office supplies", categoria: "OfficeProducts" }
 
 site:
   dias_na_vitrine: 30       # quantos dias uma oferta fica listada na página da bio

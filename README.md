@@ -16,9 +16,29 @@ ofertas.csv / Google Sheets ─► src/main.py preparar ─► docs/ (GitHub Pag
 
 ---
 
-## O que você faz no dia a dia
+## Ofertas automáticas da Amazon (Creators API)
 
-Preencher a planilha. Uma linha por oferta:
+Com `fonte: "ambos"` no `config.yaml` (padrão), o robô busca sozinho na Amazon as ofertas com
+maior desconto (mínimo 25%, nota 4+), alternando entre as categorias da lista `amazon.buscas`.
+Preço, foto e link vêm direto da Amazon, já com a tag `downsview03-20`.
+
+Configure uma vez, no GitHub: **Settings > Secrets and variables > Actions > New repository secret**
+- `AMAZON_CLIENT_ID`: o *Credential ID* (Associates Central > Tools > Creators API)
+- `AMAZON_CLIENT_SECRET`: o *Secret*
+
+Se a versão da credencial não for 3.1, crie em **Variables** a variável `AMAZON_CREDENTIAL_VERSION` (ex.: `3.2`).
+
+> A Amazon só libera a busca pela API para contas com pelo menos 10 vendas qualificadas nos últimos 30 dias.
+> Se cair abaixo disso, o robô avisa no log e você pode usar a planilha enquanto isso.
+
+## Sem a Meta configurada (modo manual)
+
+Enquanto os secrets da Meta não existirem, o robô prepara tudo e deixa o post do dia em
+**go.bestpicksforyou.com/hoje**: as imagens na ordem, mais as legendas com botão de copiar.
+
+## Planilha (opcional)
+
+Se quiser escolher uma oferta específica, coloque na planilha: ela entra **antes** das ofertas automáticas. Uma linha por oferta:
 
 | coluna | exemplo | obrigatório |
 |---|---|---|

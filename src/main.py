@@ -14,7 +14,7 @@ import sys
 from .comum import ARQ_PENDENTE, DOCS, agora, carregar_config, ler_json, salvar_json
 from .imagens import gerar_carrossel
 from .legendas import gancho, legenda_facebook, legenda_instagram
-from .meta import ErroMeta, Meta, esperar_urls_publicas
+from .meta import ErroMeta, Meta, enviar_para_make, esperar_urls_publicas
 from .ofertas import carregar_estado, chave, escolher_ofertas, marcar_postadas, salvar_estado
 from .site import gerar_pagina_hoje, gerar_site, limpar_imagens_antigas
 
@@ -77,6 +77,24 @@ def publicar() -> int:
     if "SEU-USUARIO" in cfg["site_url"]:
         print("[ERRO] Configure o endereço do site (SITE_URL) antes de publicar.", file=sys.stderr)
         return 1
+    webhook = os.environ.get("MAKE_WEBHOOK_URL", "").strip()
+    if webhook and not os.environ.get("META_PAGE_TOKEN"):
+        if "SEU-USUARIO" in cfg["site_url"]:
+            print("[ERRO] Configure o endereço do site (SITE_URL) antes de publicar.", file=sys.stderr)
+            return 1
+        esperar_urls_publicas(pendente["imagens"])
+        try:
+            enviar_para_make(webhook, pendente)
+        except ErroMeta as e:
+            print(f"[ERRO] {e}", file=sys.stderr)
+            return 1
+        print("Post enviado para a Make, que publica no Instagram e no Facebook.")
+        estado = carregar_estado()
+        marcar_postadas(estado, pendente["chaves"])
+        salvar_estado(estado)
+        gerar_site(cfg, estado, [])
+        ARQ_PENDENTE.unlink(missing_ok=True)
+        return 0
     if not os.environ.get("META_PAGE_TOKEN"):
         # modo semiautomático: o post fica pronto em /hoje para postar à mão
         print(f"Sem token da Meta: modo manual. Post pronto em {cfg['site_url']}/hoje/")

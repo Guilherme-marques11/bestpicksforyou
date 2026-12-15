@@ -31,6 +31,19 @@ Se a versão da credencial não for 3.1, crie em **Variables** a variável `AMAZ
 > A Amazon só libera a busca pela API para contas com pelo menos 10 vendas qualificadas nos últimos 30 dias.
 > Se cair abaixo disso, o robô avisa no log e você pode usar a planilha enquanto isso.
 
+## Publicar pela Make.com (sem conta de desenvolvedor da Meta)
+
+Se a verificação de desenvolvedor da Meta não funcionar, o robô manda o post pronto para um
+cenário da Make.com, que publica com o app dela. Basta criar o secret `MAKE_WEBHOOK_URL`
+com o endereço do webhook do cenário (os secrets da Meta ficam sem preencher).
+
+Cenário na Make: **Webhooks > Custom webhook** → **Router** com duas saídas:
+- **Instagram for Business > Create a carousel post**: Files = `ig_files`, Caption = `legenda_instagram`
+- **Facebook Pages > Create a post with photos**: Photos = `fb_photos`, Message = `legenda_facebook`
+
+Para a Make aprender os campos: clique em *Redetermine data structure* no webhook e rode
+`python scripts/ensinar_make.py URL_DO_WEBHOOK`.
+
 ## Sem a Meta configurada (modo manual)
 
 Enquanto os secrets da Meta não existirem, o robô prepara tudo e deixa o post do dia em

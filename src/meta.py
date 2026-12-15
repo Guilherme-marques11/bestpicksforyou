@@ -93,3 +93,22 @@ def esperar_urls_publicas(urls: list[str], limite_s: int = 600) -> None:
             time.sleep(10)
     if faltando:
         raise ErroMeta(f"imagens ainda não estão públicas: {faltando[:2]}…")
+
+
+def enviar_para_make(webhook: str, pendente: dict) -> None:
+    """Plano B sem conta de desenvolvedor: manda o post pronto para um cenário
+    da Make.com, que publica no Instagram e no Facebook com o app dela."""
+    corpo = {
+        "imagens": pendente["imagens"],
+        # formato pronto para o módulo "Create a carousel post" do Instagram
+        "ig_files": [{"media_type": "IMAGE", "image_url": u} for u in pendente["imagens"]],
+        # formato pronto para o módulo "Create a post with photos" do Facebook
+        "fb_photos": [{"url": u} for u in pendente["imagens"]],
+        "legenda_instagram": pendente["legenda_instagram"],
+        "legenda_facebook": pendente["legenda_facebook"],
+        "numeros": pendente["numeros"],
+        "criado_em": pendente["criado_em"],
+    }
+    r = requests.post(webhook, json=corpo, timeout=60)
+    if r.status_code >= 400:
+        raise ErroMeta(f"Make recusou o envio ({r.status_code}): {r.text[:300]}")

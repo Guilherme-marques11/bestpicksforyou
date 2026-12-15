@@ -17,7 +17,7 @@ imgs = [f"https://go.bestpicksforyou.com/posts/exemplo/{i:02d}.jpg" for i in ran
 corpo = {
     "imagens": imgs,
     "ig_files": [{"media_type": "IMAGE", "image_url": u} for u in imgs],
-    "fb_photos": [{"url": u} for u in imgs],
+    "fb_photos": [{"type": "url", "url": u} for u in imgs],
     "legenda_instagram": "Exemplo de legenda do Instagram",
     "legenda_facebook": "Exemplo de legenda do Facebook",
     "numeros": [1],

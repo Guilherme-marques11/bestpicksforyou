@@ -103,7 +103,7 @@ def enviar_para_make(webhook: str, pendente: dict) -> None:
         # formato pronto para o módulo "Create a carousel post" do Instagram
         "ig_files": [{"media_type": "IMAGE", "image_url": u} for u in pendente["imagens"]],
         # formato pronto para o módulo "Create a post with photos" do Facebook
-        "fb_photos": [{"url": u} for u in pendente["imagens"]],
+        "fb_photos": [{"type": "url", "url": u} for u in pendente["imagens"]],
         "legenda_instagram": pendente["legenda_instagram"],
         "legenda_facebook": pendente["legenda_facebook"],
         "numeros": pendente["numeros"],

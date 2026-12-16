@@ -30,10 +30,14 @@ def titulo_curto(t: str, limite: int = 70) -> str:
     return t
 
 
-def para_oferta(it: dict) -> dict | None:
+def para_oferta(it: dict, tag: str = "") -> dict | None:
     por = ler_preco(it.get("price"))
     de = ler_preco(it.get("original_price"))
     link = it.get("amazon_link") or ""
+    if link and tag and (it.get("marketplace") or "us") == "us":
+        # o AmazonOfferCode é seu: garante a sua tag em todo link (também nos de /promocode/)
+        from .ofertas import com_tag_amazon
+        link = com_tag_amazon(link, tag)
     titulo = it.get("title") or ""
     if not (por and link and titulo) or not it.get("is_active", True):
         return None
@@ -85,7 +89,7 @@ def buscar_ofertas(cfg: dict, ja_usados: set[str]) -> list[dict]:
     nomes: set[str] = set()
     saida = []
     for it in dados.get("data") or []:
-        o = para_oferta(it)
+        o = para_oferta(it, cfg["ofertas"].get("amazon_tag", ""))
         if not o or o["desconto"] < minimo:
             continue
         if o["asin"] in ja_usados or o["link"] in ja_usados or o["produto"].lower() in nomes:

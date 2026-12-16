@@ -23,8 +23,8 @@ Com `fonte: "amazonoffercode"`, o robô faz 1 chamada por dia na API do amazonof
 no máximo 2 por categoria, e mostra cupom e data de término quando houver.
 Secret necessário: `AOC_API_KEY`.
 
-> No plano grátis da API, o link (`amazon_link`) vem com o ID de Associado do AmazonOfferCode.
-> Nos planos pagos, vem com o ID salvo na sua chave (cadastre `downsview03-20`).
+> O AmazonOfferCode é do próprio dono da página, então o robô garante a tag `downsview03-20`
+> em todo link vindo da API (inclusive os de `/promocode/`).
 
 ## Ofertas automáticas da Amazon (Creators API)
 

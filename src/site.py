@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+import os
 import json
 import shutil
 from datetime import datetime, timedelta
@@ -95,8 +96,10 @@ def gerar_site(cfg: dict, estado: dict, numeros_novos: list[int]) -> None:
 
     # vitrine: ofertas recentes, mais novas primeiro
     corte = agora() - timedelta(days=int(cfg["site"]["dias_na_vitrine"]))
+    teste = os.environ.get("MODO_TESTE") == "1"
     recentes = [o for o in estado["ofertas"].values()
-                if datetime.fromisoformat(o.get("postado_em") or o["preparado_em"]) >= corte]
+                if datetime.fromisoformat(o.get("postado_em") or o["preparado_em"]) >= corte
+                and not (teste and not o.get("postado_em"))]  # no teste, site só com o que já foi postado
     recentes.sort(key=lambda o: o["numero"])  # dentro do mesmo post: #1, #2, #3…
     recentes.sort(key=lambda o: (o.get("postado_em") or o["preparado_em"])[:16], reverse=True)
     cards = "".join(_card(o, set(numeros_novos)) for o in recentes) or "<p>No deals right now. Check back soon!</p>"
@@ -118,7 +121,8 @@ def gerar_site(cfg: dict, estado: dict, numeros_novos: list[int]) -> None:
             "postado_em": o.get("postado_em") or o["preparado_em"],
         } for o in recentes],
         # todos os números que já existiram, para /d/<n> funcionar mesmo depois que sair da vitrine
-        "links": {str(o["numero"]): o["link"] for o in estado["ofertas"].values()},
+        "links": {str(o["numero"]): o["link"] for o in estado["ofertas"].values()
+                  if not (teste and not o.get("postado_em"))},
     }
     (DOCS / "ofertas.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
 

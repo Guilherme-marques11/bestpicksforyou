@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-16T12:08:10.950450-05:00",
+ "atualizado_em": "2026-12-16T17:42:07.447820-05:00",
  "ofertas": [
+  {
+   "numero": 6,
+   "produto": "Smart Watch for Men Women with Flashlight/2 Straps/Heart Rate/Sleep…",
+   "preco_de": 149.95,
+   "preco_por": 29.99,
+   "desconto": 80,
+   "cupom": null,
+   "termina_em": "2026-12-29T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41nhIfDWfAL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0HNJBNVYR?tag=downsview03-20",
+   "postado_em": "2026-12-16T17:42:03.926528-05:00"
+  },
+  {
+   "numero": 7,
+   "produto": "Military Smart Watch for Men with 100 Days Battery/Flashlight/Compass",
+   "preco_de": 199.95,
+   "preco_por": 39.99,
+   "desconto": 80,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51RRI8AHXOL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0HNJR9FKK?tag=downsview03-20",
+   "postado_em": "2026-12-16T17:42:03.926528-05:00"
+  },
+  {
+   "numero": 8,
+   "produto": "Calvin Klein Women's Reyna Triple Compartment Handbag",
+   "preco_de": 168.0,
+   "preco_por": 48.34,
+   "desconto": 71,
+   "cupom": null,
+   "termina_em": "2027-01-01T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41kJ4vp3tBL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0B5FHNQMX?tag=downsview03-20",
+   "postado_em": "2026-12-16T17:42:03.926528-05:00"
+  },
+  {
+   "numero": 9,
+   "produto": "Metaphor: ReFantazio Launch Edition",
+   "preco_de": 69.99,
+   "preco_por": 19.99,
+   "desconto": 71,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51BRo4KmfjL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0D2FY9H73?tag=downsview03-20",
+   "postado_em": "2026-12-16T17:42:03.926528-05:00"
+  },
+  {
+   "numero": 10,
+   "produto": "Levi's® Washed Cotton Four-Pocket Shortie with Zip Out Fleece Hood…",
+   "preco_de": 200.0,
+   "preco_por": 61.0,
+   "desconto": 70,
+   "cupom": null,
+   "termina_em": "2027-01-01T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41vSQdIfnHL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00JB8Q056?tag=downsview03-20",
+   "postado_em": "2026-12-16T17:42:03.926528-05:00"
+  },
   {
    "numero": 1,
    "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -72,6 +137,11 @@
   "2": "https://www.amazon.com/dp/B0HLFB7KHB?tag=downsview03-20",
   "3": "https://www.amazon.com/dp/B0GM2K6W11?tag=downsview03-20",
   "4": "https://www.amazon.com/dp/B0CGFCC193?tag=downsview03-20",
-  "5": "https://www.amazon.com/dp/B00TRLVKW0?tag=downsview03-20"
+  "5": "https://www.amazon.com/dp/B00TRLVKW0?tag=downsview03-20",
+  "6": "https://www.amazon.com/dp/B0HNJBNVYR?tag=downsview03-20",
+  "7": "https://www.amazon.com/dp/B0HNJR9FKK?tag=downsview03-20",
+  "8": "https://www.amazon.com/dp/B0B5FHNQMX?tag=downsview03-20",
+  "9": "https://www.amazon.com/dp/B0D2FY9H73?tag=downsview03-20",
+  "10": "https://www.amazon.com/dp/B00JB8Q056?tag=downsview03-20"
  }
 }

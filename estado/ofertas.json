@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 6,
+  "proximo_numero": 11,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -85,6 +85,86 @@
       "numero": 5,
       "preparado_em": "2026-12-16T11:49:18.720153-05:00",
       "postado_em": "2026-12-16T11:50:05.433273-05:00"
+    },
+    "B0HNJBNVYR": {
+      "produto": "Smart Watch for Men Women with Flashlight/2 Straps/Heart Rate/Sleep…",
+      "preco_de": 149.95,
+      "preco_por": 29.99,
+      "desconto": 80,
+      "link": "https://www.amazon.com/dp/B0HNJBNVYR?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/41nhIfDWfAL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0HNJBNVYR",
+      "categoria": "electronics",
+      "termina_em": "2026-12-29T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 6,
+      "preparado_em": "2026-12-16T17:42:03.926528-05:00"
+    },
+    "B0HNJR9FKK": {
+      "produto": "Military Smart Watch for Men with 100 Days Battery/Flashlight/Compass",
+      "preco_de": 199.95,
+      "preco_por": 39.99,
+      "desconto": 80,
+      "link": "https://www.amazon.com/dp/B0HNJR9FKK?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/51RRI8AHXOL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0HNJR9FKK",
+      "categoria": "electronics",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 7,
+      "preparado_em": "2026-12-16T17:42:03.926528-05:00"
+    },
+    "B0B5FHNQMX": {
+      "produto": "Calvin Klein Women's Reyna Triple Compartment Handbag",
+      "preco_de": 168.0,
+      "preco_por": 48.34,
+      "desconto": 71,
+      "link": "https://www.amazon.com/dp/B0B5FHNQMX?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/41kJ4vp3tBL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0B5FHNQMX",
+      "categoria": "clothing",
+      "termina_em": "2027-01-01T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 8,
+      "preparado_em": "2026-12-16T17:42:03.926528-05:00"
+    },
+    "B0D2FY9H73": {
+      "produto": "Metaphor: ReFantazio Launch Edition",
+      "preco_de": 69.99,
+      "preco_por": 19.99,
+      "desconto": 71,
+      "link": "https://www.amazon.com/dp/B0D2FY9H73?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/51BRo4KmfjL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0D2FY9H73",
+      "categoria": "video-games",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 9,
+      "preparado_em": "2026-12-16T17:42:03.926528-05:00"
+    },
+    "B00JB8Q056": {
+      "produto": "Levi's® Washed Cotton Four-Pocket Shortie with Zip Out Fleece Hood…",
+      "preco_de": 200.0,
+      "preco_por": 61.0,
+      "desconto": 70,
+      "link": "https://www.amazon.com/dp/B00JB8Q056?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/41vSQdIfnHL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B00JB8Q056",
+      "categoria": "clothing",
+      "termina_em": "2027-01-01T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 10,
+      "preparado_em": "2026-12-16T17:42:03.926528-05:00"
     }
   }
 }

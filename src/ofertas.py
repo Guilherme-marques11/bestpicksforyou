@@ -130,6 +130,12 @@ def escolher_ofertas(cfg: dict, estado: dict) -> list[dict]:
         k = chave(o)
         if any(chave(e) == k for e in escolhidas):
             continue
+        # só entra no post se a foto do produto abrir de verdade
+        from .imagens import carregar_imagem_produto
+        img = carregar_imagem_produto(o.get("imagem", ""))
+        if img is None:
+            print(f"[aviso] pulando oferta sem foto: {o['produto']}")
+            continue
         reg = estado["ofertas"].get(k)
         if reg:
             numero = reg["numero"]
@@ -138,6 +144,7 @@ def escolher_ofertas(cfg: dict, estado: dict) -> list[dict]:
             estado["proximo_numero"] += 1
         o["numero"] = numero
         estado["ofertas"][k] = {**(reg or {}), **o, "preparado_em": hoje.isoformat()}
+        o["_img"] = img  # reaproveitada no carrossel (não vai para o estado)
         escolhidas.append(o)
         if len(escolhidas) >= limite:
             break

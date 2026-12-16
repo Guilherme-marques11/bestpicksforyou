@@ -290,7 +290,8 @@ class Slides:
 def gerar_carrossel(cfg: dict, ofertas: list[dict], pasta: Path, quando) -> list[Path]:
     pasta.mkdir(parents=True, exist_ok=True)
     for o in ofertas:
-        o["_img"] = carregar_imagem_produto(o.get("imagem", ""))
+        if o.get("_img") is None:
+            o["_img"] = carregar_imagem_produto(o.get("imagem", ""))
     s = Slides(cfg)
     slides = [s.capa(ofertas, quando)] + [s.produto(o) for o in ofertas] + [s.final(ofertas)]
     arquivos = []

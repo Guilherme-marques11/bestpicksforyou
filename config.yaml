@@ -22,8 +22,8 @@ site_url: "https://guilherme-marques11.github.io/bestpicksforyou"   # trocar par
 #   vitrine: "https://bestpicksforyou.com/deals"
 #   oferta:  "https://bestpicksforyou.com/d"      (vira bestpicksforyou.com/d/23)
 links_publicos:
-  vitrine: ""
-  oferta: ""
+  vitrine: "https://bestpicksforyou.com/deals"
+  oferta: "https://bestpicksforyou.com/d"
 
 ofertas:
   # De onde vêm as ofertas:

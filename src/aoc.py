@@ -92,6 +92,8 @@ def buscar_ofertas(cfg: dict, ja_usados: set[str]) -> list[dict]:
     nomes: set[str] = set()
     saida = []
     for it in dados.get("data") or []:
+        if not it.get("brand") and not it.get("features"):
+            continue  # sem marca e sem características = livro/e-book
         texto = " ".join(str(it.get(k) or "") for k in ("title", "description", "category", "brand")).lower()
         if any(b in texto for b in bloqueadas):
             continue
@@ -104,8 +106,6 @@ def buscar_ofertas(cfg: dict, ja_usados: set[str]) -> list[dict]:
         if por_categoria.get(cat, 0) >= int(ac.get("max_por_categoria", 2)):
             continue  # post variado: no máximo 2 da mesma categoria
         por_categoria[cat] = por_categoria.get(cat, 0) + 1
-        print(f"  candidata: {o['produto'][:40]} | cat={it.get('category')} | marca={it.get('brand')} | "
-              f"desc={(it.get('description') or '')[:50]} | features={len(it.get('features') or [])}")
         nomes.add(o["produto"].lower())
         saida.append(o)
     print(f"AmazonOfferCode: {len(dados.get('data') or [])} ofertas recebidas, {len(saida)} aproveitáveis")

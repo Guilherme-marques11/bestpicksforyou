@@ -56,6 +56,16 @@ def gancho(cfg: dict, ofertas: list[dict], dia_do_ano: int) -> str:
     return GANCHOS_PADRAO[dia_do_ano % len(GANCHOS_PADRAO)]
 
 
+def _chamada(cfg: dict, curto: bool) -> list[str]:
+    texto = cfg["legenda"].get("chamada_extra", "")
+    link = cfg["legenda"].get("chamada_extra_link", "")
+    if not texto:
+        return []
+    if curto:  # no Instagram o link não é clicável: endereço curto, fácil de digitar
+        link = link.replace("https://", "").replace("http://", "")
+    return [f"💡 {texto} 👉 {link}", ""]
+
+
 def _linha_preco(o: dict) -> str:
     if o.get("preco_de") and o["preco_de"] > o["preco_por"]:
         txt = f"was {moeda(o['preco_de'])}, now {moeda(o['preco_por'])}"
@@ -81,6 +91,7 @@ def legenda_instagram(cfg: dict, ofertas: list[dict], abertura: str) -> str:
         "👉 All links are in our bio: tap it and pick the deal number.",
         "📌 Save this post and share it with someone who needs it!",
         "",
+        *_chamada(cfg, curto=True),
         "Prices and availability may change at any time.",
         cfg["legenda"]["aviso_publi"],
         "",
@@ -97,8 +108,9 @@ def legenda_facebook(cfg: dict, ofertas: list[dict], abertura: str) -> str:
         partes.append(f"🛒 {o['link']}")
         partes.append("")
     partes += [
+        f"All deals: {cfg['site_url']}",
+        *_chamada(cfg, curto=False),
         "Prices and availability may change at any time.",
         cfg["legenda"]["aviso_publi"],
-        f"All deals: {cfg['site_url']}",
     ]
     return "\n".join(partes)

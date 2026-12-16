@@ -273,6 +273,11 @@ class Slides:
         y += 40
         pill(d, MARGEM, y, "Save & share with a friend", fonte("Bold", 40), self.dest, self.fundo, pad_x=34, pad_y=18)
 
+        extra = self.cfg["legenda"].get("chamada_extra", "")
+        if extra:
+            link = self.cfg["legenda"].get("chamada_extra_link", "").replace("https://", "")
+            d.text((MARGEM, H - 330), extra, font=fonte_que_cabe(d, extra, "Medium", 32, W - 2 * MARGEM), fill=self.texto)
+            d.text((MARGEM, H - 285), link, font=fonte("Bold", 32), fill=self.dest)
         f = fonte("Regular", 28)
         aviso = "Prices and availability may change at any time."
         d.text((MARGEM, H - 220), aviso, font=f, fill=self.suave)

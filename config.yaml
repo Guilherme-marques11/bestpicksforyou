@@ -83,6 +83,9 @@ legenda:
     - "#sale"
     - "#bestpicksforyou"
   # Frase obrigatória do Programa de Associados da Amazon + aviso de anúncio (FTC)
+  # Chamada para o AmazonOfferCode (vai nas legendas e no último slide). Deixe "" para tirar.
+  chamada_extra: "Want more deals or your own affiliate link?"
+  chamada_extra_link: "https://amazonoffercode.com/api"
   aviso_publi: "#ad As an Amazon Associate I earn from qualifying purchases."
 
 publicar:

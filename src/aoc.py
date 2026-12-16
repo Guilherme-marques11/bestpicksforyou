@@ -41,6 +41,8 @@ def para_oferta(it: dict, tag: str = "") -> dict | None:
     titulo = it.get("title") or ""
     if not (por and link and titulo) or not it.get("is_active", True):
         return None
+    if not it.get("image_url"):
+        return None  # sem foto o slide fica feio
     pct = desconto_pct(de, por)
     if pct is None:
         m = re.search(r"(\d+(?:\.\d+)?)\s*%", it.get("discount_text") or "")
@@ -85,10 +87,14 @@ def buscar_ofertas(cfg: dict, ja_usados: set[str]) -> list[dict]:
         print(f"AmazonOfferCode: uso da API {uso.get('used')}/{uso.get('limit')} no mês")
 
     minimo = int(ac.get("desconto_minimo", 20))
+    bloqueadas = [b.lower() for b in ac.get("excluir", [])]
     por_categoria: dict[str, int] = {}
     nomes: set[str] = set()
     saida = []
     for it in dados.get("data") or []:
+        texto = " ".join(str(it.get(k) or "") for k in ("title", "description", "category", "brand")).lower()
+        if any(b in texto for b in bloqueadas):
+            continue
         o = para_oferta(it, cfg["ofertas"].get("amazon_tag", ""))
         if not o or o["desconto"] < minimo:
             continue

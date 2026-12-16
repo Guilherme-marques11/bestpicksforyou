@@ -84,8 +84,16 @@ def carregar_imagem_produto(origem: str) -> Image.Image | None:
         return None
     try:
         if origem.startswith("http"):
-            r = requests.get(origem, timeout=25, headers={"User-Agent": "Mozilla/5.0"})
-            r.raise_for_status()
+            ultimo = None
+            for tentativa in range(3):  # o CDN da Amazon às vezes demora
+                try:
+                    r = requests.get(origem, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+                    r.raise_for_status()
+                    break
+                except requests.RequestException as e:
+                    ultimo = e
+            else:
+                raise ultimo
             img = Image.open(io.BytesIO(r.content))
         else:
             img = Image.open(RAIZ / origem)

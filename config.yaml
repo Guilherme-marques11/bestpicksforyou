@@ -39,6 +39,8 @@ amazonoffercode:
   desconto_minimo: 20        # só ofertas com pelo menos X% de desconto
   max_por_categoria: 2
   categoria: ""              # vazio = todas (ex.: electronics, beauty, sports)
+  # Ofertas com estas palavras no título/descrição/categoria são puladas (livros e e-books)
+  excluir: ["kindle", "ebook", "e-book", "paperback", "hardcover", "audiobook", "audible", "books", "novel"]
 
 amazon:
   marketplace: "www.amazon.com"

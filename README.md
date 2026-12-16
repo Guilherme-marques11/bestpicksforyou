@@ -16,6 +16,16 @@ ofertas.csv / Google Sheets ─► src/main.py preparar ─► docs/ (GitHub Pag
 
 ---
 
+## Ofertas do AmazonOfferCode (padrão)
+
+Com `fonte: "amazonoffercode"`, o robô faz 1 chamada por dia na API do amazonoffercode.com
+(ordenada por maior desconto, só ofertas ativas e com preço conferido), escolhe as melhores,
+no máximo 2 por categoria, e mostra cupom e data de término quando houver.
+Secret necessário: `AOC_API_KEY`.
+
+> No plano grátis da API, o link (`amazon_link`) vem com o ID de Associado do AmazonOfferCode.
+> Nos planos pagos, vem com o ID salvo na sua chave (cadastre `downsview03-20`).
+
 ## Ofertas automáticas da Amazon (Creators API)
 
 Com `fonte: "ambos"` no `config.yaml` (padrão), o robô busca sozinho na Amazon as ofertas com

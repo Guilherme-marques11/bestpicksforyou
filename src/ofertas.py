@@ -101,6 +101,16 @@ def candidatas(cfg: dict, estado: dict) -> list[dict]:
             if fonte == "planilha":
                 raise
             print(f"[aviso] não consegui ler a planilha: {e}")
+    if fonte == "amazonoffercode":
+        from . import aoc
+        if aoc.disponivel():
+            try:
+                lista += ler_planilha(cfg)  # suas escolhas manuais entram primeiro
+            except Exception as e:
+                print(f"[aviso] não consegui ler a planilha: {e}")
+            lista += aoc.buscar_ofertas(cfg, usadas)
+        else:
+            print("[aviso] fonte amazonoffercode ligada, mas falta o secret AOC_API_KEY")
     if fonte in ("amazon", "ambos"):
         from . import amazon
         if amazon.disponivel():

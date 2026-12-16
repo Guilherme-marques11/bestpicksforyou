@@ -59,6 +59,21 @@ def fonte_que_cabe(draw, texto, peso, tamanho, largura, minimo=22):
     return fonte(peso, tamanho)
 
 
+def fim_curto(iso) -> str | None:
+    """'2026-12-31T23:59:59Z' -> 'DEC 31' (só se terminar em até 14 dias)."""
+    if not iso:
+        return None
+    from datetime import datetime, timezone
+    try:
+        d = datetime.fromisoformat(str(iso).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    faltam = (d - datetime.now(timezone.utc)).days
+    if faltam < 0 or faltam > 14:
+        return None
+    return d.strftime("%b %d").upper()
+
+
 def seta(draw, x, y, cor):
     draw.line([x, y, x + 36, y], fill=cor, width=6)
     draw.polygon([(x + 30, y - 12), (x + 46, y), (x + 30, y + 12)], fill=cor)
@@ -208,7 +223,11 @@ class Slides:
             w, _ = pill(d, x, y, "LIMITED-TIME DEAL", fonte("Bold", 34), self.dest, self.fundo, pad_y=12)
             x += w + 16
         if o.get("cupom"):
-            pill(d, x, y, f"CODE: {o['cupom']}", fonte("Bold", 34), self.texto, self.fundo, pad_y=12)
+            w, _ = pill(d, x, y, f"CODE: {o['cupom']}", fonte("Bold", 34), self.texto, self.fundo, pad_y=12)
+            x += w + 16
+        fim = fim_curto(o.get("termina_em"))
+        if fim and x < W - 330:
+            pill(d, x, y, f"ENDS {fim}", fonte("Bold", 34), self.suave, self.fundo, pad_y=12)
 
         # rodapé com link curto
         d.line([MARGEM, H - 150, W - MARGEM, H - 150], fill=(*self.suave,), width=2)

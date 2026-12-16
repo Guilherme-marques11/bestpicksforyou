@@ -22,7 +22,8 @@ ofertas:
   #   amazon   = busca sozinho na Creators API (precisa dos secrets da Amazon)
   #   planilha = só o que você colocar no ofertas.csv / Google Sheets
   #   ambos    = primeiro as da planilha (suas escolhas), depois completa com a Amazon
-  fonte: "ambos"
+  #   amazonoffercode = API do amazonoffercode.com (secret AOC_API_KEY) + planilha
+  fonte: "amazonoffercode"
   # Sua tag de Associado da Amazon. Se um link amazon.com da planilha vier sem
   # tag (ou com outra), o robô coloca esta automaticamente.
   amazon_tag: "downsview03-20"
@@ -32,6 +33,12 @@ ofertas:
   por_post: 5               # quantas ofertas entram em cada carrossel (1 a 8)
   exigir_aprovacao: false   # true = só posta linhas com "sim" na coluna aprovado
   repetir_apos_dias: 30     # a mesma oferta (mesmo link) pode voltar depois de X dias
+
+amazonoffercode:
+  marketplace: "us"          # us = Amazon.com | ca = Amazon.ca
+  desconto_minimo: 20        # só ofertas com pelo menos X% de desconto
+  max_por_categoria: 2
+  categoria: ""              # vazio = todas (ex.: electronics, beauty, sports)
 
 amazon:
   marketplace: "www.amazon.com"

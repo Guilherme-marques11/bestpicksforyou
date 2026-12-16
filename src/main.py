@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import os
 import sys
+from datetime import datetime
 
 from .comum import ARQ_PENDENTE, DOCS, agora, carregar_config, ler_json, salvar_json
 from .imagens import gerar_carrossel
@@ -23,9 +24,22 @@ def modo_teste() -> bool:
     return os.environ.get("MODO_TESTE", "").lower() in ("1", "true", "sim")
 
 
+def postou_recentemente(estado: dict, horas: float) -> bool:
+    datas = [o["postado_em"] for o in estado["ofertas"].values() if o.get("postado_em")]
+    if not datas:
+        return False
+    ultimo = max(datetime.fromisoformat(d) for d in datas)
+    return (agora() - ultimo).total_seconds() < horas * 3600
+
+
 def preparar() -> bool:
     cfg = carregar_config()
     estado = carregar_estado()
+    # O agendamento do GitHub às vezes atrasa ou pula. Cada horário tem um disparo
+    # reserva 40 min depois; se o principal já postou, o reserva não faz nada.
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and postou_recentemente(estado, 2):
+        print("Já houve post nas últimas 2 horas; este disparo reserva não vai postar.")
+        return False
     ofertas = escolher_ofertas(cfg, estado)
     if not ofertas:
         print("Nenhuma oferta nova encontrada. Nada para postar hoje.")

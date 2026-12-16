@@ -8,6 +8,11 @@ on:
     - cron: "7 17 * * *"   # 12:07 PM em Nova York | 14:07 em Brasília
     - cron: "7 22 * * *"   #  5:07 PM em Nova York | 19:07 em Brasília
     - cron: "7 1 * * *"    #  8:07 PM em Nova York | 22:07 em Brasília
+    # Reservas (40 min depois). Só postam se o horário principal não tiver postado.
+    - cron: "47 13 * * *"
+    - cron: "47 17 * * *"
+    - cron: "47 22 * * *"
+    - cron: "47 1 * * *"
   workflow_dispatch:
     inputs:
       modo_teste:

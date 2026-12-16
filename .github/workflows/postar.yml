@@ -53,6 +53,7 @@ jobs:
         run: python -m src.main preparar
 
       - name: Salvar no repositório
+        if: env.MODO_TESTE != '1'   # no modo teste nada fica gravado
         run: |
           git config user.name "robo-bestpicks"
           git config user.email "robo-bestpicks@users.noreply.github.com"

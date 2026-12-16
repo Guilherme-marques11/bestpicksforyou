@@ -101,6 +101,27 @@ def gerar_site(cfg: dict, estado: dict, numeros_novos: list[int]) -> None:
     recentes.sort(key=lambda o: (o.get("postado_em") or o["preparado_em"])[:16], reverse=True)
     cards = "".join(_card(o, set(numeros_novos)) for o in recentes) or "<p>No deals right now. Check back soon!</p>"
 
+    # feed para o site bestpicksforyou.com (Lovable) mostrar as ofertas em /deals e /d/<n>
+    feed = {
+        "atualizado_em": agora().isoformat(),
+        "ofertas": [{
+            "numero": o["numero"],
+            "produto": o["produto"],
+            "preco_de": o.get("preco_de"),
+            "preco_por": o["preco_por"],
+            "desconto": o.get("desconto"),
+            "cupom": o.get("cupom") or None,
+            "termina_em": o.get("termina_em"),
+            "loja": o.get("loja") or "Amazon",
+            "imagem": o.get("imagem") if str(o.get("imagem", "")).startswith("http") else None,
+            "link": o["link"],
+            "postado_em": o.get("postado_em") or o["preparado_em"],
+        } for o in recentes],
+        # todos os números que já existiram, para /d/<n> funcionar mesmo depois que sair da vitrine
+        "links": {str(o["numero"]): o["link"] for o in estado["ofertas"].values()},
+    }
+    (DOCS / "ofertas.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
+
     pagina = PAGINA.format(
         nome=html.escape(m["nome"]), arroba=html.escape(m["arroba"]),
         fundo=m["cor_fundo"], dest=m["cor_destaque"], texto=m["cor_texto"], suave=m["cor_texto_suave"],

@@ -1,0 +1,77 @@
+{
+ "atualizado_em": "2026-12-16T12:08:10.950450-05:00",
+ "ofertas": [
+  {
+   "numero": 1,
+   "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
+   "preco_de": 149.95,
+   "preco_por": 29.99,
+   "desconto": 80,
+   "cupom": null,
+   "termina_em": "2026-12-29T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41Dke2hYliL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0HMD3SSKC?tag=downsview03-20",
+   "postado_em": "2026-12-16T11:50:05.433273-05:00"
+  },
+  {
+   "numero": 2,
+   "produto": "Kids Smart Watch with 32 Puzzle Games",
+   "preco_de": 129.95,
+   "preco_por": 25.99,
+   "desconto": 80,
+   "cupom": null,
+   "termina_em": "2026-12-29T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51n29dtaRlL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0HLFB7KHB?tag=downsview03-20",
+   "postado_em": "2026-12-16T11:50:05.433273-05:00"
+  },
+  {
+   "numero": 3,
+   "produto": "Eberjey Women's LINEN BLEND RELAXED PANT",
+   "preco_de": 168.0,
+   "preco_por": 35.28,
+   "desconto": 79,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31lVyHG4-kL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0GM2K6W11?tag=downsview03-20",
+   "postado_em": "2026-12-16T11:50:05.433273-05:00"
+  },
+  {
+   "numero": 4,
+   "produto": "Persona 3 Reload: Standard Edition",
+   "preco_de": 69.99,
+   "preco_por": 17.97,
+   "desconto": 74,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51jAAVw+P9L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CGFCC193?tag=downsview03-20",
+   "postado_em": "2026-12-16T11:50:05.433273-05:00"
+  },
+  {
+   "numero": 5,
+   "produto": "AncestryDNA Genetic Test Kit: Personalized Results",
+   "preco_de": 99.0,
+   "preco_por": 29.0,
+   "desconto": 71,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31d3VLxEuZL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00TRLVKW0?tag=downsview03-20",
+   "postado_em": "2026-12-16T11:50:05.433273-05:00"
+  }
+ ],
+ "links": {
+  "1": "https://www.amazon.com/dp/B0HMD3SSKC?tag=downsview03-20",
+  "2": "https://www.amazon.com/dp/B0HLFB7KHB?tag=downsview03-20",
+  "3": "https://www.amazon.com/dp/B0GM2K6W11?tag=downsview03-20",
+  "4": "https://www.amazon.com/dp/B0CGFCC193?tag=downsview03-20",
+  "5": "https://www.amazon.com/dp/B00TRLVKW0?tag=downsview03-20"
+ }
+}

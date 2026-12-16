@@ -17,6 +17,14 @@ marca:
 # Ex.: "https://seuusuario.github.io/bestpicks" ou "https://bestpicksforyou.com"
 site_url: "https://guilherme-marques11.github.io/bestpicksforyou"   # trocar para https://go.bestpicksforyou.com quando o DNS existir
 
+# Links que aparecem nos posts. Vazio = usa o site do GitHub (site_url).
+# Quando a página /deals do bestpicksforyou.com estiver no ar, preencha:
+#   vitrine: "https://bestpicksforyou.com/deals"
+#   oferta:  "https://bestpicksforyou.com/d"      (vira bestpicksforyou.com/d/23)
+links_publicos:
+  vitrine: ""
+  oferta: ""
+
 ofertas:
   # De onde vêm as ofertas:
   #   amazon   = busca sozinho na Creators API (precisa dos secrets da Amazon)

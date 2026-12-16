@@ -9,7 +9,7 @@ import os
 
 import requests
 
-from .comum import moeda, site_curto
+from .comum import base_oferta, link_vitrine, moeda
 
 GANCHOS_PADRAO = [
     "Today's best deals, hand-picked so you don't overpay 👇",
@@ -79,7 +79,7 @@ def _linha_preco(o: dict) -> str:
 
 
 def legenda_instagram(cfg: dict, ofertas: list[dict], abertura: str) -> str:
-    site = site_curto(cfg)
+    site = base_oferta(cfg)
     partes = [abertura, ""]
     for o in ofertas:
         partes.append(f"#{o['numero']} {o['produto']}")
@@ -108,7 +108,7 @@ def legenda_facebook(cfg: dict, ofertas: list[dict], abertura: str) -> str:
         partes.append(f"🛒 {o['link']}")
         partes.append("")
     partes += [
-        f"All deals: {cfg['site_url']}",
+        f"All deals: {link_vitrine(cfg)}",
         *_chamada(cfg, curto=False),
         "Prices and availability may change at any time.",
         cfg["legenda"]["aviso_publi"],

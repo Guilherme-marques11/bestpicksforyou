@@ -41,6 +41,21 @@ def site_curto(cfg: dict) -> str:
     return re.sub(r"^https?://", "", cfg["site_url"])
 
 
+def _sem_https(u: str) -> str:
+    return re.sub(r"^https?://", "", u).rstrip("/")
+
+
+def base_oferta(cfg: dict) -> str:
+    """Base do link curto de cada oferta, sem https:// (ex.: bestpicksforyou.com/d).
+    Se links_publicos.oferta estiver vazio, usa o site do GitHub."""
+    return _sem_https((cfg.get("links_publicos") or {}).get("oferta") or cfg["site_url"])
+
+
+def link_vitrine(cfg: dict) -> str:
+    """Página com todas as ofertas (a que vai na bio)."""
+    return ((cfg.get("links_publicos") or {}).get("vitrine") or cfg["site_url"]).rstrip("/")
+
+
 # ---------- preços ----------
 
 def ler_preco(valor) -> float | None:

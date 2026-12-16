@@ -7,7 +7,7 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-from .comum import FONTES, RAIZ, moeda, data_extenso, site_curto
+from .comum import FONTES, RAIZ, base_oferta, moeda, data_extenso
 
 W, H = 1080, 1350
 MARGEM = 72
@@ -123,7 +123,7 @@ class Slides:
         self.dest = hex_rgb(m["cor_destaque"])
         self.texto = hex_rgb(m["cor_texto"])
         self.suave = hex_rgb(m["cor_texto_suave"])
-        self.site = site_curto(cfg)
+        self.site = base_oferta(cfg)
 
     def _base(self):
         img = Image.new("RGB", (W, H), self.fundo)

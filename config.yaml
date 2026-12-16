@@ -15,7 +15,7 @@ marca:
 # Endereço público do site (GitHub Pages ou seu domínio).
 # Pode ser sobrescrito pelo secret/variável SITE_URL no GitHub.
 # Ex.: "https://seuusuario.github.io/bestpicks" ou "https://bestpicksforyou.com"
-site_url: "https://go.bestpicksforyou.com"
+site_url: "https://guilherme-marques11.github.io/bestpicksforyou"   # trocar para https://go.bestpicksforyou.com quando o DNS existir
 
 ofertas:
   # De onde vêm as ofertas:

@@ -1,13 +1,13 @@
 name: Postar ofertas do dia
 
 on:
-  # PAUSADO até terminar a configuração. Para ligar, apague o "# " das linhas abaixo.
+  # Para pausar, coloque "# " na frente das linhas abaixo.
   # Horários em UTC. Nova York no inverno = UTC-5 (no horário de verão, tudo 1h mais tarde).
-  # schedule:
-  #   - cron: "7 13 * * *"   #  8:07 AM em Nova York | 10:07 em Brasília
-  #   - cron: "7 17 * * *"   # 12:07 PM em Nova York | 14:07 em Brasília
-  #   - cron: "7 22 * * *"   #  5:07 PM em Nova York | 19:07 em Brasília
-  #   - cron: "7 1 * * *"    #  8:07 PM em Nova York | 22:07 em Brasília
+  schedule:
+    - cron: "7 13 * * *"   #  8:07 AM em Nova York | 10:07 em Brasília
+    - cron: "7 17 * * *"   # 12:07 PM em Nova York | 14:07 em Brasília
+    - cron: "7 22 * * *"   #  5:07 PM em Nova York | 19:07 em Brasília
+    - cron: "7 1 * * *"    #  8:07 PM em Nova York | 22:07 em Brasília
   workflow_dispatch:
     inputs:
       modo_teste:

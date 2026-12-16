@@ -78,7 +78,7 @@ amazon:
     - { palavras: "office supplies", categoria: "OfficeProducts" }
 
 site:
-  dias_na_vitrine: 30       # quantos dias uma oferta fica listada na página da bio
+  dias_na_vitrine: 3        # quantos dias uma oferta fica listada na página /deals
   apagar_imagens_apos_dias: 14
 
 legenda:

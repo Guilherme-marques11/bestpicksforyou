@@ -17,6 +17,10 @@ marca:
 # Ex.: "https://seuusuario.github.io/bestpicks" ou "https://bestpicksforyou.com"
 site_url: "https://guilherme-marques11.github.io/bestpicksforyou"   # trocar para https://go.bestpicksforyou.com quando o DNS existir
 
+# Horários dos posts (Brasília). Disparos automáticos fora destas janelas
+# (até 90 min depois de cada horário) são ignorados.
+horarios_brasilia: ["10:07", "14:07", "19:07", "22:07"]
+
 # Links que aparecem nos posts. Vazio = usa o site do GitHub (site_url).
 # Quando a página /deals do bestpicksforyou.com estiver no ar, preencha:
 #   vitrine: "https://bestpicksforyou.com/deals"

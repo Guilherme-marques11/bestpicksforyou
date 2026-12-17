@@ -32,14 +32,32 @@ def postou_recentemente(estado: dict, horas: float) -> bool:
     return (agora() - ultimo).total_seconds() < horas * 3600
 
 
+def dentro_da_janela(cfg: dict) -> bool:
+    """Só posta até 90 min depois de um dos horários (evita post de madrugada
+    quando o agendador atrasa horas)."""
+    from zoneinfo import ZoneInfo
+    hora = datetime.now(ZoneInfo("America/Sao_Paulo"))
+    minutos = hora.hour * 60 + hora.minute
+    for h in cfg.get("horarios_brasilia", []):
+        hh, mm = map(int, h.split(":"))
+        inicio = hh * 60 + mm
+        if 0 <= minutos - inicio <= 90:
+            return True
+    return not cfg.get("horarios_brasilia")
+
+
 def preparar() -> bool:
     cfg = carregar_config()
     estado = carregar_estado()
     # O agendamento do GitHub às vezes atrasa ou pula. Cada horário tem um disparo
     # reserva 40 min depois; se o principal já postou, o reserva não faz nada.
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and postou_recentemente(estado, 2):
-        print("Já houve post nas últimas 2 horas; este disparo reserva não vai postar.")
-        return False
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" or os.environ.get("DISPARO_AGENDADO") == "1":
+        if not dentro_da_janela(cfg):
+            print("Fora dos horários de post (o agendamento chegou muito atrasado); não vai postar.")
+            return False
+        if postou_recentemente(estado, 1.5):
+            print("Já houve post há menos de 1h30; este disparo não vai postar.")
+            return False
     ofertas = escolher_ofertas(cfg, estado)
     if not ofertas:
         print("Nenhuma oferta nova encontrada. Nada para postar hoje.")

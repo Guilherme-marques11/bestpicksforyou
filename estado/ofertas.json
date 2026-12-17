@@ -525,7 +525,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 31,
-      "preparado_em": "2026-12-17T17:07:26.163870-05:00"
+      "preparado_em": "2026-12-17T17:07:26.163870-05:00",
+      "postado_em": "2026-12-17T17:08:00.836485-05:00"
     },
     "B0FN7QGW7D": {
       "produto": "WIHOLL Womens Tops Summer Outfits 2026 Spring Clothes Boho Vacation…",
@@ -541,7 +542,8 @@
       "termina_em": "2026-12-18T07:59:59.000Z",
       "so_prime": false,
       "numero": 32,
-      "preparado_em": "2026-12-17T17:07:26.163870-05:00"
+      "preparado_em": "2026-12-17T17:07:26.163870-05:00",
+      "postado_em": "2026-12-17T17:08:00.836485-05:00"
     },
     "B0DXM9Y8J1": {
       "produto": "Ring Indoor Cam 2K",
@@ -557,7 +559,8 @@
       "termina_em": "2026-12-25T05:00:00.000Z",
       "so_prime": false,
       "numero": 33,
-      "preparado_em": "2026-12-17T17:07:26.163870-05:00"
+      "preparado_em": "2026-12-17T17:07:26.163870-05:00",
+      "postado_em": "2026-12-17T17:08:00.836485-05:00"
     },
     "B0828BJGD2": {
       "produto": "Apple AirPods Pro",
@@ -573,7 +576,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 34,
-      "preparado_em": "2026-12-17T17:07:26.163870-05:00"
+      "preparado_em": "2026-12-17T17:07:26.163870-05:00",
+      "postado_em": "2026-12-17T17:08:00.836485-05:00"
     },
     "B0FYPGR48K": {
       "produto": "Brightown 52FT Solar String Lights Outdoor Waterproof",
@@ -589,7 +593,8 @@
       "termina_em": null,
       "so_prime": true,
       "numero": 35,
-      "preparado_em": "2026-12-17T17:07:26.163870-05:00"
+      "preparado_em": "2026-12-17T17:07:26.163870-05:00",
+      "postado_em": "2026-12-17T17:08:00.836485-05:00"
     }
   }
 }

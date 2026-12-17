@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 31,
+  "proximo_numero": 36,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -510,6 +510,86 @@
       "numero": 30,
       "preparado_em": "2026-12-17T12:07:21.041597-05:00",
       "postado_em": "2026-12-17T12:08:02.460905-05:00"
+    },
+    "B00XRI21OA": {
+      "produto": "Dockers Men's Relaxed Fit Comfort Khaki Pants",
+      "preco_de": 80.0,
+      "preco_por": 31.99,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B00XRI21OA?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31s0VA9D+OL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B00XRI21OA",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 31,
+      "preparado_em": "2026-12-17T17:07:26.163870-05:00"
+    },
+    "B0FN7QGW7D": {
+      "produto": "WIHOLL Womens Tops Summer Outfits 2026 Spring Clothes Boho Vacation…",
+      "preco_de": 19.99,
+      "preco_por": 7.99,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0FN7QGW7D?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/411biitHeSL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0FN7QGW7D",
+      "categoria": "clothing",
+      "termina_em": "2026-12-18T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 32,
+      "preparado_em": "2026-12-17T17:07:26.163870-05:00"
+    },
+    "B0DXM9Y8J1": {
+      "produto": "Ring Indoor Cam 2K",
+      "preco_de": 59.99,
+      "preco_por": 24.99,
+      "desconto": 58,
+      "link": "https://www.amazon.com/dp/B0DXM9Y8J1?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/11rw8yqQ5+L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DXM9Y8J1",
+      "categoria": "electronics",
+      "termina_em": "2026-12-25T05:00:00.000Z",
+      "so_prime": false,
+      "numero": 33,
+      "preparado_em": "2026-12-17T17:07:26.163870-05:00"
+    },
+    "B0828BJGD2": {
+      "produto": "Apple AirPods Pro",
+      "preco_de": 249.0,
+      "preco_por": 106.97,
+      "desconto": 57,
+      "link": "https://www.amazon.com/dp/B0828BJGD2?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/312jLsZnPzL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0828BJGD2",
+      "categoria": "electronics",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 34,
+      "preparado_em": "2026-12-17T17:07:26.163870-05:00"
+    },
+    "B0FYPGR48K": {
+      "produto": "Brightown 52FT Solar String Lights Outdoor Waterproof",
+      "preco_de": 39.99,
+      "preco_por": 17.08,
+      "desconto": 57,
+      "link": "https://www.amazon.com/dp/B0FYPGR48K?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/51-WIjuZL7L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0FYPGR48K",
+      "categoria": "tools",
+      "termina_em": null,
+      "so_prime": true,
+      "numero": 35,
+      "preparado_em": "2026-12-17T17:07:26.163870-05:00"
     }
   }
 }

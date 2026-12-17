@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-17T12:08:02.463751-05:00",
+ "atualizado_em": "2026-12-17T17:07:28.614696-05:00",
  "ofertas": [
+  {
+   "numero": 31,
+   "produto": "Dockers Men's Relaxed Fit Comfort Khaki Pants",
+   "preco_de": 80.0,
+   "preco_por": 31.99,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31s0VA9D+OL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00XRI21OA?tag=downsview03-20",
+   "postado_em": "2026-12-17T17:07:26.163870-05:00"
+  },
+  {
+   "numero": 32,
+   "produto": "WIHOLL Womens Tops Summer Outfits 2026 Spring Clothes Boho Vacation…",
+   "preco_de": 19.99,
+   "preco_por": 7.99,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": "2026-12-18T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/411biitHeSL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FN7QGW7D?tag=downsview03-20",
+   "postado_em": "2026-12-17T17:07:26.163870-05:00"
+  },
+  {
+   "numero": 33,
+   "produto": "Ring Indoor Cam 2K",
+   "preco_de": 59.99,
+   "preco_por": 24.99,
+   "desconto": 58,
+   "cupom": null,
+   "termina_em": "2026-12-25T05:00:00.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/11rw8yqQ5+L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DXM9Y8J1?tag=downsview03-20",
+   "postado_em": "2026-12-17T17:07:26.163870-05:00"
+  },
+  {
+   "numero": 34,
+   "produto": "Apple AirPods Pro",
+   "preco_de": 249.0,
+   "preco_por": 106.97,
+   "desconto": 57,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/312jLsZnPzL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0828BJGD2?tag=downsview03-20",
+   "postado_em": "2026-12-17T17:07:26.163870-05:00"
+  },
+  {
+   "numero": 35,
+   "produto": "Brightown 52FT Solar String Lights Outdoor Waterproof",
+   "preco_de": 39.99,
+   "preco_por": 17.08,
+   "desconto": 57,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51-WIjuZL7L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FYPGR48K?tag=downsview03-20",
+   "postado_em": "2026-12-17T17:07:26.163870-05:00"
+  },
   {
    "numero": 26,
    "produto": "Dockers Men's Relaxed Fit Comfort Khaki Pants",
@@ -422,6 +487,11 @@
   "27": "https://www.amazon.com/dp/B0DJV8HZRQ?tag=downsview03-20",
   "28": "https://www.amazon.com/dp/B0G4XRP464?tag=downsview03-20",
   "29": "https://www.amazon.com/dp/B08J8CM68R?tag=downsview03-20",
-  "30": "https://www.amazon.com/dp/B0CJ3ZGM7Y?tag=downsview03-20"
+  "30": "https://www.amazon.com/dp/B0CJ3ZGM7Y?tag=downsview03-20",
+  "31": "https://www.amazon.com/dp/B00XRI21OA?tag=downsview03-20",
+  "32": "https://www.amazon.com/dp/B0FN7QGW7D?tag=downsview03-20",
+  "33": "https://www.amazon.com/dp/B0DXM9Y8J1?tag=downsview03-20",
+  "34": "https://www.amazon.com/dp/B0828BJGD2?tag=downsview03-20",
+  "35": "https://www.amazon.com/dp/B0FYPGR48K?tag=downsview03-20"
  }
 }

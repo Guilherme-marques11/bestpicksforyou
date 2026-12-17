@@ -440,7 +440,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 26,
-      "preparado_em": "2026-12-17T12:07:21.041597-05:00"
+      "preparado_em": "2026-12-17T12:07:21.041597-05:00",
+      "postado_em": "2026-12-17T12:08:02.460905-05:00"
     },
     "B0DJV8HZRQ": {
       "produto": "Levi's Womens 501 Original Shorts",
@@ -456,7 +457,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 27,
-      "preparado_em": "2026-12-17T12:07:21.041597-05:00"
+      "preparado_em": "2026-12-17T12:07:21.041597-05:00",
+      "postado_em": "2026-12-17T12:08:02.460905-05:00"
     },
     "B0G4XRP464": {
       "produto": "Amazon Fire TV Stick 4K",
@@ -472,7 +474,8 @@
       "termina_em": "2026-12-21T07:55:00.000Z",
       "so_prime": false,
       "numero": 28,
-      "preparado_em": "2026-12-17T12:07:21.041597-05:00"
+      "preparado_em": "2026-12-17T12:07:21.041597-05:00",
+      "postado_em": "2026-12-17T12:08:02.460905-05:00"
     },
     "B08J8CM68R": {
       "produto": "KitchenAid Albany Kitchen Towel 4-Pack Set",
@@ -488,7 +491,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 29,
-      "preparado_em": "2026-12-17T12:07:21.041597-05:00"
+      "preparado_em": "2026-12-17T12:07:21.041597-05:00",
+      "postado_em": "2026-12-17T12:08:02.460905-05:00"
     },
     "B0CJ3ZGM7Y": {
       "produto": "Unicorn Overlord",
@@ -504,7 +508,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 30,
-      "preparado_em": "2026-12-17T12:07:21.041597-05:00"
+      "preparado_em": "2026-12-17T12:07:21.041597-05:00",
+      "postado_em": "2026-12-17T12:08:02.460905-05:00"
     }
   }
 }

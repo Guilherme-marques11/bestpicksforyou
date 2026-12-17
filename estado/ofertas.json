@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 26,
+  "proximo_numero": 31,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -425,6 +425,86 @@
       "numero": 25,
       "preparado_em": "2026-12-17T10:10:38.909953-05:00",
       "postado_em": "2026-12-17T10:11:15.211704-05:00"
+    },
+    "B00XR8K462": {
+      "produto": "Dockers Men's Relaxed Fit Comfort Khaki Pants",
+      "preco_de": 80.0,
+      "preco_por": 31.99,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B00XR8K462?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31s0VA9D+OL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B00XR8K462",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 26,
+      "preparado_em": "2026-12-17T12:07:21.041597-05:00"
+    },
+    "B0DJV8HZRQ": {
+      "produto": "Levi's Womens 501 Original Shorts",
+      "preco_de": 64.95,
+      "preco_por": 25.93,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0DJV8HZRQ?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31WlhN1+6fL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DJV8HZRQ",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 27,
+      "preparado_em": "2026-12-17T12:07:21.041597-05:00"
+    },
+    "B0G4XRP464": {
+      "produto": "Amazon Fire TV Stick 4K",
+      "preco_de": 59.99,
+      "preco_por": 24.99,
+      "desconto": 58,
+      "link": "https://www.amazon.com/dp/B0G4XRP464?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31u8QpgCGKL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0G4XRP464",
+      "categoria": "electronics",
+      "termina_em": "2026-12-21T07:55:00.000Z",
+      "so_prime": false,
+      "numero": 28,
+      "preparado_em": "2026-12-17T12:07:21.041597-05:00"
+    },
+    "B08J8CM68R": {
+      "produto": "KitchenAid Albany Kitchen Towel 4-Pack Set",
+      "preco_de": 29.99,
+      "preco_por": 12.49,
+      "desconto": 58,
+      "link": "https://www.amazon.com/dp/B08J8CM68R?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/41i6hoO7jeL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B08J8CM68R",
+      "categoria": "home",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 29,
+      "preparado_em": "2026-12-17T12:07:21.041597-05:00"
+    },
+    "B0CJ3ZGM7Y": {
+      "produto": "Unicorn Overlord",
+      "preco_de": 59.99,
+      "preco_por": 24.99,
+      "desconto": 58,
+      "link": "https://www.amazon.com/dp/B0CJ3ZGM7Y?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/51Kmjvv9AwL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CJ3ZGM7Y",
+      "categoria": "video-games",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 30,
+      "preparado_em": "2026-12-17T12:07:21.041597-05:00"
     }
   }
 }

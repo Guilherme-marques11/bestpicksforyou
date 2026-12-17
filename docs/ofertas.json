@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-16T17:42:41.531838-05:00",
+ "atualizado_em": "2026-12-16T20:41:18.905113-05:00",
  "ofertas": [
+  {
+   "numero": 11,
+   "produto": "Blink Outdoor 4",
+   "preco_de": 189.99,
+   "preco_por": 44.99,
+   "desconto": 76,
+   "cupom": null,
+   "termina_em": "2026-12-25T05:00:00.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/21vbapsgBLL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DHLQT3CG?tag=downsview03-20",
+   "postado_em": "2026-12-16T20:41:15.759256-05:00"
+  },
+  {
+   "numero": 12,
+   "produto": "SKETOE Flip Flops for Women Square Toe Flat Sandals for Women…",
+   "preco_de": 24.99,
+   "preco_por": 9.02,
+   "desconto": 64,
+   "cupom": null,
+   "termina_em": "2026-12-25T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/418WQVMny8L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0F3D7SK4Q?tag=downsview03-20",
+   "postado_em": "2026-12-16T20:41:15.759256-05:00"
+  },
+  {
+   "numero": 13,
+   "produto": "SUUKSESS Women Padded Cotton Ribbed Tank Tops Sleeveless High Neck…",
+   "preco_de": 38.95,
+   "preco_por": 14.95,
+   "desconto": 62,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41wuvxy5BjL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DQSGM76Q?tag=downsview03-20",
+   "postado_em": "2026-12-16T20:41:15.759256-05:00"
+  },
+  {
+   "numero": 14,
+   "produto": "HUGGIES 6-Pack Character Socks",
+   "preco_de": 22.0,
+   "preco_por": 8.64,
+   "desconto": 61,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31OsNVkOqoL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0GXSJ98G2?tag=downsview03-20",
+   "postado_em": "2026-12-16T20:41:15.759256-05:00"
+  },
+  {
+   "numero": 15,
+   "produto": "KitchenAid Ribbed Soft Silicone Pot Holder 2-Pack Set",
+   "preco_de": 20.99,
+   "preco_por": 8.1,
+   "desconto": 61,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31dyu1n4LhL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B08J8H7BQG?tag=downsview03-20",
+   "postado_em": "2026-12-16T20:41:15.759256-05:00"
+  },
   {
    "numero": 6,
    "produto": "Smart Watch for Men Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -142,6 +207,11 @@
   "7": "https://www.amazon.com/dp/B0HNJR9FKK?tag=downsview03-20",
   "8": "https://www.amazon.com/dp/B0B5FHNQMX?tag=downsview03-20",
   "9": "https://www.amazon.com/dp/B0D2FY9H73?tag=downsview03-20",
-  "10": "https://www.amazon.com/dp/B00JB8Q056?tag=downsview03-20"
+  "10": "https://www.amazon.com/dp/B00JB8Q056?tag=downsview03-20",
+  "11": "https://www.amazon.com/dp/B0DHLQT3CG?tag=downsview03-20",
+  "12": "https://www.amazon.com/dp/B0F3D7SK4Q?tag=downsview03-20",
+  "13": "https://www.amazon.com/dp/B0DQSGM76Q?tag=downsview03-20",
+  "14": "https://www.amazon.com/dp/B0GXSJ98G2?tag=downsview03-20",
+  "15": "https://www.amazon.com/dp/B08J8H7BQG?tag=downsview03-20"
  }
 }

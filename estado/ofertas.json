@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 11,
+  "proximo_numero": 16,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -170,6 +170,86 @@
       "numero": 10,
       "preparado_em": "2026-12-16T17:42:03.926528-05:00",
       "postado_em": "2026-12-16T17:42:41.530058-05:00"
+    },
+    "B0DHLQT3CG": {
+      "produto": "Blink Outdoor 4",
+      "preco_de": 189.99,
+      "preco_por": 44.99,
+      "desconto": 76,
+      "link": "https://www.amazon.com/dp/B0DHLQT3CG?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/21vbapsgBLL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DHLQT3CG",
+      "categoria": "electronics",
+      "termina_em": "2026-12-25T05:00:00.000Z",
+      "so_prime": false,
+      "numero": 11,
+      "preparado_em": "2026-12-16T20:41:15.759256-05:00"
+    },
+    "B0F3D7SK4Q": {
+      "produto": "SKETOE Flip Flops for Women Square Toe Flat Sandals for Women…",
+      "preco_de": 24.99,
+      "preco_por": 9.02,
+      "desconto": 64,
+      "link": "https://www.amazon.com/dp/B0F3D7SK4Q?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/418WQVMny8L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0F3D7SK4Q",
+      "categoria": "shoes",
+      "termina_em": "2026-12-25T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 12,
+      "preparado_em": "2026-12-16T20:41:15.759256-05:00"
+    },
+    "B0DQSGM76Q": {
+      "produto": "SUUKSESS Women Padded Cotton Ribbed Tank Tops Sleeveless High Neck…",
+      "preco_de": 38.95,
+      "preco_por": 14.95,
+      "desconto": 62,
+      "link": "https://www.amazon.com/dp/B0DQSGM76Q?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/41wuvxy5BjL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DQSGM76Q",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 13,
+      "preparado_em": "2026-12-16T20:41:15.759256-05:00"
+    },
+    "B0GXSJ98G2": {
+      "produto": "HUGGIES 6-Pack Character Socks",
+      "preco_de": 22.0,
+      "preco_por": 8.64,
+      "desconto": 61,
+      "link": "https://www.amazon.com/dp/B0GXSJ98G2?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31OsNVkOqoL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0GXSJ98G2",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 14,
+      "preparado_em": "2026-12-16T20:41:15.759256-05:00"
+    },
+    "B08J8H7BQG": {
+      "produto": "KitchenAid Ribbed Soft Silicone Pot Holder 2-Pack Set",
+      "preco_de": 20.99,
+      "preco_por": 8.1,
+      "desconto": 61,
+      "link": "https://www.amazon.com/dp/B08J8H7BQG?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31dyu1n4LhL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B08J8H7BQG",
+      "categoria": "home",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 15,
+      "preparado_em": "2026-12-16T20:41:15.759256-05:00"
     }
   }
 }

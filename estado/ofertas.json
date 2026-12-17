@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 21,
+  "proximo_numero": 26,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -340,6 +340,86 @@
       "numero": 20,
       "preparado_em": "2026-12-17T02:00:38.663884-05:00",
       "postado_em": "2026-12-17T02:01:15.715977-05:00"
+    },
+    "B00394TDB6": {
+      "produto": "Dockers Men's Relaxed Fit Comfort Khaki Pants",
+      "preco_de": 80.0,
+      "preco_por": 19.96,
+      "desconto": 75,
+      "link": "https://www.amazon.com/dp/B00394TDB6?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31s0VA9D+OL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B00394TDB6",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 21,
+      "preparado_em": "2026-12-17T10:10:38.909953-05:00"
+    },
+    "B0H9Z71PJK": {
+      "produto": "NBA 2K27",
+      "preco_de": 69.99,
+      "preco_por": 24.99,
+      "desconto": 64,
+      "link": "https://www.amazon.com/dp/B0H9Z71PJK?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/41h8p9-IOyL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0H9Z71PJK",
+      "categoria": "sports",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 22,
+      "preparado_em": "2026-12-17T10:10:38.909953-05:00"
+    },
+    "B01GH5KNR6": {
+      "produto": "Under Armour Men's Tech Golf Polo",
+      "preco_de": 45.0,
+      "preco_por": 17.81,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B01GH5KNR6?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31mS7vJ1XVL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B01GH5KNR6",
+      "categoria": "clothing",
+      "termina_em": "2026-12-26T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 23,
+      "preparado_em": "2026-12-17T10:10:38.909953-05:00"
+    },
+    "B0D6JKTRHP": {
+      "produto": "Sonic X Shadow Generations",
+      "preco_de": 49.99,
+      "preco_por": 19.99,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0D6JKTRHP?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/515qs1HOL7L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0D6JKTRHP",
+      "categoria": "video-games",
+      "termina_em": "2026-12-31T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 24,
+      "preparado_em": "2026-12-17T10:10:38.909953-05:00"
+    },
+    "B0CW3W97PS": {
+      "produto": "Super Monkey Ball Banana Rumble: Launch Edition",
+      "preco_de": 49.99,
+      "preco_por": 19.99,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0CW3W97PS?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/51xKkNSKdYL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CW3W97PS",
+      "categoria": "video-games",
+      "termina_em": "2026-12-31T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 25,
+      "preparado_em": "2026-12-17T10:10:38.909953-05:00"
     }
   }
 }

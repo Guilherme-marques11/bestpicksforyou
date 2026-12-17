@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-17T02:01:15.720488-05:00",
+ "atualizado_em": "2026-12-17T10:10:41.966163-05:00",
  "ofertas": [
+  {
+   "numero": 21,
+   "produto": "Dockers Men's Relaxed Fit Comfort Khaki Pants",
+   "preco_de": 80.0,
+   "preco_por": 19.96,
+   "desconto": 75,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31s0VA9D+OL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00394TDB6?tag=downsview03-20",
+   "postado_em": "2026-12-17T10:10:38.909953-05:00"
+  },
+  {
+   "numero": 22,
+   "produto": "NBA 2K27",
+   "preco_de": 69.99,
+   "preco_por": 24.99,
+   "desconto": 64,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41h8p9-IOyL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0H9Z71PJK?tag=downsview03-20",
+   "postado_em": "2026-12-17T10:10:38.909953-05:00"
+  },
+  {
+   "numero": 23,
+   "produto": "Under Armour Men's Tech Golf Polo",
+   "preco_de": 45.0,
+   "preco_por": 17.81,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": "2026-12-26T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31mS7vJ1XVL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B01GH5KNR6?tag=downsview03-20",
+   "postado_em": "2026-12-17T10:10:38.909953-05:00"
+  },
+  {
+   "numero": 24,
+   "produto": "Sonic X Shadow Generations",
+   "preco_de": 49.99,
+   "preco_por": 19.99,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": "2026-12-31T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/515qs1HOL7L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0D6JKTRHP?tag=downsview03-20",
+   "postado_em": "2026-12-17T10:10:38.909953-05:00"
+  },
+  {
+   "numero": 25,
+   "produto": "Super Monkey Ball Banana Rumble: Launch Edition",
+   "preco_de": 49.99,
+   "preco_por": 19.99,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": "2026-12-31T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51xKkNSKdYL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CW3W97PS?tag=downsview03-20",
+   "postado_em": "2026-12-17T10:10:38.909953-05:00"
+  },
   {
    "numero": 16,
    "produto": "Dockers Men's Relaxed Fit Comfort Khaki Pants",
@@ -282,6 +347,11 @@
   "17": "https://www.amazon.com/dp/B076CJQR1T?tag=downsview03-20",
   "18": "https://www.amazon.com/dp/B074P8MZW9?tag=downsview03-20",
   "19": "https://www.amazon.com/dp/B0FHJ7TKZM?tag=downsview03-20",
-  "20": "https://www.amazon.com/dp/B09743F8P6?tag=downsview03-20"
+  "20": "https://www.amazon.com/dp/B09743F8P6?tag=downsview03-20",
+  "21": "https://www.amazon.com/dp/B00394TDB6?tag=downsview03-20",
+  "22": "https://www.amazon.com/dp/B0H9Z71PJK?tag=downsview03-20",
+  "23": "https://www.amazon.com/dp/B01GH5KNR6?tag=downsview03-20",
+  "24": "https://www.amazon.com/dp/B0D6JKTRHP?tag=downsview03-20",
+  "25": "https://www.amazon.com/dp/B0CW3W97PS?tag=downsview03-20"
  }
 }

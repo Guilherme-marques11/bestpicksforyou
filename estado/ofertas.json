@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 16,
+  "proximo_numero": 21,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -255,6 +255,86 @@
       "numero": 15,
       "preparado_em": "2026-12-16T20:41:15.759256-05:00",
       "postado_em": "2026-12-16T20:41:50.219329-05:00"
+    },
+    "B00XR8K3QS": {
+      "produto": "Dockers Men's Relaxed Fit Comfort Khaki Pants",
+      "preco_de": 80.0,
+      "preco_por": 19.96,
+      "desconto": 75,
+      "link": "https://www.amazon.com/dp/B00XR8K3QS?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31s0VA9D+OL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B00XR8K3QS",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 16,
+      "preparado_em": "2026-12-17T02:00:38.663884-05:00"
+    },
+    "B076CJQR1T": {
+      "produto": "JENN ARDOR Stiletto High Heel Shoes For Women: Pointed",
+      "preco_de": 59.99,
+      "preco_por": 22.75,
+      "desconto": 62,
+      "link": "https://www.amazon.com/dp/B076CJQR1T?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/417x+IAKwZL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B076CJQR1T",
+      "categoria": "shoes",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 17,
+      "preparado_em": "2026-12-17T02:00:38.663884-05:00"
+    },
+    "B074P8MZW9": {
+      "produto": "Franklin Sports x-40 Performance Outdoor Pickleballs",
+      "preco_de": 39.99,
+      "preco_por": 15.52,
+      "desconto": 61,
+      "link": "https://www.amazon.com/dp/B074P8MZW9?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/41-lxmESKAL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B074P8MZW9",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 18,
+      "preparado_em": "2026-12-17T02:00:38.663884-05:00"
+    },
+    "B0FHJ7TKZM": {
+      "produto": "Ring Battery Doorbell 2K",
+      "preco_de": 99.99,
+      "preco_por": 39.99,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0FHJ7TKZM?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/21lc6l7V1ZL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0FHJ7TKZM",
+      "categoria": "electronics",
+      "termina_em": "2026-12-25T05:00:00.000Z",
+      "so_prime": false,
+      "numero": 19,
+      "preparado_em": "2026-12-17T02:00:38.663884-05:00"
+    },
+    "B09743F8P6": {
+      "produto": "Elden Ring",
+      "preco_de": 49.99,
+      "preco_por": 19.93,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B09743F8P6?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ZVqBqFlkL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B09743F8P6",
+      "categoria": "video-games",
+      "termina_em": "2026-12-20T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 20,
+      "preparado_em": "2026-12-17T02:00:38.663884-05:00"
     }
   }
 }

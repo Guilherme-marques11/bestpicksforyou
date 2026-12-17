@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-16T20:41:50.220864-05:00",
+ "atualizado_em": "2026-12-17T02:00:40.928075-05:00",
  "ofertas": [
+  {
+   "numero": 16,
+   "produto": "Dockers Men's Relaxed Fit Comfort Khaki Pants",
+   "preco_de": 80.0,
+   "preco_por": 19.96,
+   "desconto": 75,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31s0VA9D+OL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00XR8K3QS?tag=downsview03-20",
+   "postado_em": "2026-12-17T02:00:38.663884-05:00"
+  },
+  {
+   "numero": 17,
+   "produto": "JENN ARDOR Stiletto High Heel Shoes For Women: Pointed",
+   "preco_de": 59.99,
+   "preco_por": 22.75,
+   "desconto": 62,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/417x+IAKwZL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B076CJQR1T?tag=downsview03-20",
+   "postado_em": "2026-12-17T02:00:38.663884-05:00"
+  },
+  {
+   "numero": 18,
+   "produto": "Franklin Sports x-40 Performance Outdoor Pickleballs",
+   "preco_de": 39.99,
+   "preco_por": 15.52,
+   "desconto": 61,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41-lxmESKAL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B074P8MZW9?tag=downsview03-20",
+   "postado_em": "2026-12-17T02:00:38.663884-05:00"
+  },
+  {
+   "numero": 19,
+   "produto": "Ring Battery Doorbell 2K",
+   "preco_de": 99.99,
+   "preco_por": 39.99,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": "2026-12-25T05:00:00.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/21lc6l7V1ZL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FHJ7TKZM?tag=downsview03-20",
+   "postado_em": "2026-12-17T02:00:38.663884-05:00"
+  },
+  {
+   "numero": 20,
+   "produto": "Elden Ring",
+   "preco_de": 49.99,
+   "preco_por": 19.93,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": "2026-12-20T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41ZVqBqFlkL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B09743F8P6?tag=downsview03-20",
+   "postado_em": "2026-12-17T02:00:38.663884-05:00"
+  },
   {
    "numero": 11,
    "produto": "Blink Outdoor 4",
@@ -212,6 +277,11 @@
   "12": "https://www.amazon.com/dp/B0F3D7SK4Q?tag=downsview03-20",
   "13": "https://www.amazon.com/dp/B0DQSGM76Q?tag=downsview03-20",
   "14": "https://www.amazon.com/dp/B0GXSJ98G2?tag=downsview03-20",
-  "15": "https://www.amazon.com/dp/B08J8H7BQG?tag=downsview03-20"
+  "15": "https://www.amazon.com/dp/B08J8H7BQG?tag=downsview03-20",
+  "16": "https://www.amazon.com/dp/B00XR8K3QS?tag=downsview03-20",
+  "17": "https://www.amazon.com/dp/B076CJQR1T?tag=downsview03-20",
+  "18": "https://www.amazon.com/dp/B074P8MZW9?tag=downsview03-20",
+  "19": "https://www.amazon.com/dp/B0FHJ7TKZM?tag=downsview03-20",
+  "20": "https://www.amazon.com/dp/B09743F8P6?tag=downsview03-20"
  }
 }

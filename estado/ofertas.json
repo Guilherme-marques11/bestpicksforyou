@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 51,
+  "proximo_numero": 56,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -850,6 +850,86 @@
       "numero": 50,
       "preparado_em": "2026-12-18T12:07:38.441338-05:00",
       "postado_em": "2026-12-18T12:10:00.153061-05:00"
+    },
+    "B0DLHCYX6W": {
+      "produto": "Fisher-Price Wood Montessori Stacking Shapes Learning Activity",
+      "preco_de": 12.73,
+      "preco_por": 4.96,
+      "desconto": 61,
+      "link": "https://www.amazon.com/dp/B0DLHCYX6W?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/51XLf6iyuiL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DLHCYX6W",
+      "categoria": "toys",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 51,
+      "preparado_em": "2026-12-18T17:07:22.423071-05:00"
+    },
+    "B087C9K9HT": {
+      "produto": "Calvin Klein Men's Micro Stretch 3-Pack Boxer Brief",
+      "preco_de": 47.5,
+      "preco_por": 21.0,
+      "desconto": 56,
+      "link": "https://www.amazon.com/dp/B087C9K9HT?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31gbohujTiL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B087C9K9HT",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 52,
+      "preparado_em": "2026-12-18T17:07:22.423071-05:00"
+    },
+    "B0CBNKV9ZS": {
+      "produto": "Calvin Klein Men's Millie 2 in 1 Mini Satchel Crossbody Handbag",
+      "preco_de": 148.0,
+      "preco_por": 66.53,
+      "desconto": 55,
+      "link": "https://www.amazon.com/dp/B0CBNKV9ZS?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31XFxKPd+YL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CBNKV9ZS",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 53,
+      "preparado_em": "2026-12-18T17:07:22.423071-05:00"
+    },
+    "B08R6KMBQT": {
+      "produto": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer",
+      "preco_de": 129.99,
+      "preco_por": 59.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B08R6KMBQT?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41pfhzKpSNL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B08R6KMBQT",
+      "categoria": "home",
+      "termina_em": "2026-12-20T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 54,
+      "preparado_em": "2026-12-18T17:07:22.423071-05:00"
+    },
+    "B004U3Y8OM": {
+      "produto": "Nature Made Vitamin D3 1000 IU",
+      "preco_de": 19.29,
+      "preco_por": 8.89,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B004U3Y8OM?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41onyKf1B1L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B004U3Y8OM",
+      "categoria": "health-personal-care",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 55,
+      "preparado_em": "2026-12-18T17:07:22.423071-05:00"
     }
   }
 }

@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-18T12:10:00.157648-05:00",
+ "atualizado_em": "2026-12-18T17:07:25.680941-05:00",
  "ofertas": [
+  {
+   "numero": 51,
+   "produto": "Fisher-Price Wood Montessori Stacking Shapes Learning Activity",
+   "preco_de": 12.73,
+   "preco_por": 4.96,
+   "desconto": 61,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51XLf6iyuiL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DLHCYX6W?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-18T17:07:22.423071-05:00"
+  },
+  {
+   "numero": 52,
+   "produto": "Calvin Klein Men's Micro Stretch 3-Pack Boxer Brief",
+   "preco_de": 47.5,
+   "preco_por": 21.0,
+   "desconto": 56,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31gbohujTiL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B087C9K9HT?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-18T17:07:22.423071-05:00"
+  },
+  {
+   "numero": 53,
+   "produto": "Calvin Klein Men's Millie 2 in 1 Mini Satchel Crossbody Handbag",
+   "preco_de": 148.0,
+   "preco_por": 66.53,
+   "desconto": 55,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31XFxKPd+YL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CBNKV9ZS?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-18T17:07:22.423071-05:00"
+  },
+  {
+   "numero": 54,
+   "produto": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer",
+   "preco_de": 129.99,
+   "preco_por": 59.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": "2026-12-20T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41pfhzKpSNL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B08R6KMBQT?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-18T17:07:22.423071-05:00"
+  },
+  {
+   "numero": 55,
+   "produto": "Nature Made Vitamin D3 1000 IU",
+   "preco_de": 19.29,
+   "preco_por": 8.89,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41onyKf1B1L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B004U3Y8OM?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-18T17:07:22.423071-05:00"
+  },
   {
    "numero": 46,
    "produto": "HUGGIES 6-Pack Character Socks",
@@ -702,6 +767,11 @@
   "47": "https://www.amazon.com/dp/B07NKRC7QR?tag=bestpicks06bb-20",
   "48": "https://www.amazon.com/dp/B0HGNPTSMT?tag=bestpicks06bb-20",
   "49": "https://www.amazon.com/dp/B0C1QQYP53?tag=bestpicks06bb-20",
-  "50": "https://www.amazon.com/dp/B0C1QWWZR4?tag=bestpicks06bb-20"
+  "50": "https://www.amazon.com/dp/B0C1QWWZR4?tag=bestpicks06bb-20",
+  "51": "https://www.amazon.com/dp/B0DLHCYX6W?tag=bestpicks06bb-20",
+  "52": "https://www.amazon.com/dp/B087C9K9HT?tag=bestpicks06bb-20",
+  "53": "https://www.amazon.com/dp/B0CBNKV9ZS?tag=bestpicks06bb-20",
+  "54": "https://www.amazon.com/dp/B08R6KMBQT?tag=bestpicks06bb-20",
+  "55": "https://www.amazon.com/dp/B004U3Y8OM?tag=bestpicks06bb-20"
  }
 }

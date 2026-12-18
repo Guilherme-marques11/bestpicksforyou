@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-17T20:08:20.508746-05:00",
+ "atualizado_em": "2026-12-18T08:07:26.536760-05:00",
  "ofertas": [
+  {
+   "numero": 41,
+   "produto": "WORX 12 Amp 7.5’’ Electric Lawn Edger & Trencher",
+   "preco_de": 129.99,
+   "preco_por": 39.99,
+   "desconto": 69,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41MG7kmu-PL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00Q6EH7DW?tag=downsview03-20",
+   "postado_em": "2026-12-18T08:07:24.219916-05:00"
+  },
+  {
+   "numero": 42,
+   "produto": "Michael Kors Corey Three-Hand Black Leather Watch",
+   "preco_de": 200.0,
+   "preco_por": 80.0,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41EcLx2hViL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DP5J84FG?tag=downsview03-20",
+   "postado_em": "2026-12-18T08:07:24.219916-05:00"
+  },
+  {
+   "numero": 43,
+   "produto": "Levi's® Faux Leather Bomber Jacket Brown LG",
+   "preco_de": 119.99,
+   "preco_por": 51.29,
+   "desconto": 57,
+   "cupom": null,
+   "termina_em": "2027-01-01T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41+WEphRaKL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0C5Y5G2VM?tag=downsview03-20",
+   "postado_em": "2026-12-18T08:07:24.219916-05:00"
+  },
+  {
+   "numero": 44,
+   "produto": "Vepose Women's Black Pu Low Heel Short Western Ankle Boots",
+   "preco_de": 89.99,
+   "preco_por": 39.98,
+   "desconto": 56,
+   "cupom": null,
+   "termina_em": "2026-12-24T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31RMYaii8BL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B08939QYL8?tag=downsview03-20",
+   "postado_em": "2026-12-18T08:07:24.219916-05:00"
+  },
+  {
+   "numero": 45,
+   "produto": "Amazon Fire TV Stick HD",
+   "preco_de": 39.99,
+   "preco_por": 17.99,
+   "desconto": 55,
+   "cupom": null,
+   "termina_em": "2027-01-01T07:55:00.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/313YUMUXo8L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJGDC3BD?tag=downsview03-20",
+   "postado_em": "2026-12-18T08:07:24.219916-05:00"
+  },
   {
    "numero": 36,
    "produto": "HUGGIES Bodysuit",
@@ -562,6 +627,11 @@
   "37": "https://www.amazon.com/dp/B07QX5YF8S?tag=downsview03-20",
   "38": "https://www.amazon.com/dp/B0893B43YN?tag=downsview03-20",
   "39": "https://www.amazon.com/dp/B00AHAJDQU?tag=downsview03-20",
-  "40": "https://www.amazon.com/dp/B0FGFJR7K8?tag=downsview03-20"
+  "40": "https://www.amazon.com/dp/B0FGFJR7K8?tag=downsview03-20",
+  "41": "https://www.amazon.com/dp/B00Q6EH7DW?tag=downsview03-20",
+  "42": "https://www.amazon.com/dp/B0DP5J84FG?tag=downsview03-20",
+  "43": "https://www.amazon.com/dp/B0C5Y5G2VM?tag=downsview03-20",
+  "44": "https://www.amazon.com/dp/B08939QYL8?tag=downsview03-20",
+  "45": "https://www.amazon.com/dp/B0DJGDC3BD?tag=downsview03-20"
  }
 }

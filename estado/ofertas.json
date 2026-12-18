@@ -780,7 +780,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 46,
-      "preparado_em": "2026-12-18T12:07:38.441338-05:00"
+      "preparado_em": "2026-12-18T12:07:38.441338-05:00",
+      "postado_em": "2026-12-18T12:10:00.153061-05:00"
     },
     "B07NKRC7QR": {
       "produto": "Calvin Klein Men's Cotton Classics 5-pack Boxer Brief",
@@ -796,7 +797,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 47,
-      "preparado_em": "2026-12-18T12:07:38.441338-05:00"
+      "preparado_em": "2026-12-18T12:07:38.441338-05:00",
+      "postado_em": "2026-12-18T12:10:00.153061-05:00"
     },
     "B0HGNPTSMT": {
       "produto": "Dyson V9 Motorbar™ Cordless Vacuum",
@@ -812,7 +814,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 48,
-      "preparado_em": "2026-12-18T12:07:38.441338-05:00"
+      "preparado_em": "2026-12-18T12:07:38.441338-05:00",
+      "postado_em": "2026-12-18T12:10:00.153061-05:00"
     },
     "B0C1QQYP53": {
       "produto": "JBL Tune Flex",
@@ -828,7 +831,8 @@
       "termina_em": "2026-12-31T07:59:59.000Z",
       "so_prime": false,
       "numero": 49,
-      "preparado_em": "2026-12-18T12:07:38.441338-05:00"
+      "preparado_em": "2026-12-18T12:07:38.441338-05:00",
+      "postado_em": "2026-12-18T12:10:00.153061-05:00"
     },
     "B0C1QWWZR4": {
       "produto": "JBL Tune Buds",
@@ -844,7 +848,8 @@
       "termina_em": "2026-12-31T07:59:59.000Z",
       "so_prime": false,
       "numero": 50,
-      "preparado_em": "2026-12-18T12:07:38.441338-05:00"
+      "preparado_em": "2026-12-18T12:07:38.441338-05:00",
+      "postado_em": "2026-12-18T12:10:00.153061-05:00"
     }
   }
 }

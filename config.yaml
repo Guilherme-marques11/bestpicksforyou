@@ -38,7 +38,7 @@ ofertas:
   fonte: "amazonoffercode"
   # Sua tag de Associado da Amazon. Se um link amazon.com da planilha vier sem
   # tag (ou com outra), o robô coloca esta automaticamente.
-  amazon_tag: "downsview03-20"
+  amazon_tag: "bestpicks06bb-20"
   # De onde ler as ofertas. Se a variável OFERTAS_CSV_URL estiver definida
   # (link de planilha do Google publicada como CSV), ela tem prioridade.
   arquivo_csv: "ofertas.csv"

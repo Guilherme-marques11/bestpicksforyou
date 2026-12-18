@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-17T17:08:00.841909-05:00",
+ "atualizado_em": "2026-12-17T20:07:31.610736-05:00",
  "ofertas": [
+  {
+   "numero": 36,
+   "produto": "HUGGIES Bodysuit",
+   "preco_de": 40.0,
+   "preco_por": 16.42,
+   "desconto": 59,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41EmEIBsTRL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0GYGCJCPZ?tag=downsview03-20",
+   "postado_em": "2026-12-17T20:07:28.724535-05:00"
+  },
+  {
+   "numero": 37,
+   "produto": "Dockers Men's Ultimate Straight Fit Supreme Flex Shorts",
+   "preco_de": 60.0,
+   "preco_por": 24.99,
+   "desconto": 58,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31I9KmMf11L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B07QX5YF8S?tag=downsview03-20",
+   "postado_em": "2026-12-17T20:07:28.724535-05:00"
+  },
+  {
+   "numero": 38,
+   "produto": "Vepose Women's Black Pu Low Heel Short Western Ankle Boots",
+   "preco_de": 89.99,
+   "preco_por": 39.98,
+   "desconto": 56,
+   "cupom": null,
+   "termina_em": "2026-12-24T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31RMYaii8BL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0893B43YN?tag=downsview03-20",
+   "postado_em": "2026-12-17T20:07:28.724535-05:00"
+  },
+  {
+   "numero": 39,
+   "produto": "Crayola Pip-Squeaks Washable Markers 65ct",
+   "preco_de": 24.55,
+   "preco_por": 10.99,
+   "desconto": 55,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51ijgi3bXmL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00AHAJDQU?tag=downsview03-20",
+   "postado_em": "2026-12-17T20:07:28.724535-05:00"
+  },
+  {
+   "numero": 40,
+   "produto": "HUGGIES 4-Pack Flannel Receiving Blankets",
+   "preco_de": 32.0,
+   "preco_por": 14.37,
+   "desconto": 55,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31gH95sXEqL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FGFJR7K8?tag=downsview03-20",
+   "postado_em": "2026-12-17T20:07:28.724535-05:00"
+  },
   {
    "numero": 31,
    "produto": "Dockers Men's Relaxed Fit Comfort Khaki Pants",
@@ -492,6 +557,11 @@
   "32": "https://www.amazon.com/dp/B0FN7QGW7D?tag=downsview03-20",
   "33": "https://www.amazon.com/dp/B0DXM9Y8J1?tag=downsview03-20",
   "34": "https://www.amazon.com/dp/B0828BJGD2?tag=downsview03-20",
-  "35": "https://www.amazon.com/dp/B0FYPGR48K?tag=downsview03-20"
+  "35": "https://www.amazon.com/dp/B0FYPGR48K?tag=downsview03-20",
+  "36": "https://www.amazon.com/dp/B0GYGCJCPZ?tag=downsview03-20",
+  "37": "https://www.amazon.com/dp/B07QX5YF8S?tag=downsview03-20",
+  "38": "https://www.amazon.com/dp/B0893B43YN?tag=downsview03-20",
+  "39": "https://www.amazon.com/dp/B00AHAJDQU?tag=downsview03-20",
+  "40": "https://www.amazon.com/dp/B0FGFJR7K8?tag=downsview03-20"
  }
 }

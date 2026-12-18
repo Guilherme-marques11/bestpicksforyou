@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 36,
+  "proximo_numero": 41,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -595,6 +595,86 @@
       "numero": 35,
       "preparado_em": "2026-12-17T17:07:26.163870-05:00",
       "postado_em": "2026-12-17T17:08:00.836485-05:00"
+    },
+    "B0GYGCJCPZ": {
+      "produto": "HUGGIES Bodysuit",
+      "preco_de": 40.0,
+      "preco_por": 16.42,
+      "desconto": 59,
+      "link": "https://www.amazon.com/dp/B0GYGCJCPZ?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/41EmEIBsTRL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0GYGCJCPZ",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 36,
+      "preparado_em": "2026-12-17T20:07:28.724535-05:00"
+    },
+    "B07QX5YF8S": {
+      "produto": "Dockers Men's Ultimate Straight Fit Supreme Flex Shorts",
+      "preco_de": 60.0,
+      "preco_por": 24.99,
+      "desconto": 58,
+      "link": "https://www.amazon.com/dp/B07QX5YF8S?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31I9KmMf11L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B07QX5YF8S",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 37,
+      "preparado_em": "2026-12-17T20:07:28.724535-05:00"
+    },
+    "B0893B43YN": {
+      "produto": "Vepose Women's Black Pu Low Heel Short Western Ankle Boots",
+      "preco_de": 89.99,
+      "preco_por": 39.98,
+      "desconto": 56,
+      "link": "https://www.amazon.com/dp/B0893B43YN?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31RMYaii8BL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0893B43YN",
+      "categoria": "shoes",
+      "termina_em": "2026-12-24T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 38,
+      "preparado_em": "2026-12-17T20:07:28.724535-05:00"
+    },
+    "B00AHAJDQU": {
+      "produto": "Crayola Pip-Squeaks Washable Markers 65ct",
+      "preco_de": 24.55,
+      "preco_por": 10.99,
+      "desconto": 55,
+      "link": "https://www.amazon.com/dp/B00AHAJDQU?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/51ijgi3bXmL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B00AHAJDQU",
+      "categoria": "toys",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 39,
+      "preparado_em": "2026-12-17T20:07:28.724535-05:00"
+    },
+    "B0FGFJR7K8": {
+      "produto": "HUGGIES 4-Pack Flannel Receiving Blankets",
+      "preco_de": 32.0,
+      "preco_por": 14.37,
+      "desconto": 55,
+      "link": "https://www.amazon.com/dp/B0FGFJR7K8?tag=downsview03-20",
+      "imagem": "https://m.media-amazon.com/images/I/31gH95sXEqL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0FGFJR7K8",
+      "categoria": "baby",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 40,
+      "preparado_em": "2026-12-17T20:07:28.724535-05:00"
     }
   }
 }

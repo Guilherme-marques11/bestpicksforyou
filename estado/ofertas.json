@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 66,
+  "proximo_numero": 71,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1105,6 +1105,86 @@
       "numero": 65,
       "preparado_em": "2026-12-19T08:07:23.295849-05:00",
       "postado_em": "2026-12-19T08:08:05.846173-05:00"
+    },
+    "B08J8GZXKZ": {
+      "produto": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set",
+      "preco_de": 34.99,
+      "preco_por": 15.53,
+      "desconto": 56,
+      "link": "https://www.amazon.com/dp/B08J8GZXKZ?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31emXxeWeeL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B08J8GZXKZ",
+      "categoria": "home",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 66,
+      "preparado_em": "2026-12-19T12:07:22.790903-05:00"
+    },
+    "B08Q7K2V57": {
+      "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+      "preco_de": 48.0,
+      "preco_por": 21.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B08Q7K2V57?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31OJO31Lk-L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B08Q7K2V57",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 67,
+      "preparado_em": "2026-12-19T12:07:22.790903-05:00"
+    },
+    "B009CTUGX6": {
+      "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
+      "preco_de": 48.0,
+      "preco_por": 21.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B009CTUGX6?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31ny2HAkOhL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B009CTUGX6",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 68,
+      "preparado_em": "2026-12-19T12:07:22.790903-05:00"
+    },
+    "B0DKW9TJ23": {
+      "produto": "Resident Evil 7 biohazard Gold Edition",
+      "preco_de": 29.99,
+      "preco_por": 13.99,
+      "desconto": 53,
+      "link": "https://www.amazon.com/dp/B0DKW9TJ23?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41TsF+cDqPL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DKW9TJ23",
+      "categoria": "video-games",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 69,
+      "preparado_em": "2026-12-19T12:07:22.790903-05:00"
+    },
+    "B0DZHR44J9": {
+      "produto": "Bose QuietComfort Headphones",
+      "preco_de": 359.0,
+      "preco_por": 167.0,
+      "desconto": 53,
+      "link": "https://www.amazon.com/dp/B0DZHR44J9?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/319BtflWTuL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DZHR44J9",
+      "categoria": "electronics",
+      "termina_em": "2026-12-31T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 70,
+      "preparado_em": "2026-12-19T12:07:22.790903-05:00"
     }
   }
 }

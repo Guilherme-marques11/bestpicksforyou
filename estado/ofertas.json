@@ -1120,7 +1120,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 66,
-      "preparado_em": "2026-12-19T12:07:22.790903-05:00"
+      "preparado_em": "2026-12-19T12:07:22.790903-05:00",
+      "postado_em": "2026-12-19T12:08:04.906646-05:00"
     },
     "B08Q7K2V57": {
       "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
@@ -1136,7 +1137,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 67,
-      "preparado_em": "2026-12-19T12:07:22.790903-05:00"
+      "preparado_em": "2026-12-19T12:07:22.790903-05:00",
+      "postado_em": "2026-12-19T12:08:04.906646-05:00"
     },
     "B009CTUGX6": {
       "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
@@ -1152,7 +1154,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 68,
-      "preparado_em": "2026-12-19T12:07:22.790903-05:00"
+      "preparado_em": "2026-12-19T12:07:22.790903-05:00",
+      "postado_em": "2026-12-19T12:08:04.906646-05:00"
     },
     "B0DKW9TJ23": {
       "produto": "Resident Evil 7 biohazard Gold Edition",
@@ -1168,7 +1171,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 69,
-      "preparado_em": "2026-12-19T12:07:22.790903-05:00"
+      "preparado_em": "2026-12-19T12:07:22.790903-05:00",
+      "postado_em": "2026-12-19T12:08:04.906646-05:00"
     },
     "B0DZHR44J9": {
       "produto": "Bose QuietComfort Headphones",
@@ -1184,7 +1188,8 @@
       "termina_em": "2026-12-31T07:59:59.000Z",
       "so_prime": false,
       "numero": 70,
-      "preparado_em": "2026-12-19T12:07:22.790903-05:00"
+      "preparado_em": "2026-12-19T12:07:22.790903-05:00",
+      "postado_em": "2026-12-19T12:08:04.906646-05:00"
     }
   }
 }

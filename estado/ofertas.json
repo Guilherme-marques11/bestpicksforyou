@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 61,
+  "proximo_numero": 66,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1020,6 +1020,86 @@
       "numero": 60,
       "preparado_em": "2026-12-18T20:07:30.243430-05:00",
       "postado_em": "2026-12-18T20:08:13.590658-05:00"
+    },
+    "B0HLD7PC4V": {
+      "produto": "AI Smart Glasses with Camera,4K HD Photo&EIS Video,AI Voice Assistant",
+      "preco_de": 299.99,
+      "preco_por": 99.99,
+      "desconto": 67,
+      "link": "https://www.amazon.com/dp/B0HLD7PC4V?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41byFIRQhZL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0HLD7PC4V",
+      "categoria": "electronics",
+      "termina_em": "2026-12-29T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 61,
+      "preparado_em": "2026-12-19T08:07:23.295849-05:00"
+    },
+    "B0F253LYCJ": {
+      "produto": "Raidou: Remastered",
+      "preco_de": 49.99,
+      "preco_por": 19.99,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0F253LYCJ?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/51kbJyTWfTL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0F253LYCJ",
+      "categoria": "video-games",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 62,
+      "preparado_em": "2026-12-19T08:07:23.295849-05:00"
+    },
+    "B09715G57M": {
+      "produto": "Keurig K-Express Compact Single Serve Coffee Maker",
+      "preco_de": 109.99,
+      "preco_por": 49.99,
+      "desconto": 55,
+      "link": "https://www.amazon.com/dp/B09715G57M?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41AbVx6q9jL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B09715G57M",
+      "categoria": "home",
+      "termina_em": "2026-12-20T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 63,
+      "preparado_em": "2026-12-19T08:07:23.295849-05:00"
+    },
+    "B0921G4KV5": {
+      "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+      "preco_de": 48.0,
+      "preco_por": 21.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B0921G4KV5?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31MnJeFcqNL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0921G4KV5",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 64,
+      "preparado_em": "2026-12-19T08:07:23.295849-05:00"
+    },
+    "B0FBRX7L7C": {
+      "produto": "HBselect Jelly Bras for Women No Underwire Comfort Wireless Push Up…",
+      "preco_de": 42.99,
+      "preco_por": 19.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B0FBRX7L7C?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/311x2YZs+8L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0FBRX7L7C",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 65,
+      "preparado_em": "2026-12-19T08:07:23.295849-05:00"
     }
   }
 }

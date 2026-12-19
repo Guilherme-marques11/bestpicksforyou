@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-18T20:08:13.600030-05:00",
+ "atualizado_em": "2026-12-19T08:07:26.740546-05:00",
  "ofertas": [
+  {
+   "numero": 61,
+   "produto": "AI Smart Glasses with Camera,4K HD Photo&EIS Video,AI Voice Assistant",
+   "preco_de": 299.99,
+   "preco_por": 99.99,
+   "desconto": 67,
+   "cupom": null,
+   "termina_em": "2026-12-29T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41byFIRQhZL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0HLD7PC4V?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T08:07:23.295849-05:00"
+  },
+  {
+   "numero": 62,
+   "produto": "Raidou: Remastered",
+   "preco_de": 49.99,
+   "preco_por": 19.99,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51kbJyTWfTL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0F253LYCJ?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T08:07:23.295849-05:00"
+  },
+  {
+   "numero": 63,
+   "produto": "Keurig K-Express Compact Single Serve Coffee Maker",
+   "preco_de": 109.99,
+   "preco_por": 49.99,
+   "desconto": 55,
+   "cupom": null,
+   "termina_em": "2026-12-20T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41AbVx6q9jL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B09715G57M?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T08:07:23.295849-05:00"
+  },
+  {
+   "numero": 64,
+   "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31MnJeFcqNL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0921G4KV5?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T08:07:23.295849-05:00"
+  },
+  {
+   "numero": 65,
+   "produto": "HBselect Jelly Bras for Women No Underwire Comfort Wireless Push Up…",
+   "preco_de": 42.99,
+   "preco_por": 19.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/311x2YZs+8L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FBRX7L7C?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T08:07:23.295849-05:00"
+  },
   {
    "numero": 56,
    "produto": "Ring Battery Doorbell 2K",
@@ -842,6 +907,11 @@
   "57": "https://www.amazon.com/dp/B0FWC51W4Q?tag=bestpicks06bb-20",
   "58": "https://www.amazon.com/dp/B08JGBB9N1?tag=bestpicks06bb-20",
   "59": "https://www.amazon.com/dp/B09C13PZX7?tag=bestpicks06bb-20",
-  "60": "https://www.amazon.com/dp/B000I0TZO4?tag=bestpicks06bb-20"
+  "60": "https://www.amazon.com/dp/B000I0TZO4?tag=bestpicks06bb-20",
+  "61": "https://www.amazon.com/dp/B0HLD7PC4V?tag=bestpicks06bb-20",
+  "62": "https://www.amazon.com/dp/B0F253LYCJ?tag=bestpicks06bb-20",
+  "63": "https://www.amazon.com/dp/B09715G57M?tag=bestpicks06bb-20",
+  "64": "https://www.amazon.com/dp/B0921G4KV5?tag=bestpicks06bb-20",
+  "65": "https://www.amazon.com/dp/B0FBRX7L7C?tag=bestpicks06bb-20"
  }
 }

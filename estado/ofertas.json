@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 71,
+  "proximo_numero": 76,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1190,6 +1190,86 @@
       "numero": 70,
       "preparado_em": "2026-12-19T12:07:22.790903-05:00",
       "postado_em": "2026-12-19T12:08:04.906646-05:00"
+    },
+    "B0DJTYC626": {
+      "produto": "Levi's Women's A-Line Shorts",
+      "preco_de": 54.95,
+      "preco_por": 21.98,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0DJTYC626?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31a8Y4ngYwL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DJTYC626",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 71,
+      "preparado_em": "2026-12-19T17:07:23.112755-05:00"
+    },
+    "B009CTUGZ4": {
+      "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
+      "preco_de": 48.0,
+      "preco_por": 21.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B009CTUGZ4?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31dHyxPfaQL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B009CTUGZ4",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 72,
+      "preparado_em": "2026-12-19T17:07:23.112755-05:00"
+    },
+    "B0F2LCBKVN": {
+      "produto": "Bose QuietComfort Headphones",
+      "preco_de": 359.0,
+      "preco_por": 167.0,
+      "desconto": 53,
+      "link": "https://www.amazon.com/dp/B0F2LCBKVN?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Jpe3uFlEL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0F2LCBKVN",
+      "categoria": "electronics",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 73,
+      "preparado_em": "2026-12-19T17:07:23.112755-05:00"
+    },
+    "B0DKWQ5WSZ": {
+      "produto": "Resident Evil 3",
+      "preco_de": 29.99,
+      "preco_por": 13.99,
+      "desconto": 53,
+      "link": "https://www.amazon.com/dp/B0DKWQ5WSZ?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/51x0E99EEIL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DKWQ5WSZ",
+      "categoria": "video-games",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 74,
+      "preparado_em": "2026-12-19T17:07:23.112755-05:00"
+    },
+    "B0DXXYS4BJ": {
+      "produto": "Roku Streaming Stick HD with Voice Remote",
+      "preco_de": 39.99,
+      "preco_por": 19.0,
+      "desconto": 52,
+      "link": "https://www.amazon.com/dp/B0DXXYS4BJ?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41e-agPzh7L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DXXYS4BJ",
+      "categoria": "electronics",
+      "termina_em": "2026-12-20T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 75,
+      "preparado_em": "2026-12-19T17:07:23.112755-05:00"
     }
   }
 }

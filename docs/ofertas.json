@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-19T12:08:05.212424-05:00",
+ "atualizado_em": "2026-12-19T17:07:26.256971-05:00",
  "ofertas": [
+  {
+   "numero": 71,
+   "produto": "Levi's Women's A-Line Shorts",
+   "preco_de": 54.95,
+   "preco_por": 21.98,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31a8Y4ngYwL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJTYC626?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T17:07:23.112755-05:00"
+  },
+  {
+   "numero": 72,
+   "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31dHyxPfaQL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B009CTUGZ4?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T17:07:23.112755-05:00"
+  },
+  {
+   "numero": 73,
+   "produto": "Bose QuietComfort Headphones",
+   "preco_de": 359.0,
+   "preco_por": 167.0,
+   "desconto": 53,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31Jpe3uFlEL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0F2LCBKVN?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T17:07:23.112755-05:00"
+  },
+  {
+   "numero": 74,
+   "produto": "Resident Evil 3",
+   "preco_de": 29.99,
+   "preco_por": 13.99,
+   "desconto": 53,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51x0E99EEIL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DKWQ5WSZ?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T17:07:23.112755-05:00"
+  },
+  {
+   "numero": 75,
+   "produto": "Roku Streaming Stick HD with Voice Remote",
+   "preco_de": 39.99,
+   "preco_por": 19.0,
+   "desconto": 52,
+   "cupom": null,
+   "termina_em": "2026-12-20T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41e-agPzh7L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DXXYS4BJ?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T17:07:23.112755-05:00"
+  },
   {
    "numero": 66,
    "produto": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set",
@@ -982,6 +1047,11 @@
   "67": "https://www.amazon.com/dp/B08Q7K2V57?tag=bestpicks06bb-20",
   "68": "https://www.amazon.com/dp/B009CTUGX6?tag=bestpicks06bb-20",
   "69": "https://www.amazon.com/dp/B0DKW9TJ23?tag=bestpicks06bb-20",
-  "70": "https://www.amazon.com/dp/B0DZHR44J9?tag=bestpicks06bb-20"
+  "70": "https://www.amazon.com/dp/B0DZHR44J9?tag=bestpicks06bb-20",
+  "71": "https://www.amazon.com/dp/B0DJTYC626?tag=bestpicks06bb-20",
+  "72": "https://www.amazon.com/dp/B009CTUGZ4?tag=bestpicks06bb-20",
+  "73": "https://www.amazon.com/dp/B0F2LCBKVN?tag=bestpicks06bb-20",
+  "74": "https://www.amazon.com/dp/B0DKWQ5WSZ?tag=bestpicks06bb-20",
+  "75": "https://www.amazon.com/dp/B0DXXYS4BJ?tag=bestpicks06bb-20"
  }
 }

@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-18T17:07:59.640973-05:00",
+ "atualizado_em": "2026-12-18T20:07:34.354439-05:00",
  "ofertas": [
+  {
+   "numero": 56,
+   "produto": "Ring Battery Doorbell 2K",
+   "preco_de": 99.99,
+   "preco_por": 39.99,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": "2026-12-25T05:00:00.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/21ZwxSWMsSL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0G2D1R15Q?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-18T20:07:30.243430-05:00"
+  },
+  {
+   "numero": 57,
+   "produto": "Zeagoo Tank Tops for Women V Neck Sleeveless Double Lined Tanks Cute…",
+   "preco_de": 19.99,
+   "preco_por": 8.99,
+   "desconto": 55,
+   "cupom": null,
+   "termina_em": "2026-12-25T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41k+FGYCW6L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FWC51W4Q?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-18T20:07:30.243430-05:00"
+  },
+  {
+   "numero": 58,
+   "produto": "BALENNZ Mens Athletic Shorts with Pockets Quick Dry Workout Shorts…",
+   "preco_de": 43.99,
+   "preco_por": 19.97,
+   "desconto": 55,
+   "cupom": null,
+   "termina_em": "2026-12-23T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31aX3iTPANL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B08JGBB9N1?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-18T20:07:30.243430-05:00"
+  },
+  {
+   "numero": 59,
+   "produto": "Razer Basilisk V3 Customizable Ergonomic Gaming Mouse: Fastest Gaming…",
+   "preco_de": 69.99,
+   "preco_por": 32.99,
+   "desconto": 53,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31N1BZUZLwL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B09C13PZX7?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-18T20:07:30.243430-05:00"
+  },
+  {
+   "numero": 60,
+   "produto": "Sharpie Permanent Markers",
+   "preco_de": 10.47,
+   "preco_por": 4.87,
+   "desconto": 53,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41-TxziPFQL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B000I0TZO4?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-18T20:07:30.243430-05:00"
+  },
   {
    "numero": 51,
    "produto": "Fisher-Price Wood Montessori Stacking Shapes Learning Activity",
@@ -772,6 +837,11 @@
   "52": "https://www.amazon.com/dp/B087C9K9HT?tag=bestpicks06bb-20",
   "53": "https://www.amazon.com/dp/B0CBNKV9ZS?tag=bestpicks06bb-20",
   "54": "https://www.amazon.com/dp/B08R6KMBQT?tag=bestpicks06bb-20",
-  "55": "https://www.amazon.com/dp/B004U3Y8OM?tag=bestpicks06bb-20"
+  "55": "https://www.amazon.com/dp/B004U3Y8OM?tag=bestpicks06bb-20",
+  "56": "https://www.amazon.com/dp/B0G2D1R15Q?tag=bestpicks06bb-20",
+  "57": "https://www.amazon.com/dp/B0FWC51W4Q?tag=bestpicks06bb-20",
+  "58": "https://www.amazon.com/dp/B08JGBB9N1?tag=bestpicks06bb-20",
+  "59": "https://www.amazon.com/dp/B09C13PZX7?tag=bestpicks06bb-20",
+  "60": "https://www.amazon.com/dp/B000I0TZO4?tag=bestpicks06bb-20"
  }
 }

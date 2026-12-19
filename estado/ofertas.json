@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 56,
+  "proximo_numero": 61,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -935,6 +935,86 @@
       "numero": 55,
       "preparado_em": "2026-12-18T17:07:22.423071-05:00",
       "postado_em": "2026-12-18T17:07:59.575071-05:00"
+    },
+    "B0G2D1R15Q": {
+      "produto": "Ring Battery Doorbell 2K",
+      "preco_de": 99.99,
+      "preco_por": 39.99,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0G2D1R15Q?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/21ZwxSWMsSL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0G2D1R15Q",
+      "categoria": "electronics",
+      "termina_em": "2026-12-25T05:00:00.000Z",
+      "so_prime": false,
+      "numero": 56,
+      "preparado_em": "2026-12-18T20:07:30.243430-05:00"
+    },
+    "B0FWC51W4Q": {
+      "produto": "Zeagoo Tank Tops for Women V Neck Sleeveless Double Lined Tanks Cute…",
+      "preco_de": 19.99,
+      "preco_por": 8.99,
+      "desconto": 55,
+      "link": "https://www.amazon.com/dp/B0FWC51W4Q?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41k+FGYCW6L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0FWC51W4Q",
+      "categoria": "clothing",
+      "termina_em": "2026-12-25T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 57,
+      "preparado_em": "2026-12-18T20:07:30.243430-05:00"
+    },
+    "B08JGBB9N1": {
+      "produto": "BALENNZ Mens Athletic Shorts with Pockets Quick Dry Workout Shorts…",
+      "preco_de": 43.99,
+      "preco_por": 19.97,
+      "desconto": 55,
+      "link": "https://www.amazon.com/dp/B08JGBB9N1?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31aX3iTPANL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B08JGBB9N1",
+      "categoria": "clothing",
+      "termina_em": "2026-12-23T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 58,
+      "preparado_em": "2026-12-18T20:07:30.243430-05:00"
+    },
+    "B09C13PZX7": {
+      "produto": "Razer Basilisk V3 Customizable Ergonomic Gaming Mouse: Fastest Gaming…",
+      "preco_de": 69.99,
+      "preco_por": 32.99,
+      "desconto": 53,
+      "link": "https://www.amazon.com/dp/B09C13PZX7?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31N1BZUZLwL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B09C13PZX7",
+      "categoria": "video-games",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 59,
+      "preparado_em": "2026-12-18T20:07:30.243430-05:00"
+    },
+    "B000I0TZO4": {
+      "produto": "Sharpie Permanent Markers",
+      "preco_de": 10.47,
+      "preco_por": 4.87,
+      "desconto": 53,
+      "link": "https://www.amazon.com/dp/B000I0TZO4?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41-TxziPFQL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B000I0TZO4",
+      "categoria": "office",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 60,
+      "preparado_em": "2026-12-18T20:07:30.243430-05:00"
     }
   }
 }

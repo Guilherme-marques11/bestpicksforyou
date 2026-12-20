@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-20T12:08:03.690490-05:00",
+ "atualizado_em": "2026-12-20T17:07:27.676950-05:00",
  "ofertas": [
+  {
+   "numero": 91,
+   "produto": "Amazon Fire TV Stick 4K Select, start streaming in 4K",
+   "preco_de": 49.99,
+   "preco_por": 21.99,
+   "desconto": 56,
+   "cupom": null,
+   "termina_em": "2026-12-27T07:55:00.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31Z8JH8G5oL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0C6W3D4RM?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T17:07:24.372300-05:00"
+  },
+  {
+   "numero": 92,
+   "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31ar6ghnLqL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B08Q86H92W?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T17:07:24.372300-05:00"
+  },
+  {
+   "numero": 93,
+   "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41DpbDij+jL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B009CTUD0C?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T17:07:24.372300-05:00"
+  },
+  {
+   "numero": 94,
+   "produto": "Bonsai Tree Kit for Beginners & Plant Lovers",
+   "preco_de": 26.99,
+   "preco_por": 13.49,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": "2027-01-02T07:55:00.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51RrGBsjqCL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B06XH2ZDTM?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T17:07:24.372300-05:00"
+  },
+  {
+   "numero": 95,
+   "produto": "STANLEY Quencher H2.0 Flow State Tumbler",
+   "preco_de": 45.0,
+   "preco_por": 22.5,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": "2027-01-01T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31WY58YOvJL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CP9Z1S51?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T17:07:24.372300-05:00"
+  },
   {
    "numero": 86,
    "produto": "Just Dance 2027: Decades of Hits",
@@ -1262,6 +1327,11 @@
   "87": "https://www.amazon.com/dp/B0D1YFCK9M?tag=bestpicks06bb-20",
   "88": "https://www.amazon.com/dp/B0921XGBTM?tag=bestpicks06bb-20",
   "89": "https://www.amazon.com/dp/B07DMKK39Y?tag=bestpicks06bb-20",
-  "90": "https://www.amazon.com/dp/B09B8V1LZ3?tag=bestpicks06bb-20"
+  "90": "https://www.amazon.com/dp/B09B8V1LZ3?tag=bestpicks06bb-20",
+  "91": "https://www.amazon.com/dp/B0C6W3D4RM?tag=bestpicks06bb-20",
+  "92": "https://www.amazon.com/dp/B08Q86H92W?tag=bestpicks06bb-20",
+  "93": "https://www.amazon.com/dp/B009CTUD0C?tag=bestpicks06bb-20",
+  "94": "https://www.amazon.com/dp/B06XH2ZDTM?tag=bestpicks06bb-20",
+  "95": "https://www.amazon.com/dp/B0CP9Z1S51?tag=bestpicks06bb-20"
  }
 }

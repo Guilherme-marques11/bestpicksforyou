@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-19T20:08:32.341938-05:00",
+ "atualizado_em": "2026-12-20T08:07:22.305266-05:00",
  "ofertas": [
+  {
+   "numero": 81,
+   "produto": "EverFoams Women's Fuzzy Slippers Cozy House Shoes Cream White",
+   "preco_de": 35.99,
+   "preco_por": 13.97,
+   "desconto": 61,
+   "cupom": null,
+   "termina_em": "2026-12-30T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41RVjln9BxL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0BYNYWKC7?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T08:07:20.095473-05:00"
+  },
+  {
+   "numero": 82,
+   "produto": "HUGGIES One Pocket T-Shirt and Pants 2-Piece Outfit Set",
+   "preco_de": 24.0,
+   "preco_por": 10.85,
+   "desconto": 55,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31lUSozq+bL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FGFJB9X2?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T08:07:20.095473-05:00"
+  },
+  {
+   "numero": 83,
+   "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31ny2HAkOhL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B009CTUGW2?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T08:07:20.095473-05:00"
+  },
+  {
+   "numero": 84,
+   "produto": "CUSHIONAIRE Belinda Women’s Lace Detail Casual Sneakers",
+   "preco_de": 89.99,
+   "preco_por": 44.98,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": "2026-12-22T07:55:00.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/415Dej1x1lL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DSCMT7T4?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T08:07:20.095473-05:00"
+  },
+  {
+   "numero": 85,
+   "produto": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
+   "preco_de": 99.99,
+   "preco_por": 49.99,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": "2026-12-28T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/310HwW03wwL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B07NSSPV9S?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T08:07:20.095473-05:00"
+  },
   {
    "numero": 76,
    "produto": "HUGGIES Sherpa Button Up Shacket and Jogger Pants 2-Piece Outfit Set",
@@ -1122,6 +1187,11 @@
   "77": "https://www.amazon.com/dp/B009CTUIFM?tag=bestpicks06bb-20",
   "78": "https://www.amazon.com/dp/B0D4Z9C562?tag=bestpicks06bb-20",
   "79": "https://www.amazon.com/dp/B01KIFISX2?tag=bestpicks06bb-20",
-  "80": "https://www.amazon.com/dp/B09M94KXPN?tag=bestpicks06bb-20"
+  "80": "https://www.amazon.com/dp/B09M94KXPN?tag=bestpicks06bb-20",
+  "81": "https://www.amazon.com/dp/B0BYNYWKC7?tag=bestpicks06bb-20",
+  "82": "https://www.amazon.com/dp/B0FGFJB9X2?tag=bestpicks06bb-20",
+  "83": "https://www.amazon.com/dp/B009CTUGW2?tag=bestpicks06bb-20",
+  "84": "https://www.amazon.com/dp/B0DSCMT7T4?tag=bestpicks06bb-20",
+  "85": "https://www.amazon.com/dp/B07NSSPV9S?tag=bestpicks06bb-20"
  }
 }

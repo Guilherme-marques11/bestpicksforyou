@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 81,
+  "proximo_numero": 86,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1360,6 +1360,86 @@
       "numero": 80,
       "preparado_em": "2026-12-19T20:07:40.686328-05:00",
       "postado_em": "2026-12-19T20:08:32.334992-05:00"
+    },
+    "B0BYNYWKC7": {
+      "produto": "EverFoams Women's Fuzzy Slippers Cozy House Shoes Cream White",
+      "preco_de": 35.99,
+      "preco_por": 13.97,
+      "desconto": 61,
+      "link": "https://www.amazon.com/dp/B0BYNYWKC7?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41RVjln9BxL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0BYNYWKC7",
+      "categoria": "shoes",
+      "termina_em": "2026-12-30T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 81,
+      "preparado_em": "2026-12-20T08:07:20.095473-05:00"
+    },
+    "B0FGFJB9X2": {
+      "produto": "HUGGIES One Pocket T-Shirt and Pants 2-Piece Outfit Set",
+      "preco_de": 24.0,
+      "preco_por": 10.85,
+      "desconto": 55,
+      "link": "https://www.amazon.com/dp/B0FGFJB9X2?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31lUSozq+bL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0FGFJB9X2",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 82,
+      "preparado_em": "2026-12-20T08:07:20.095473-05:00"
+    },
+    "B009CTUGW2": {
+      "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
+      "preco_de": 48.0,
+      "preco_por": 21.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B009CTUGW2?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31ny2HAkOhL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B009CTUGW2",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 83,
+      "preparado_em": "2026-12-20T08:07:20.095473-05:00"
+    },
+    "B0DSCMT7T4": {
+      "produto": "CUSHIONAIRE Belinda Women’s Lace Detail Casual Sneakers",
+      "preco_de": 89.99,
+      "preco_por": 44.98,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0DSCMT7T4?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/415Dej1x1lL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DSCMT7T4",
+      "categoria": "shoes",
+      "termina_em": "2026-12-22T07:55:00.000Z",
+      "so_prime": false,
+      "numero": 84,
+      "preparado_em": "2026-12-20T08:07:20.095473-05:00"
+    },
+    "B07NSSPV9S": {
+      "produto": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
+      "preco_de": 99.99,
+      "preco_por": 49.99,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B07NSSPV9S?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/310HwW03wwL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B07NSSPV9S",
+      "categoria": "video-games",
+      "termina_em": "2026-12-28T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 85,
+      "preparado_em": "2026-12-20T08:07:20.095473-05:00"
     }
   }
 }

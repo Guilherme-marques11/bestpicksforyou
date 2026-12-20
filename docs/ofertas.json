@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-20T08:08:00.324643-05:00",
+ "atualizado_em": "2026-12-20T12:07:24.642077-05:00",
  "ofertas": [
+  {
+   "numero": 86,
+   "produto": "Just Dance 2027: Decades of Hits",
+   "preco_de": 39.99,
+   "preco_por": 13.99,
+   "desconto": 65,
+   "cupom": null,
+   "termina_em": "2026-12-21T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51FKyZf9+KL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0H7FF64NK?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T12:07:20.914762-05:00"
+  },
+  {
+   "numero": 87,
+   "produto": "HBselect Bras for Women No Underwire Wireless Cami Tank Top Sports…",
+   "preco_de": 42.99,
+   "preco_por": 19.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/416WVPpQKHL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0D1YFCK9M?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T12:07:20.914762-05:00"
+  },
+  {
+   "numero": 88,
+   "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31YleUI7nvL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0921XGBTM?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T12:07:20.914762-05:00"
+  },
+  {
+   "numero": 89,
+   "produto": "JENN ARDOR Mules for Women Flats Backless Loafers Shoes Slip On…",
+   "preco_de": 35.99,
+   "preco_por": 17.99,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": "2026-12-23T05:00:00.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41fZ1pn-N4L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B07DMKK39Y?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T12:07:20.914762-05:00"
+  },
+  {
+   "numero": 90,
+   "produto": "Amazon Echo Dot",
+   "preco_de": 79.99,
+   "preco_por": 39.99,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": "2027-01-01T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/315PBUzfZiL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B09B8V1LZ3?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T12:07:20.914762-05:00"
+  },
   {
    "numero": 81,
    "produto": "EverFoams Women's Fuzzy Slippers Cozy House Shoes Cream White",
@@ -1192,6 +1257,11 @@
   "82": "https://www.amazon.com/dp/B0FGFJB9X2?tag=bestpicks06bb-20",
   "83": "https://www.amazon.com/dp/B009CTUGW2?tag=bestpicks06bb-20",
   "84": "https://www.amazon.com/dp/B0DSCMT7T4?tag=bestpicks06bb-20",
-  "85": "https://www.amazon.com/dp/B07NSSPV9S?tag=bestpicks06bb-20"
+  "85": "https://www.amazon.com/dp/B07NSSPV9S?tag=bestpicks06bb-20",
+  "86": "https://www.amazon.com/dp/B0H7FF64NK?tag=bestpicks06bb-20",
+  "87": "https://www.amazon.com/dp/B0D1YFCK9M?tag=bestpicks06bb-20",
+  "88": "https://www.amazon.com/dp/B0921XGBTM?tag=bestpicks06bb-20",
+  "89": "https://www.amazon.com/dp/B07DMKK39Y?tag=bestpicks06bb-20",
+  "90": "https://www.amazon.com/dp/B09B8V1LZ3?tag=bestpicks06bb-20"
  }
 }

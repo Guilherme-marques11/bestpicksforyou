@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-19T17:08:03.314375-05:00",
+ "atualizado_em": "2026-12-19T20:07:42.164526-05:00",
  "ofertas": [
+  {
+   "numero": 76,
+   "produto": "HUGGIES Sherpa Button Up Shacket and Jogger Pants 2-Piece Outfit Set",
+   "preco_de": 28.0,
+   "preco_por": 6.59,
+   "desconto": 76,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41m2EXlI4RL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DK1JKKLZ?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T20:07:40.686328-05:00"
+  },
+  {
+   "numero": 77,
+   "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41ZAq9ySbBL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B009CTUIFM?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T20:07:40.686328-05:00"
+  },
+  {
+   "numero": 78,
+   "produto": "Bose QuietComfort Headphones",
+   "preco_de": 359.0,
+   "preco_por": 167.0,
+   "desconto": 53,
+   "cupom": null,
+   "termina_em": "2026-12-31T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31wysMYUg3L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0D4Z9C562?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T20:07:40.686328-05:00"
+  },
+  {
+   "numero": 79,
+   "produto": "EcoNour Car Windshield Sunshade",
+   "preco_de": 24.99,
+   "preco_por": 11.98,
+   "desconto": 52,
+   "cupom": null,
+   "termina_em": "2026-12-28T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/417UJ6FeU5L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B01KIFISX2?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T20:07:40.686328-05:00"
+  },
+  {
+   "numero": 80,
+   "produto": "Apple AirPods",
+   "preco_de": 174.9,
+   "preco_por": 86.0,
+   "desconto": 51,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31XLaB0Kq0L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B09M94KXPN?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-19T20:07:40.686328-05:00"
+  },
   {
    "numero": 71,
    "produto": "Levi's Women's A-Line Shorts",
@@ -1052,6 +1117,11 @@
   "72": "https://www.amazon.com/dp/B009CTUGZ4?tag=bestpicks06bb-20",
   "73": "https://www.amazon.com/dp/B0F2LCBKVN?tag=bestpicks06bb-20",
   "74": "https://www.amazon.com/dp/B0DKWQ5WSZ?tag=bestpicks06bb-20",
-  "75": "https://www.amazon.com/dp/B0DXXYS4BJ?tag=bestpicks06bb-20"
+  "75": "https://www.amazon.com/dp/B0DXXYS4BJ?tag=bestpicks06bb-20",
+  "76": "https://www.amazon.com/dp/B0DK1JKKLZ?tag=bestpicks06bb-20",
+  "77": "https://www.amazon.com/dp/B009CTUIFM?tag=bestpicks06bb-20",
+  "78": "https://www.amazon.com/dp/B0D4Z9C562?tag=bestpicks06bb-20",
+  "79": "https://www.amazon.com/dp/B01KIFISX2?tag=bestpicks06bb-20",
+  "80": "https://www.amazon.com/dp/B09M94KXPN?tag=bestpicks06bb-20"
  }
 }

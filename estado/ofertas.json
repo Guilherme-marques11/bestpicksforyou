@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 76,
+  "proximo_numero": 81,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1275,6 +1275,86 @@
       "numero": 75,
       "preparado_em": "2026-12-19T17:07:23.112755-05:00",
       "postado_em": "2026-12-19T17:08:02.982352-05:00"
+    },
+    "B0DK1JKKLZ": {
+      "produto": "HUGGIES Sherpa Button Up Shacket and Jogger Pants 2-Piece Outfit Set",
+      "preco_de": 28.0,
+      "preco_por": 6.59,
+      "desconto": 76,
+      "link": "https://www.amazon.com/dp/B0DK1JKKLZ?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41m2EXlI4RL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DK1JKKLZ",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 76,
+      "preparado_em": "2026-12-19T20:07:40.686328-05:00"
+    },
+    "B009CTUIFM": {
+      "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
+      "preco_de": 48.0,
+      "preco_por": 21.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B009CTUIFM?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ZAq9ySbBL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B009CTUIFM",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 77,
+      "preparado_em": "2026-12-19T20:07:40.686328-05:00"
+    },
+    "B0D4Z9C562": {
+      "produto": "Bose QuietComfort Headphones",
+      "preco_de": 359.0,
+      "preco_por": 167.0,
+      "desconto": 53,
+      "link": "https://www.amazon.com/dp/B0D4Z9C562?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31wysMYUg3L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0D4Z9C562",
+      "categoria": "electronics",
+      "termina_em": "2026-12-31T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 78,
+      "preparado_em": "2026-12-19T20:07:40.686328-05:00"
+    },
+    "B01KIFISX2": {
+      "produto": "EcoNour Car Windshield Sunshade",
+      "preco_de": 24.99,
+      "preco_por": 11.98,
+      "desconto": 52,
+      "link": "https://www.amazon.com/dp/B01KIFISX2?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/417UJ6FeU5L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B01KIFISX2",
+      "categoria": "automotive",
+      "termina_em": "2026-12-28T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 79,
+      "preparado_em": "2026-12-19T20:07:40.686328-05:00"
+    },
+    "B09M94KXPN": {
+      "produto": "Apple AirPods",
+      "preco_de": 174.9,
+      "preco_por": 86.0,
+      "desconto": 51,
+      "link": "https://www.amazon.com/dp/B09M94KXPN?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31XLaB0Kq0L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B09M94KXPN",
+      "categoria": "electronics",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 80,
+      "preparado_em": "2026-12-19T20:07:40.686328-05:00"
     }
   }
 }

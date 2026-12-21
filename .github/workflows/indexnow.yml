@@ -1,0 +1,19 @@
+name: Avisar buscadores (IndexNow)
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "todas = todas as páginas do sitemap; recentes = só o que mudou"
+        default: "todas"
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml
+      - run: python scripts/indexnow.py "${{ inputs.modo }}"

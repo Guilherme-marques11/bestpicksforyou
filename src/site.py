@@ -146,6 +146,7 @@ def limpar_imagens_antigas(cfg: dict) -> None:
 
 PAGINA = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, follow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{nome} - today's deals</title>
 <meta name="description" content="Hand-picked deals by {arroba}">

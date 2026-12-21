@@ -203,3 +203,11 @@ blog:
       inicio: "12-26"
       fim: "12-31"
       texto: "The week after Christmas is a great time to pick up what you didn't get as a gift. These are the Amazon deals we found between Christmas and New Year's Eve."
+
+# ============================================================
+#  SEO: avisa Bing/Yandex/outros (IndexNow) quando páginas mudam.
+#  A chave é pública por natureza (fica em bestpicksforyou.com/<chave>.txt).
+# ============================================================
+seo:
+  site: "https://bestpicksforyou.com"
+  indexnow_chave: "a4f6d67391de7b0d969cf8a3c8c16ff1"

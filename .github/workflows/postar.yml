@@ -94,6 +94,13 @@ jobs:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
         run: python -m src.main publicar
 
+      - name: Avisar buscadores das páginas novas (IndexNow)
+        if: success() && env.MODO_TESTE != '1'
+        continue-on-error: true
+        run: |
+          sleep 90   # espera o GitHub Pages publicar o blog novo
+          python scripts/indexnow.py recentes
+
       - name: Registrar o que foi postado
         if: always()
         run: |

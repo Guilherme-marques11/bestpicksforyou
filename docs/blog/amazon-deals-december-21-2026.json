@@ -1,0 +1,91 @@
+{
+ "slug": "amazon-deals-december-21-2026",
+ "tipo": "dia",
+ "data": "2026-12-21",
+ "titulo": "Amazon Deals for December 21, 2026: 5 Hand-Picked Discounts",
+ "descricao": "5 Amazon deals we hand-picked on December 21, 2026, up to 80% off.",
+ "intro": [
+  "These are the 5 Amazon deals we shared on Instagram and Facebook on Monday, December 21, 2026, across electronics, clothing and video games.",
+  "The biggest discount of the day was Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep… at 80% off the list price.",
+  "You'll also find them in our Christmas deals roundup.",
+  "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
+ ],
+ "ofertas": [
+  {
+   "numero": 100,
+   "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
+   "preco_de": 149.95,
+   "preco_por": 29.99,
+   "desconto": 80,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41ebTFsGPzL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0HNJM9M3K?tag=bestpicks06bb-20",
+   "categoria": "electronics",
+   "termina_em": "2026-12-29T07:59:59.000Z",
+   "postado_em": "2026-12-21T08:08:12.604283-05:00"
+  },
+  {
+   "numero": 101,
+   "produto": "Amazon Echo Spot",
+   "preco_de": 109.99,
+   "preco_por": 44.99,
+   "desconto": 59,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31LkHmcbu6L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0BFC7WQ6R?tag=bestpicks06bb-20",
+   "categoria": "electronics",
+   "termina_em": "2027-01-01T07:59:59.000Z",
+   "postado_em": "2026-12-21T08:08:12.604283-05:00"
+  },
+  {
+   "numero": 102,
+   "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31ar6ghnLqL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B08Q7N1Q8B?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-21T08:08:12.604283-05:00"
+  },
+  {
+   "numero": 103,
+   "produto": "Levi's Men's 505 Regular Fit Jeans",
+   "preco_de": 74.95,
+   "preco_por": 35.98,
+   "desconto": 52,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31XndOw8woL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B001H0FR8W?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": "2026-12-26T07:59:59.000Z",
+   "postado_em": "2026-12-21T08:08:12.604283-05:00"
+  },
+  {
+   "numero": 104,
+   "produto": "Yakuza 0: Director’s Cut",
+   "preco_de": 49.99,
+   "preco_por": 24.21,
+   "desconto": 52,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41Zjw23ePvL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0F65ZBSXY?tag=bestpicks06bb-20",
+   "categoria": "video-games",
+   "termina_em": "2026-12-31T07:59:59.000Z",
+   "postado_em": "2026-12-21T08:08:12.604283-05:00"
+  }
+ ],
+ "ocasioes": [
+  {
+   "slug": "christmas-deals-2026",
+   "nome": "Christmas"
+  }
+ ]
+}

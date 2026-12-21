@@ -18,6 +18,7 @@ from .legendas import gancho, legenda_facebook, legenda_instagram
 from .meta import ErroMeta, Meta, enviar_para_make, esperar_urls_publicas
 from .ofertas import carregar_estado, chave, escolher_ofertas, marcar_postadas, salvar_estado
 from .site import gerar_pagina_hoje, gerar_site, limpar_imagens_antigas
+from . import blog
 
 
 def modo_teste() -> bool:
@@ -84,6 +85,9 @@ def preparar() -> bool:
     }
     salvar_estado(estado)
     gerar_site(cfg, estado, pendente["numeros"])
+    if not modo_teste():
+        blog.registrar(ofertas, quando)  # arquivo permanente do blog (/blog no site)
+    blog.gerar(cfg)
     limpar_imagens_antigas(cfg)
     salvar_json(ARQ_PENDENTE, pendente)
     gerar_pagina_hoje(cfg, pendente)

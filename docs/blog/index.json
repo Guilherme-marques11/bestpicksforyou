@@ -1,0 +1,120 @@
+{
+ "atualizado_em": "2026-12-21T08:42:54.344876-05:00",
+ "dias": [
+  {
+   "slug": "amazon-deals-december-21-2026",
+   "tipo": "dia",
+   "data": "2026-12-21",
+   "titulo": "Amazon Deals for December 21, 2026: 5 Hand-Picked Discounts",
+   "descricao": "5 Amazon deals we hand-picked on December 21, 2026, up to 80% off.",
+   "total": 5,
+   "maior_desconto": 80,
+   "imagem": "https://m.media-amazon.com/images/I/41ebTFsGPzL._SL500_.jpg",
+   "ocasioes": [
+    "christmas-deals-2026"
+   ]
+  },
+  {
+   "slug": "amazon-deals-december-20-2026",
+   "tipo": "dia",
+   "data": "2026-12-20",
+   "titulo": "Amazon Deals for December 20, 2026: 19 Hand-Picked Discounts",
+   "descricao": "19 Amazon deals we hand-picked on December 20, 2026, up to 69% off.",
+   "total": 19,
+   "maior_desconto": 69,
+   "imagem": "https://m.media-amazon.com/images/I/41RVjln9BxL._SL500_.jpg",
+   "ocasioes": [
+    "christmas-deals-2026"
+   ]
+  },
+  {
+   "slug": "amazon-deals-december-19-2026",
+   "tipo": "dia",
+   "data": "2026-12-19",
+   "titulo": "Amazon Deals for December 19, 2026: 20 Hand-Picked Discounts",
+   "descricao": "20 Amazon deals we hand-picked on December 19, 2026, up to 76% off.",
+   "total": 20,
+   "maior_desconto": 76,
+   "imagem": "https://m.media-amazon.com/images/I/41byFIRQhZL._SL500_.jpg",
+   "ocasioes": [
+    "christmas-deals-2026"
+   ]
+  },
+  {
+   "slug": "amazon-deals-december-18-2026",
+   "tipo": "dia",
+   "data": "2026-12-18",
+   "titulo": "Amazon Deals for December 18, 2026: 20 Hand-Picked Discounts",
+   "descricao": "20 Amazon deals we hand-picked on December 18, 2026, up to 69% off.",
+   "total": 20,
+   "maior_desconto": 69,
+   "imagem": "https://m.media-amazon.com/images/I/41MG7kmu-PL._SL500_.jpg",
+   "ocasioes": [
+    "christmas-deals-2026"
+   ]
+  },
+  {
+   "slug": "amazon-deals-december-17-2026",
+   "tipo": "dia",
+   "data": "2026-12-17",
+   "titulo": "Amazon Deals for December 17, 2026: 25 Hand-Picked Discounts",
+   "descricao": "25 Amazon deals we hand-picked on December 17, 2026, up to 75% off.",
+   "total": 25,
+   "maior_desconto": 75,
+   "imagem": "https://m.media-amazon.com/images/I/31s0VA9D+OL._SL500_.jpg",
+   "ocasioes": [
+    "christmas-deals-2026"
+   ]
+  },
+  {
+   "slug": "amazon-deals-december-16-2026",
+   "tipo": "dia",
+   "data": "2026-12-16",
+   "titulo": "Amazon Deals for December 16, 2026: 15 Hand-Picked Discounts",
+   "descricao": "15 Amazon deals we hand-picked on December 16, 2026, up to 80% off.",
+   "total": 15,
+   "maior_desconto": 80,
+   "imagem": "https://m.media-amazon.com/images/I/41Dke2hYliL._SL500_.jpg",
+   "ocasioes": [
+    "christmas-deals-2026"
+   ]
+  }
+ ],
+ "ocasioes": [
+  {
+   "slug": "christmas-deals-2026",
+   "tipo": "ocasiao",
+   "nome": "Christmas",
+   "inicio": "2026-12-01",
+   "fim": "2026-12-24",
+   "titulo": "Christmas Amazon Deals 2026: 104 Picks Worth a Look",
+   "descricao": "Every Amazon deal we hand-picked for Christmas 2026, with discounts up to 80%.",
+   "total": 104,
+   "maior_desconto": 80,
+   "ativa": true,
+   "imagem": "https://m.media-amazon.com/images/I/41Zjw23ePvL._SL500_.jpg"
+  }
+ ],
+ "proximas": [
+  {
+   "nome": "After Christmas",
+   "inicio": "2026-12-26",
+   "fim": "2026-12-31"
+  },
+  {
+   "nome": "New Year",
+   "inicio": "2027-01-01",
+   "fim": "2027-01-10"
+  },
+  {
+   "nome": "Valentine's Day",
+   "inicio": "2027-02-01",
+   "fim": "2027-02-14"
+  },
+  {
+   "nome": "Mother's Day",
+   "inicio": "2027-04-25",
+   "fim": "2027-05-09"
+  }
+ ]
+}

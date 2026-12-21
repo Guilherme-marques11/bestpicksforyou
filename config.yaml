@@ -112,3 +112,94 @@ publicar:
   instagram: true
   facebook: true
   graph_versao: "v24.0"
+
+# ============================================================
+#  Blog automático (bestpicksforyou.com/blog)
+#  Cada post entra na página do dia e, se cair numa ocasião abaixo,
+#  também na página da ocasião (ex.: "Christmas Deals 2026").
+#  As páginas ficam para sempre; só a vitrine /deals some depois de 15 dias.
+#
+#  Tipos de data:
+#    inicio/fim: "MM-DD"                      -> mesma data todo ano
+#    regra: "4th thursday november"           -> dia que muda todo ano
+#      (desloc = dias somados à regra; dias_antes/dias_depois = tamanho da janela)
+#    inicio_data/fim_data: "AAAA-MM-DD"       -> evento com data exata
+#  Quando a Amazon mandar por e-mail a data de um evento (Prime Day,
+#  Prime Big Deal Days...), é só copiar um dos exemplos com data exata.
+# ============================================================
+blog:
+  ocasioes:
+    - nome: "New Year"
+      slug: "new-year-deals"
+      inicio: "01-01"
+      fim: "01-10"
+      texto: "A new year is a good excuse to upgrade the things you use every day. Here are the Amazon deals we found during the first days of the year, from home basics to tech and fitness gear for those resolutions."
+    - nome: "Valentine's Day"
+      slug: "valentines-day-deals"
+      inicio: "02-01"
+      fim: "02-14"
+      texto: "Looking for a Valentine's Day gift without paying full price? These are the Amazon deals we picked in the two weeks before February 14, good for gifts and for treating yourself."
+    - nome: "Mother's Day"
+      slug: "mothers-day-deals"
+      regra: "2nd sunday may"
+      dias_antes: 14
+      texto: "Gift ideas for Mom at a discount. These are the Amazon deals we posted in the two weeks leading up to Mother's Day."
+    - nome: "Memorial Day"
+      slug: "memorial-day-deals"
+      regra: "last monday may"
+      dias_antes: 7
+      texto: "Memorial Day weekend brings some of the first big sales of the summer. These are the Amazon deals we spotted around the long weekend."
+    - nome: "Father's Day"
+      slug: "fathers-day-deals"
+      regra: "3rd sunday june"
+      dias_antes: 14
+      texto: "Gifts for Dad without the full price tag. These are the Amazon deals we posted in the two weeks before Father's Day."
+    - nome: "4th of July"
+      slug: "4th-of-july-deals"
+      inicio: "06-28"
+      fim: "07-05"
+      texto: "Independence Day sales cover everything from grills and coolers to tech. These are the Amazon deals we posted around the 4th of July."
+    # Exemplo de evento com data exata (copie e troque as datas quando a Amazon avisar por e-mail):
+    # - nome: "Prime Day"
+    #   slug: "prime-day-deals"
+    #   inicio_data: "2027-07-13"
+    #   fim_data: "2027-07-16"
+    #   texto: "Prime Day is Amazon's biggest members-only sale of the summer."
+    - nome: "Back to School"
+      slug: "back-to-school-deals"
+      inicio: "07-20"
+      fim: "08-31"
+      texto: "Backpacks, laptops, dorm gear and school supplies: these are the Amazon deals we picked during back-to-school season."
+    - nome: "Labor Day"
+      slug: "labor-day-deals"
+      regra: "1st monday september"
+      dias_antes: 7
+      texto: "Labor Day sales close out the summer. These are the Amazon deals we posted around the long weekend."
+    - nome: "Halloween"
+      slug: "halloween-deals"
+      inicio: "10-15"
+      fim: "10-31"
+      texto: "Costumes, decorations and treats on sale. These are the Amazon deals we posted in the run-up to Halloween."
+    - nome: "Black Friday"
+      slug: "black-friday-deals"
+      regra: "4th thursday november"
+      desloc: 1
+      dias_antes: 7
+      dias_depois: 2
+      texto: "Black Friday is the biggest shopping weekend of the year. These are the Amazon deals we hand-picked during Black Friday week, from the early deals to the weekend."
+    - nome: "Cyber Monday"
+      slug: "cyber-monday-deals"
+      regra: "4th thursday november"
+      desloc: 4
+      dias_depois: 1
+      texto: "Cyber Monday is the last big push of the Thanksgiving sales, with a focus on tech and online-only deals. These are the Amazon deals we posted on Cyber Monday."
+    - nome: "Christmas"
+      slug: "christmas-deals"
+      inicio: "12-01"
+      fim: "12-24"
+      texto: "Holiday shopping on a budget: these are the Amazon deals we hand-picked in December before Christmas, with gift ideas for kids, family, friends and the home. Check the delivery date on Amazon before you order to make sure it arrives in time."
+    - nome: "After Christmas"
+      slug: "after-christmas-deals"
+      inicio: "12-26"
+      fim: "12-31"
+      texto: "The week after Christmas is a great time to pick up what you didn't get as a gift. These are the Amazon deals we found between Christmas and New Year's Eve."

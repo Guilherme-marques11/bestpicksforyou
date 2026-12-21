@@ -18,6 +18,9 @@ Projeto pessoal em produção, desenvolvido com apoio de IA (Claude Code e Lovab
 - **Escreve as legendas** do Instagram e do Facebook, com divulgação de afiliado (Amazon Associates / FTC)
   e links com a tag de afiliado garantida.
 - **Publica** no Instagram (carrossel) e na Página do Facebook por meio de um webhook da Make.
+- **Blog automático:** cada post vira parte de uma página permanente do dia
+  (`/blog/amazon-deals-december-21-2026`) e, em datas como Natal ou Black Friday, de uma página da
+  ocasião (`/blog/christmas-deals-2026`). O calendário de ocasiões fica no `config.yaml`.
 - **Atualiza o site:** gera um feed `ofertas.json` (GitHub Pages) que o site lê para mostrar a página
   `/deals` e os links curtos `bestpicksforyou.com/d/23`.
 - **Evita erros:** modo teste que não publica nada, janela de horário (sem post de madrugada se um disparo
@@ -56,6 +59,7 @@ src/aoc.py               busca de ofertas na API do AmazonOfferCode
 src/ofertas.py           escolha das ofertas, numeração fixa (#23) e controle do que já foi postado
 src/imagens.py           geração dos slides do carrossel
 src/legendas.py          legendas do Instagram e do Facebook
+src/blog.py              blog automático: páginas por dia e por ocasião (docs/blog/*.json)
 src/site.py              feed ofertas.json, página da bio e links curtos (GitHub Pages)
 src/meta.py              envio para a Make (e publicação direta pela Graph API, opcional)
 src/main.py              orquestração: preparar → publicar

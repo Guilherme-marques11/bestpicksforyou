@@ -20,6 +20,9 @@ def buscar(termo: str) -> list[dict]:
     }, timeout=60)
     r.raise_for_status()
     dados = r.json()
+    if isinstance(dados, dict):
+        print("  [resposta]", {k: (len(v) if isinstance(v, list) else v) for k, v in dados.items() if k != "meta"},
+              (dados.get("meta") or {}).get("usage"))
     return dados.get("data") or dados.get("deals") or dados.get("results") or []
 
 

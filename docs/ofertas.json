@@ -1,6 +1,45 @@
 {
- "atualizado_em": "2026-12-21T12:08:22.768002-05:00",
+ "atualizado_em": "2026-12-21T17:07:25.552170-05:00",
  "ofertas": [
+  {
+   "numero": 109,
+   "produto": "Levi's Men's Trucker Jacket Outerwear, -Colusa/stretch",
+   "preco_de": 89.95,
+   "preco_por": 35.98,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41rZ0y9-UlL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B077TCHNW8?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T17:07:22.346161-05:00"
+  },
+  {
+   "numero": 110,
+   "produto": "Columbia Womens PFG Freezer III Sun Dress",
+   "preco_de": 60.0,
+   "preco_por": 28.82,
+   "desconto": 52,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31rI9m1OjHL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00DIG6JOE?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T17:07:22.346161-05:00"
+  },
+  {
+   "numero": 111,
+   "produto": "DEWALT 20V MAX Cordless Drill and Impact Driver",
+   "preco_de": 239.0,
+   "preco_por": 115.95,
+   "desconto": 51,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51lJR91RS+L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00IJ0ALYS?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T17:07:22.346161-05:00"
+  },
   {
    "numero": 105,
    "produto": "Apple AirPods Pro",
@@ -1514,6 +1553,9 @@
   "105": "https://www.amazon.com/dp/B0CP4CG1ZB?tag=bestpicks06bb-20",
   "106": "https://www.amazon.com/dp/B0921QRL94?tag=bestpicks06bb-20",
   "107": "https://www.amazon.com/dp/B0018OHCHQ?tag=bestpicks06bb-20",
-  "108": "https://www.amazon.com/dp/B0C9L29ZYS?tag=bestpicks06bb-20"
+  "108": "https://www.amazon.com/dp/B0C9L29ZYS?tag=bestpicks06bb-20",
+  "109": "https://www.amazon.com/dp/B077TCHNW8?tag=bestpicks06bb-20",
+  "110": "https://www.amazon.com/dp/B00DIG6JOE?tag=bestpicks06bb-20",
+  "111": "https://www.amazon.com/dp/B00IJ0ALYS?tag=bestpicks06bb-20"
  }
 }

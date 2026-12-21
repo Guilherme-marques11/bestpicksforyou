@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 109,
+  "proximo_numero": 112,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1836,6 +1836,54 @@
       "numero": 108,
       "preparado_em": "2026-12-21T12:07:38.659207-05:00",
       "postado_em": "2026-12-21T12:08:22.754320-05:00"
+    },
+    "B077TCHNW8": {
+      "produto": "Levi's Men's Trucker Jacket Outerwear, -Colusa/stretch",
+      "preco_de": 89.95,
+      "preco_por": 35.98,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B077TCHNW8?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41rZ0y9-UlL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B077TCHNW8",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 109,
+      "preparado_em": "2026-12-21T17:07:22.346161-05:00"
+    },
+    "B00DIG6JOE": {
+      "produto": "Columbia Womens PFG Freezer III Sun Dress",
+      "preco_de": 60.0,
+      "preco_por": 28.82,
+      "desconto": 52,
+      "link": "https://www.amazon.com/dp/B00DIG6JOE?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31rI9m1OjHL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B00DIG6JOE",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 110,
+      "preparado_em": "2026-12-21T17:07:22.346161-05:00"
+    },
+    "B00IJ0ALYS": {
+      "produto": "DEWALT 20V MAX Cordless Drill and Impact Driver",
+      "preco_de": 239.0,
+      "preco_por": 115.95,
+      "desconto": 51,
+      "link": "https://www.amazon.com/dp/B00IJ0ALYS?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/51lJR91RS+L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B00IJ0ALYS",
+      "categoria": "tools",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 111,
+      "preparado_em": "2026-12-21T17:07:22.346161-05:00"
     }
   }
 }

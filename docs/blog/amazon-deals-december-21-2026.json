@@ -2,10 +2,10 @@
  "slug": "amazon-deals-december-21-2026",
  "tipo": "dia",
  "data": "2026-12-21",
- "titulo": "Amazon Deals for December 21, 2026: 9 Hand-Picked Discounts",
- "descricao": "9 Amazon deals we hand-picked on December 21, 2026, up to 80% off.",
+ "titulo": "Amazon Deals for December 21, 2026: 12 Hand-Picked Discounts",
+ "descricao": "12 Amazon deals we hand-picked on December 21, 2026, up to 80% off.",
  "intro": [
-  "These are the 9 Amazon deals we shared on Instagram and Facebook on Monday, December 21, 2026, across electronics, clothing, video games and beauty.",
+  "These are the 12 Amazon deals we shared on Instagram and Facebook on Monday, December 21, 2026, across electronics, clothing, video games and beauty.",
   "The biggest discount of the day was Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep… at 80% off the list price.",
   "You'll also find them in our Christmas deals roundup.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
@@ -136,6 +136,48 @@
    "categoria": "beauty",
    "termina_em": null,
    "postado_em": "2026-12-21T12:07:40.503534-05:00"
+  },
+  {
+   "numero": 109,
+   "produto": "Levi's Men's Trucker Jacket Outerwear, -Colusa/stretch",
+   "preco_de": 89.95,
+   "preco_por": 35.98,
+   "desconto": 60,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41rZ0y9-UlL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B077TCHNW8?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-21T17:07:25.225036-05:00"
+  },
+  {
+   "numero": 110,
+   "produto": "Columbia Womens PFG Freezer III Sun Dress",
+   "preco_de": 60.0,
+   "preco_por": 28.82,
+   "desconto": 52,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31rI9m1OjHL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00DIG6JOE?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-21T17:07:25.225036-05:00"
+  },
+  {
+   "numero": 111,
+   "produto": "DEWALT 20V MAX Cordless Drill and Impact Driver",
+   "preco_de": 239.0,
+   "preco_por": 115.95,
+   "desconto": 51,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51lJR91RS+L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00IJ0ALYS?tag=bestpicks06bb-20",
+   "categoria": "tools",
+   "termina_em": null,
+   "postado_em": "2026-12-21T17:07:25.225036-05:00"
   }
  ],
  "ocasioes": [

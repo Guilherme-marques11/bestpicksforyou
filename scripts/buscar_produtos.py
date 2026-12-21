@@ -14,10 +14,12 @@ URL = "https://fjqzknavlxawemmqmxvc.supabase.co/functions/v1/promo-api"
 
 
 def buscar(termo: str) -> list[dict]:
-    r = requests.get(URL, params={
-        "token": os.environ["AOC_API_KEY"], "marketplace": "us", "active": "false",
-        "keyword": termo, "limit": 15,
-    }, timeout=60)
+    params = {"token": os.environ["AOC_API_KEY"], "marketplace": "us", "active": "false", "limit": 15}
+    if termo.lower().startswith("asin:"):
+        params["asin"] = termo[5:].strip()
+    else:
+        params["keyword"] = termo
+    r = requests.get(URL, params=params, timeout=60)
     r.raise_for_status()
     dados = r.json()
     if isinstance(dados, dict):
@@ -43,4 +45,7 @@ for termo in sys.argv[1:]:
             "preco": it.get("price") or it.get("product_price"), "rating": it.get("rating"),
             "reviews": it.get("review_count") or it.get("reviews"),
             "categoria": it.get("category"),
+            **({"features": it.get("features"), "descricao": (it.get("description") or "")[:1500],
+                "imagens": it.get("images"), "titulo_completo": it.get("title")}
+               if termo.lower().startswith("asin:") else {}),
         }, ensure_ascii=False))

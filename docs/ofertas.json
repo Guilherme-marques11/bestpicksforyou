@@ -1,6 +1,58 @@
 {
- "atualizado_em": "2026-12-20T17:08:25.751991-05:00",
+ "atualizado_em": "2026-12-20T20:07:37.385090-05:00",
  "ofertas": [
+  {
+   "numero": 96,
+   "produto": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter",
+   "preco_de": 70.99,
+   "preco_por": 22.09,
+   "desconto": 69,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41rAk0pvK8L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B01B1V10KA?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T20:07:35.502186-05:00"
+  },
+  {
+   "numero": 97,
+   "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/414mJhCZFhL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B009CTU8CA?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T20:07:35.502186-05:00"
+  },
+  {
+   "numero": 98,
+   "produto": "DOCKERS Men's Workday Khaki Pants",
+   "preco_de": 80.0,
+   "preco_por": 36.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31Bdfe1VW-L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B074847M44?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T20:07:35.502186-05:00"
+  },
+  {
+   "numero": 99,
+   "produto": "DEWALT 20V MAX* LED Work Light/Flashlight",
+   "preco_de": 84.0,
+   "preco_por": 41.95,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31R3fY+reOL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0052MILZM?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-20T20:07:35.502186-05:00"
+  },
   {
    "numero": 91,
    "produto": "Amazon Fire TV Stick 4K Select, start streaming in 4K",
@@ -1332,6 +1384,10 @@
   "92": "https://www.amazon.com/dp/B08Q86H92W?tag=bestpicks06bb-20",
   "93": "https://www.amazon.com/dp/B009CTUD0C?tag=bestpicks06bb-20",
   "94": "https://www.amazon.com/dp/B06XH2ZDTM?tag=bestpicks06bb-20",
-  "95": "https://www.amazon.com/dp/B0CP9Z1S51?tag=bestpicks06bb-20"
+  "95": "https://www.amazon.com/dp/B0CP9Z1S51?tag=bestpicks06bb-20",
+  "96": "https://www.amazon.com/dp/B01B1V10KA?tag=bestpicks06bb-20",
+  "97": "https://www.amazon.com/dp/B009CTU8CA?tag=bestpicks06bb-20",
+  "98": "https://www.amazon.com/dp/B074847M44?tag=bestpicks06bb-20",
+  "99": "https://www.amazon.com/dp/B0052MILZM?tag=bestpicks06bb-20"
  }
 }

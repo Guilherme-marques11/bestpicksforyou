@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 96,
+  "proximo_numero": 100,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1615,6 +1615,70 @@
       "numero": 95,
       "preparado_em": "2026-12-20T17:07:24.372300-05:00",
       "postado_em": "2026-12-20T17:08:25.738706-05:00"
+    },
+    "B01B1V10KA": {
+      "produto": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter",
+      "preco_de": 70.99,
+      "preco_por": 22.09,
+      "desconto": 69,
+      "link": "https://www.amazon.com/dp/B01B1V10KA?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41rAk0pvK8L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B01B1V10KA",
+      "categoria": "toys",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 96,
+      "preparado_em": "2026-12-20T20:07:35.502186-05:00"
+    },
+    "B009CTU8CA": {
+      "produto": "Dockers Men's Perfect Short Classic Fit 10.5\"",
+      "preco_de": 48.0,
+      "preco_por": 21.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B009CTU8CA?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/414mJhCZFhL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B009CTU8CA",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 97,
+      "preparado_em": "2026-12-20T20:07:35.502186-05:00"
+    },
+    "B074847M44": {
+      "produto": "DOCKERS Men's Workday Khaki Pants",
+      "preco_de": 80.0,
+      "preco_por": 36.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B074847M44?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Bdfe1VW-L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B074847M44",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 98,
+      "preparado_em": "2026-12-20T20:07:35.502186-05:00"
+    },
+    "B0052MILZM": {
+      "produto": "DEWALT 20V MAX* LED Work Light/Flashlight",
+      "preco_de": 84.0,
+      "preco_por": 41.95,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0052MILZM?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31R3fY+reOL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0052MILZM",
+      "categoria": "tools",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 99,
+      "preparado_em": "2026-12-20T20:07:35.502186-05:00"
     }
   }
 }

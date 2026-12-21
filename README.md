@@ -1,7 +1,7 @@
 # BestPicksForYou: robô de posts automáticos para Instagram e Facebook
 
 Automação em Python que encontra ofertas da Amazon, monta um carrossel com imagens e legendas
-e publica **4 vezes por dia** no Instagram e no Facebook, sem trabalho manual. Cada post também
+e publica **3 vezes por dia** no Instagram e no Facebook, sem trabalho manual. Cada post também
 atualiza a página de ofertas do site [bestpicksforyou.com/deals](https://bestpicksforyou.com/deals).
 
 Projeto pessoal em produção, desenvolvido com apoio de IA (Claude Code e Lovable).
@@ -13,7 +13,8 @@ Projeto pessoal em produção, desenvolvido com apoio de IA (Claude Code e Lovab
 - **Busca ofertas** na API REST do [AmazonOfferCode](https://amazonoffercode.com/api): só ofertas ativas,
   com preço conferido, foto que abre de verdade e desconto mínimo; no máximo 2 por categoria e sem repetir produto por 30 dias.
 - **Gera o carrossel** (1080×1350) com Pillow: capa, um slide por produto (preço de/por, % de desconto,
-  cupom, data de término) e slide final.
+  cupom, data de término) e slide final, com um design diferente em cada horário do dia
+  (fundo preto de manhã, creme à tarde e laranja à noite), sempre nas cores da marca.
 - **Escreve as legendas** do Instagram e do Facebook, com divulgação de afiliado (Amazon Associates / FTC)
   e links com a tag de afiliado garantida.
 - **Publica** no Instagram (carrossel) e na Página do Facebook por meio de um webhook da Make.
@@ -26,7 +27,7 @@ Projeto pessoal em produção, desenvolvido com apoio de IA (Claude Code e Lovab
 
 ```mermaid
 flowchart LR
-    C[cron-job.org<br/>10:07 · 14:07 · 19:07 · 22:07] -->|API do GitHub| A[GitHub Actions]
+    C[cron-job.org<br/>10:07 · 14:07 · 19:07] -->|API do GitHub| A[GitHub Actions]
     A --> P[Python: escolhe ofertas,<br/>gera imagens e legendas]
     O[(API AmazonOfferCode)] --> P
     P --> G[GitHub Pages<br/>imagens + ofertas.json]

@@ -30,12 +30,17 @@ for termo in sys.argv[1:]:
     print(f"\n===== {termo} =====")
     vistos = set()
     for it in buscar(termo):
-        asin = it.get("product_asin")
+        import re
+        m = re.search(r"/dp/([A-Z0-9]{10})", it.get("amazon_link") or "")
+        asin = it.get("asin") or it.get("product_asin") or (m.group(1) if m else None)
         if not asin or asin in vistos:
             continue
         vistos.add(asin)
         print(json.dumps({
             "asin": asin, "titulo": (it.get("product_title") or it.get("title") or "")[:140],
-            "marca": it.get("brand"), "imagem": it.get("image_url"), "preco": it.get("product_price"),
+            "campos": sorted(it.keys())[:40],
+            "marca": it.get("brand"), "imagem": it.get("image_url"),
+            "preco": it.get("price") or it.get("product_price"), "rating": it.get("rating"),
+            "reviews": it.get("review_count") or it.get("reviews"),
             "categoria": it.get("category"),
         }, ensure_ascii=False))

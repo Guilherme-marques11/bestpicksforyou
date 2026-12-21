@@ -1,0 +1,38 @@
+"""Procura produtos na API do AmazonOfferCode por palavra-chave (para montar páginas do site).
+
+Uso (no GitHub Actions, com o secret AOC_API_KEY):
+    python scripts/buscar_produtos.py "apple watch se 3" "galaxy watch8"
+Mostra ASIN, título, marca, imagem e preço de cada resultado, sem guardar nada.
+"""
+import json
+import os
+import sys
+
+import requests
+
+URL = "https://fjqzknavlxawemmqmxvc.supabase.co/functions/v1/promo-api"
+
+
+def buscar(termo: str) -> list[dict]:
+    r = requests.get(URL, params={
+        "token": os.environ["AOC_API_KEY"], "marketplace": "us", "active": "false",
+        "keyword": termo, "limit": 15,
+    }, timeout=60)
+    r.raise_for_status()
+    dados = r.json()
+    return dados.get("data") or dados.get("deals") or dados.get("results") or []
+
+
+for termo in sys.argv[1:]:
+    print(f"\n===== {termo} =====")
+    vistos = set()
+    for it in buscar(termo):
+        asin = it.get("product_asin")
+        if not asin or asin in vistos:
+            continue
+        vistos.add(asin)
+        print(json.dumps({
+            "asin": asin, "titulo": (it.get("product_title") or it.get("title") or "")[:140],
+            "marca": it.get("brand"), "imagem": it.get("image_url"), "preco": it.get("product_price"),
+            "categoria": it.get("category"),
+        }, ensure_ascii=False))

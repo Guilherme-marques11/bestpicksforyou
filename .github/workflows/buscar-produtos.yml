@@ -1,0 +1,26 @@
+name: Buscar produtos (API)
+
+on:
+  workflow_dispatch:
+    inputs:
+      termos:
+        description: "Palavras-chave separadas por ; (ex.: apple watch se 3; airpods pro 3)"
+        required: true
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Buscar
+        env:
+          AOC_API_KEY: ${{ secrets.AOC_API_KEY }}
+          TERMOS: ${{ inputs.termos }}
+        run: |
+          IFS=';' read -ra T <<< "$TERMOS"
+          args=(); for t in "${T[@]}"; do args+=("$(echo "$t" | xargs)"); done
+          python scripts/buscar_produtos.py "${args[@]}"

@@ -1,6 +1,58 @@
 {
- "atualizado_em": "2026-12-21T08:08:12.625224-05:00",
+ "atualizado_em": "2026-12-21T12:07:40.881812-05:00",
  "ofertas": [
+  {
+   "numero": 105,
+   "produto": "Apple AirPods Pro",
+   "preco_de": 262.95,
+   "preco_por": 117.0,
+   "desconto": 56,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/219Eqb8onIL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CP4CG1ZB?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T12:07:38.659207-05:00"
+  },
+  {
+   "numero": 106,
+   "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/312Cr9KHNrL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0921QRL94?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T12:07:38.659207-05:00"
+  },
+  {
+   "numero": 107,
+   "produto": "Levi's Men's 505 Regular Fit Jeans",
+   "preco_de": 74.95,
+   "preco_por": 35.98,
+   "desconto": 52,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31XndOw8woL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0018OHCHQ?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T12:07:38.659207-05:00"
+  },
+  {
+   "numero": 108,
+   "produto": "Neutrogena Fragrance Free Daily Facial Moisturizer",
+   "preco_de": 14.69,
+   "preco_por": 7.29,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/319sBmN1eFL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0C9L29ZYS?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T12:07:38.659207-05:00"
+  },
   {
    "numero": 100,
    "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1458,6 +1510,10 @@
   "101": "https://www.amazon.com/dp/B0BFC7WQ6R?tag=bestpicks06bb-20",
   "102": "https://www.amazon.com/dp/B08Q7N1Q8B?tag=bestpicks06bb-20",
   "103": "https://www.amazon.com/dp/B001H0FR8W?tag=bestpicks06bb-20",
-  "104": "https://www.amazon.com/dp/B0F65ZBSXY?tag=bestpicks06bb-20"
+  "104": "https://www.amazon.com/dp/B0F65ZBSXY?tag=bestpicks06bb-20",
+  "105": "https://www.amazon.com/dp/B0CP4CG1ZB?tag=bestpicks06bb-20",
+  "106": "https://www.amazon.com/dp/B0921QRL94?tag=bestpicks06bb-20",
+  "107": "https://www.amazon.com/dp/B0018OHCHQ?tag=bestpicks06bb-20",
+  "108": "https://www.amazon.com/dp/B0C9L29ZYS?tag=bestpicks06bb-20"
  }
 }

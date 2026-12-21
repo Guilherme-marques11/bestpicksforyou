@@ -2,10 +2,10 @@
  "slug": "amazon-deals-december-21-2026",
  "tipo": "dia",
  "data": "2026-12-21",
- "titulo": "Amazon Deals for December 21, 2026: 5 Hand-Picked Discounts",
- "descricao": "5 Amazon deals we hand-picked on December 21, 2026, up to 80% off.",
+ "titulo": "Amazon Deals for December 21, 2026: 9 Hand-Picked Discounts",
+ "descricao": "9 Amazon deals we hand-picked on December 21, 2026, up to 80% off.",
  "intro": [
-  "These are the 5 Amazon deals we shared on Instagram and Facebook on Monday, December 21, 2026, across electronics, clothing and video games.",
+  "These are the 9 Amazon deals we shared on Instagram and Facebook on Monday, December 21, 2026, across electronics, clothing, video games and beauty.",
   "The biggest discount of the day was Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep… at 80% off the list price.",
   "You'll also find them in our Christmas deals roundup.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
@@ -80,6 +80,62 @@
    "categoria": "video-games",
    "termina_em": "2026-12-31T07:59:59.000Z",
    "postado_em": "2026-12-21T08:08:12.604283-05:00"
+  },
+  {
+   "numero": 105,
+   "produto": "Apple AirPods Pro",
+   "preco_de": 262.95,
+   "preco_por": 117.0,
+   "desconto": 56,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/219Eqb8onIL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CP4CG1ZB?tag=bestpicks06bb-20",
+   "categoria": "electronics",
+   "termina_em": null,
+   "postado_em": "2026-12-21T12:07:40.503534-05:00"
+  },
+  {
+   "numero": 106,
+   "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/312Cr9KHNrL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0921QRL94?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-21T12:07:40.503534-05:00"
+  },
+  {
+   "numero": 107,
+   "produto": "Levi's Men's 505 Regular Fit Jeans",
+   "preco_de": 74.95,
+   "preco_por": 35.98,
+   "desconto": 52,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31XndOw8woL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0018OHCHQ?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-21T12:07:40.503534-05:00"
+  },
+  {
+   "numero": 108,
+   "produto": "Neutrogena Fragrance Free Daily Facial Moisturizer",
+   "preco_de": 14.69,
+   "preco_por": 7.29,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/319sBmN1eFL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0C9L29ZYS?tag=bestpicks06bb-20",
+   "categoria": "beauty",
+   "termina_em": null,
+   "postado_em": "2026-12-21T12:07:40.503534-05:00"
   }
  ],
  "ocasioes": [

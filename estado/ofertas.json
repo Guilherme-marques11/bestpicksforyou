@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 105,
+  "proximo_numero": 109,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1768,6 +1768,70 @@
       "numero": 104,
       "preparado_em": "2026-12-21T08:07:26.537593-05:00",
       "postado_em": "2026-12-21T08:08:12.604283-05:00"
+    },
+    "B0CP4CG1ZB": {
+      "produto": "Apple AirPods Pro",
+      "preco_de": 262.95,
+      "preco_por": 117.0,
+      "desconto": 56,
+      "link": "https://www.amazon.com/dp/B0CP4CG1ZB?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/219Eqb8onIL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CP4CG1ZB",
+      "categoria": "electronics",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 105,
+      "preparado_em": "2026-12-21T12:07:38.659207-05:00"
+    },
+    "B0921QRL94": {
+      "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+      "preco_de": 48.0,
+      "preco_por": 21.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B0921QRL94?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/312Cr9KHNrL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0921QRL94",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 106,
+      "preparado_em": "2026-12-21T12:07:38.659207-05:00"
+    },
+    "B0018OHCHQ": {
+      "produto": "Levi's Men's 505 Regular Fit Jeans",
+      "preco_de": 74.95,
+      "preco_por": 35.98,
+      "desconto": 52,
+      "link": "https://www.amazon.com/dp/B0018OHCHQ?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31XndOw8woL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0018OHCHQ",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 107,
+      "preparado_em": "2026-12-21T12:07:38.659207-05:00"
+    },
+    "B0C9L29ZYS": {
+      "produto": "Neutrogena Fragrance Free Daily Facial Moisturizer",
+      "preco_de": 14.69,
+      "preco_por": 7.29,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0C9L29ZYS?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/319sBmN1eFL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0C9L29ZYS",
+      "categoria": "beauty",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 108,
+      "preparado_em": "2026-12-21T12:07:38.659207-05:00"
     }
   }
 }

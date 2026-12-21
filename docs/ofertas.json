@@ -1,6 +1,71 @@
 {
- "atualizado_em": "2026-12-20T20:08:17.952148-05:00",
+ "atualizado_em": "2026-12-21T08:07:29.668049-05:00",
  "ofertas": [
+  {
+   "numero": 100,
+   "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
+   "preco_de": 149.95,
+   "preco_por": 29.99,
+   "desconto": 80,
+   "cupom": null,
+   "termina_em": "2026-12-29T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41ebTFsGPzL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0HNJM9M3K?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T08:07:26.537593-05:00"
+  },
+  {
+   "numero": 101,
+   "produto": "Amazon Echo Spot",
+   "preco_de": 109.99,
+   "preco_por": 44.99,
+   "desconto": 59,
+   "cupom": null,
+   "termina_em": "2027-01-01T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31LkHmcbu6L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0BFC7WQ6R?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T08:07:26.537593-05:00"
+  },
+  {
+   "numero": 102,
+   "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+   "preco_de": 48.0,
+   "preco_por": 21.99,
+   "desconto": 54,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31ar6ghnLqL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B08Q7N1Q8B?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T08:07:26.537593-05:00"
+  },
+  {
+   "numero": 103,
+   "produto": "Levi's Men's 505 Regular Fit Jeans",
+   "preco_de": 74.95,
+   "preco_por": 35.98,
+   "desconto": 52,
+   "cupom": null,
+   "termina_em": "2026-12-26T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31XndOw8woL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B001H0FR8W?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T08:07:26.537593-05:00"
+  },
+  {
+   "numero": 104,
+   "produto": "Yakuza 0: Director’s Cut",
+   "preco_de": 49.99,
+   "preco_por": 24.21,
+   "desconto": 52,
+   "cupom": null,
+   "termina_em": "2026-12-31T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41Zjw23ePvL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0F65ZBSXY?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-21T08:07:26.537593-05:00"
+  },
   {
    "numero": 96,
    "produto": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter",
@@ -1388,6 +1453,11 @@
   "96": "https://www.amazon.com/dp/B01B1V10KA?tag=bestpicks06bb-20",
   "97": "https://www.amazon.com/dp/B009CTU8CA?tag=bestpicks06bb-20",
   "98": "https://www.amazon.com/dp/B074847M44?tag=bestpicks06bb-20",
-  "99": "https://www.amazon.com/dp/B0052MILZM?tag=bestpicks06bb-20"
+  "99": "https://www.amazon.com/dp/B0052MILZM?tag=bestpicks06bb-20",
+  "100": "https://www.amazon.com/dp/B0HNJM9M3K?tag=bestpicks06bb-20",
+  "101": "https://www.amazon.com/dp/B0BFC7WQ6R?tag=bestpicks06bb-20",
+  "102": "https://www.amazon.com/dp/B08Q7N1Q8B?tag=bestpicks06bb-20",
+  "103": "https://www.amazon.com/dp/B001H0FR8W?tag=bestpicks06bb-20",
+  "104": "https://www.amazon.com/dp/B0F65ZBSXY?tag=bestpicks06bb-20"
  }
 }

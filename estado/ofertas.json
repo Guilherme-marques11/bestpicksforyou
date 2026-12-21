@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 100,
+  "proximo_numero": 105,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1683,6 +1683,86 @@
       "numero": 99,
       "preparado_em": "2026-12-20T20:07:35.502186-05:00",
       "postado_em": "2026-12-20T20:08:17.939718-05:00"
+    },
+    "B0HNJM9M3K": {
+      "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
+      "preco_de": 149.95,
+      "preco_por": 29.99,
+      "desconto": 80,
+      "link": "https://www.amazon.com/dp/B0HNJM9M3K?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ebTFsGPzL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0HNJM9M3K",
+      "categoria": "electronics",
+      "termina_em": "2026-12-29T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 100,
+      "preparado_em": "2026-12-21T08:07:26.537593-05:00"
+    },
+    "B0BFC7WQ6R": {
+      "produto": "Amazon Echo Spot",
+      "preco_de": 109.99,
+      "preco_por": 44.99,
+      "desconto": 59,
+      "link": "https://www.amazon.com/dp/B0BFC7WQ6R?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31LkHmcbu6L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0BFC7WQ6R",
+      "categoria": "electronics",
+      "termina_em": "2027-01-01T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 101,
+      "preparado_em": "2026-12-21T08:07:26.537593-05:00"
+    },
+    "B08Q7N1Q8B": {
+      "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
+      "preco_de": 48.0,
+      "preco_por": 21.99,
+      "desconto": 54,
+      "link": "https://www.amazon.com/dp/B08Q7N1Q8B?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31ar6ghnLqL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B08Q7N1Q8B",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 102,
+      "preparado_em": "2026-12-21T08:07:26.537593-05:00"
+    },
+    "B001H0FR8W": {
+      "produto": "Levi's Men's 505 Regular Fit Jeans",
+      "preco_de": 74.95,
+      "preco_por": 35.98,
+      "desconto": 52,
+      "link": "https://www.amazon.com/dp/B001H0FR8W?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31XndOw8woL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B001H0FR8W",
+      "categoria": "clothing",
+      "termina_em": "2026-12-26T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 103,
+      "preparado_em": "2026-12-21T08:07:26.537593-05:00"
+    },
+    "B0F65ZBSXY": {
+      "produto": "Yakuza 0: Director’s Cut",
+      "preco_de": 49.99,
+      "preco_por": 24.21,
+      "desconto": 52,
+      "link": "https://www.amazon.com/dp/B0F65ZBSXY?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Zjw23ePvL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0F65ZBSXY",
+      "categoria": "video-games",
+      "termina_em": "2026-12-31T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 104,
+      "preparado_em": "2026-12-21T08:07:26.537593-05:00"
     }
   }
 }

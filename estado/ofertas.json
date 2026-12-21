@@ -1698,7 +1698,8 @@
       "termina_em": "2026-12-29T07:59:59.000Z",
       "so_prime": false,
       "numero": 100,
-      "preparado_em": "2026-12-21T08:07:26.537593-05:00"
+      "preparado_em": "2026-12-21T08:07:26.537593-05:00",
+      "postado_em": "2026-12-21T08:08:12.604283-05:00"
     },
     "B0BFC7WQ6R": {
       "produto": "Amazon Echo Spot",
@@ -1714,7 +1715,8 @@
       "termina_em": "2027-01-01T07:59:59.000Z",
       "so_prime": false,
       "numero": 101,
-      "preparado_em": "2026-12-21T08:07:26.537593-05:00"
+      "preparado_em": "2026-12-21T08:07:26.537593-05:00",
+      "postado_em": "2026-12-21T08:08:12.604283-05:00"
     },
     "B08Q7N1Q8B": {
       "produto": "Dockers® Men's Perfect Short Classic Fit 8\"",
@@ -1730,7 +1732,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 102,
-      "preparado_em": "2026-12-21T08:07:26.537593-05:00"
+      "preparado_em": "2026-12-21T08:07:26.537593-05:00",
+      "postado_em": "2026-12-21T08:08:12.604283-05:00"
     },
     "B001H0FR8W": {
       "produto": "Levi's Men's 505 Regular Fit Jeans",
@@ -1746,7 +1749,8 @@
       "termina_em": "2026-12-26T07:59:59.000Z",
       "so_prime": false,
       "numero": 103,
-      "preparado_em": "2026-12-21T08:07:26.537593-05:00"
+      "preparado_em": "2026-12-21T08:07:26.537593-05:00",
+      "postado_em": "2026-12-21T08:08:12.604283-05:00"
     },
     "B0F65ZBSXY": {
       "produto": "Yakuza 0: Director’s Cut",
@@ -1762,7 +1766,8 @@
       "termina_em": "2026-12-31T07:59:59.000Z",
       "so_prime": false,
       "numero": 104,
-      "preparado_em": "2026-12-21T08:07:26.537593-05:00"
+      "preparado_em": "2026-12-21T08:07:26.537593-05:00",
+      "postado_em": "2026-12-21T08:08:12.604283-05:00"
     }
   }
 }

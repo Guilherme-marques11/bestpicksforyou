@@ -1565,6 +1565,78 @@
     "termina_em": null,
     "postado_em": "2026-12-21T17:07:25.225036-05:00"
    }
+  ],
+  "2026-12-22": [
+   {
+    "numero": 112,
+    "produto": "Columbia Mens PFG Tamiami Long Sleeve Fishing Shirt",
+    "preco_de": 60.0,
+    "preco_por": 27.08,
+    "desconto": 55,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41m5uWAoD4S._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B001SF77M0?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-22T08:07:26.633917-05:00"
+   },
+   {
+    "numero": 113,
+    "produto": "Levi's Men's 505 Regular Fit Jeans",
+    "preco_de": 74.95,
+    "preco_por": 35.98,
+    "desconto": 52,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31Nmpq0swLL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B001H0FPUW?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": "2026-12-26T07:59:59.000Z",
+    "postado_em": "2026-12-22T08:07:26.633917-05:00"
+   },
+   {
+    "numero": 114,
+    "produto": "ZPISF 1400 sqft Halloween Spider Webs Decorations with 150 Extra Fake…",
+    "preco_de": 16.39,
+    "preco_por": 7.99,
+    "desconto": 51,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/613BFFGhKbL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B07YCSNLDG?tag=bestpicks06bb-20",
+    "categoria": "garden",
+    "termina_em": null,
+    "postado_em": "2026-12-22T08:07:26.633917-05:00"
+   },
+   {
+    "numero": 115,
+    "produto": "LEGO City Police Motorcycle Chase Building Toy for Kids",
+    "preco_de": 9.99,
+    "preco_por": 5.0,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/51GY1fKr2WL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0DRW5NFHG?tag=bestpicks06bb-20",
+    "categoria": "toys",
+    "termina_em": null,
+    "postado_em": "2026-12-22T08:07:26.633917-05:00"
+   },
+   {
+    "numero": 116,
+    "produto": "EA SPORTS FC 27 Standard Edition PlayStation5 |Physical Disc I…",
+    "preco_de": 69.99,
+    "preco_por": 34.97,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/71xf3vrARiL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0H9SYK5Q7?tag=bestpicks06bb-20",
+    "categoria": "sports",
+    "termina_em": null,
+    "postado_em": "2026-12-22T08:07:26.633917-05:00"
+   }
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 112,
+  "proximo_numero": 117,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -1887,6 +1887,86 @@
       "numero": 111,
       "preparado_em": "2026-12-21T17:07:22.346161-05:00",
       "postado_em": "2026-12-21T17:08:04.201122-05:00"
+    },
+    "B001SF77M0": {
+      "produto": "Columbia Mens PFG Tamiami Long Sleeve Fishing Shirt",
+      "preco_de": 60.0,
+      "preco_por": 27.08,
+      "desconto": 55,
+      "link": "https://www.amazon.com/dp/B001SF77M0?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41m5uWAoD4S._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B001SF77M0",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 112,
+      "preparado_em": "2026-12-22T08:07:23.993065-05:00"
+    },
+    "B001H0FPUW": {
+      "produto": "Levi's Men's 505 Regular Fit Jeans",
+      "preco_de": 74.95,
+      "preco_por": 35.98,
+      "desconto": 52,
+      "link": "https://www.amazon.com/dp/B001H0FPUW?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Nmpq0swLL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B001H0FPUW",
+      "categoria": "clothing",
+      "termina_em": "2026-12-26T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 113,
+      "preparado_em": "2026-12-22T08:07:23.993065-05:00"
+    },
+    "B07YCSNLDG": {
+      "produto": "ZPISF 1400 sqft Halloween Spider Webs Decorations with 150 Extra Fake…",
+      "preco_de": 16.39,
+      "preco_por": 7.99,
+      "desconto": 51,
+      "link": "https://www.amazon.com/dp/B07YCSNLDG?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/613BFFGhKbL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B07YCSNLDG",
+      "categoria": "garden",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 114,
+      "preparado_em": "2026-12-22T08:07:23.993065-05:00"
+    },
+    "B0DRW5NFHG": {
+      "produto": "LEGO City Police Motorcycle Chase Building Toy for Kids",
+      "preco_de": 9.99,
+      "preco_por": 5.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0DRW5NFHG?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/51GY1fKr2WL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DRW5NFHG",
+      "categoria": "toys",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 115,
+      "preparado_em": "2026-12-22T08:07:23.993065-05:00"
+    },
+    "B0H9SYK5Q7": {
+      "produto": "EA SPORTS FC 27 Standard Edition PlayStation5 |Physical Disc I…",
+      "preco_de": 69.99,
+      "preco_por": 34.97,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0H9SYK5Q7?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/71xf3vrARiL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0H9SYK5Q7",
+      "categoria": "sports",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 116,
+      "preparado_em": "2026-12-22T08:07:23.993065-05:00"
     }
   }
 }

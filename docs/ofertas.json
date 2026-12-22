@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-22T08:08:48.081993-05:00",
+ "atualizado_em": "2026-12-22T12:07:24.967515-05:00",
  "ofertas": [
+  {
+   "numero": 117,
+   "produto": "Levi's Men's 505 Regular Fit Jeans",
+   "preco_de": 74.95,
+   "preco_por": 35.98,
+   "desconto": 52,
+   "cupom": null,
+   "termina_em": "2026-12-26T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31XndOw8woL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0018OHCXA?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-22T12:07:22.501377-05:00"
+  },
+  {
+   "numero": 118,
+   "produto": "Levi's Men's 559 Relaxed Straight Jeans",
+   "preco_de": 74.95,
+   "preco_por": 36.98,
+   "desconto": 51,
+   "cupom": null,
+   "termina_em": "2026-12-26T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31O6CISHTpL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B00UV3TGUG?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-22T12:07:22.501377-05:00"
+  },
   {
    "numero": 112,
    "produto": "Columbia Mens PFG Tamiami Long Sleeve Fishing Shirt",
@@ -1626,6 +1652,8 @@
   "113": "https://www.amazon.com/dp/B001H0FPUW?tag=bestpicks06bb-20",
   "114": "https://www.amazon.com/dp/B07YCSNLDG?tag=bestpicks06bb-20",
   "115": "https://www.amazon.com/dp/B0DRW5NFHG?tag=bestpicks06bb-20",
-  "116": "https://www.amazon.com/dp/B0H9SYK5Q7?tag=bestpicks06bb-20"
+  "116": "https://www.amazon.com/dp/B0H9SYK5Q7?tag=bestpicks06bb-20",
+  "117": "https://www.amazon.com/dp/B0018OHCXA?tag=bestpicks06bb-20",
+  "118": "https://www.amazon.com/dp/B00UV3TGUG?tag=bestpicks06bb-20"
  }
 }

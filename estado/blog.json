@@ -1664,6 +1664,34 @@
     "categoria": "clothing",
     "termina_em": "2026-12-26T07:59:59.000Z",
     "postado_em": "2026-12-22T12:07:24.771955-05:00"
+   },
+   {
+    "numero": 119,
+    "produto": "Levi's Men's 505 Regular Fit Jeans",
+    "preco_de": 74.95,
+    "preco_por": 35.98,
+    "desconto": 52,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31Nmpq0swLL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0018OKNQI?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": "2026-12-26T07:59:59.000Z",
+    "postado_em": "2026-12-22T17:07:25.115173-05:00"
+   },
+   {
+    "numero": 120,
+    "produto": "Levi's Men's 559 Relaxed Straight Fit Jean",
+    "preco_de": 74.95,
+    "preco_por": 36.98,
+    "desconto": 51,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31vtxeiALvL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B00UV3TH00?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": "2026-12-26T07:59:59.000Z",
+    "postado_em": "2026-12-22T17:07:25.115173-05:00"
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 121,
+  "proximo_numero": 125,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2040,6 +2040,70 @@
       "numero": 120,
       "preparado_em": "2026-12-22T17:07:22.307760-05:00",
       "postado_em": "2026-12-22T17:08:07.801554-05:00"
+    },
+    "B0DJV2319P": {
+      "produto": "Levi's Women's Vintage Shortalls",
+      "preco_de": 79.95,
+      "preco_por": 31.98,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0DJV2319P?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31E7GGPnaQL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DJV2319P",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 121,
+      "preparado_em": "2026-12-23T08:07:18.534912-05:00"
+    },
+    "B0CLQYKB8K": {
+      "produto": "Columbia Womens Switchback II Lined Long Rain Jacket",
+      "preco_de": 100.0,
+      "preco_por": 49.0,
+      "desconto": 51,
+      "link": "https://www.amazon.com/dp/B0CLQYKB8K?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31xuTy5b5ML._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CLQYKB8K",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 122,
+      "preparado_em": "2026-12-23T08:07:18.534912-05:00"
+    },
+    "B0DDL1FC2J": {
+      "produto": "TOSY Flying Ring",
+      "preco_de": 27.99,
+      "preco_por": 13.99,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0DDL1FC2J?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/51hz22qMFuL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DDL1FC2J",
+      "categoria": "sports",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 123,
+      "preparado_em": "2026-12-23T08:07:18.534912-05:00"
+    },
+    "B0DNTLYK6Z": {
+      "produto": "ASUS ROG Pelta Wireless Gaming Headset with Detachable Mic",
+      "preco_de": 129.99,
+      "preco_por": 64.99,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ojiD49RCL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DNTLYK6Z",
+      "categoria": "electronics",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 124,
+      "preparado_em": "2026-12-23T08:07:18.534912-05:00"
     }
   }
 }

@@ -1693,6 +1693,64 @@
     "termina_em": "2026-12-26T07:59:59.000Z",
     "postado_em": "2026-12-22T17:07:25.115173-05:00"
    }
+  ],
+  "2026-12-23": [
+   {
+    "numero": 121,
+    "produto": "Levi's Women's Vintage Shortalls",
+    "preco_de": 79.95,
+    "preco_por": 31.98,
+    "desconto": 60,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31E7GGPnaQL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0DJV2319P?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-23T08:07:21.470832-05:00"
+   },
+   {
+    "numero": 122,
+    "produto": "Columbia Womens Switchback II Lined Long Rain Jacket",
+    "preco_de": 100.0,
+    "preco_por": 49.0,
+    "desconto": 51,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31xuTy5b5ML._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0CLQYKB8K?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-23T08:07:21.470832-05:00"
+   },
+   {
+    "numero": 123,
+    "produto": "TOSY Flying Ring",
+    "preco_de": 27.99,
+    "preco_por": 13.99,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/51hz22qMFuL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0DDL1FC2J?tag=bestpicks06bb-20",
+    "categoria": "sports",
+    "termina_em": null,
+    "postado_em": "2026-12-23T08:07:21.470832-05:00"
+   },
+   {
+    "numero": 124,
+    "produto": "ASUS ROG Pelta Wireless Gaming Headset with Detachable Mic",
+    "preco_de": 129.99,
+    "preco_por": 64.99,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41ojiD49RCL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=bestpicks06bb-20",
+    "categoria": "electronics",
+    "termina_em": null,
+    "postado_em": "2026-12-23T08:07:21.470832-05:00"
+   }
   ]
  }
 }

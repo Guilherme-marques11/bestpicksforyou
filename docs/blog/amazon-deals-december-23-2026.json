@@ -1,0 +1,77 @@
+{
+ "slug": "amazon-deals-december-23-2026",
+ "tipo": "dia",
+ "data": "2026-12-23",
+ "titulo": "Amazon Deals for December 23, 2026: 4 Hand-Picked Discounts",
+ "descricao": "4 Amazon deals we hand-picked on December 23, 2026, up to 60% off.",
+ "intro": [
+  "These are the 4 Amazon deals we shared on Instagram and Facebook on Wednesday, December 23, 2026, across clothing, sports and electronics.",
+  "The biggest discount of the day was Levi's Women's Vintage Shortalls at 60% off the list price.",
+  "You'll also find them in our Christmas deals roundup.",
+  "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
+ ],
+ "ofertas": [
+  {
+   "numero": 121,
+   "produto": "Levi's Women's Vintage Shortalls",
+   "preco_de": 79.95,
+   "preco_por": 31.98,
+   "desconto": 60,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31E7GGPnaQL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJV2319P?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-23T08:07:21.470832-05:00"
+  },
+  {
+   "numero": 122,
+   "produto": "Columbia Womens Switchback II Lined Long Rain Jacket",
+   "preco_de": 100.0,
+   "preco_por": 49.0,
+   "desconto": 51,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31xuTy5b5ML._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLQYKB8K?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-23T08:07:21.470832-05:00"
+  },
+  {
+   "numero": 123,
+   "produto": "TOSY Flying Ring",
+   "preco_de": 27.99,
+   "preco_por": 13.99,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51hz22qMFuL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DDL1FC2J?tag=bestpicks06bb-20",
+   "categoria": "sports",
+   "termina_em": null,
+   "postado_em": "2026-12-23T08:07:21.470832-05:00"
+  },
+  {
+   "numero": 124,
+   "produto": "ASUS ROG Pelta Wireless Gaming Headset with Detachable Mic",
+   "preco_de": 129.99,
+   "preco_por": 64.99,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41ojiD49RCL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=bestpicks06bb-20",
+   "categoria": "electronics",
+   "termina_em": null,
+   "postado_em": "2026-12-23T08:07:21.470832-05:00"
+  }
+ ],
+ "ocasioes": [
+  {
+   "slug": "christmas-deals-2026",
+   "nome": "Christmas"
+  }
+ ]
+}

@@ -1,6 +1,58 @@
 {
- "atualizado_em": "2026-12-22T17:08:07.822665-05:00",
+ "atualizado_em": "2026-12-23T08:07:21.765329-05:00",
  "ofertas": [
+  {
+   "numero": 121,
+   "produto": "Levi's Women's Vintage Shortalls",
+   "preco_de": 79.95,
+   "preco_por": 31.98,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31E7GGPnaQL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJV2319P?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-23T08:07:18.534912-05:00"
+  },
+  {
+   "numero": 122,
+   "produto": "Columbia Womens Switchback II Lined Long Rain Jacket",
+   "preco_de": 100.0,
+   "preco_por": 49.0,
+   "desconto": 51,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31xuTy5b5ML._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLQYKB8K?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-23T08:07:18.534912-05:00"
+  },
+  {
+   "numero": 123,
+   "produto": "TOSY Flying Ring",
+   "preco_de": 27.99,
+   "preco_por": 13.99,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51hz22qMFuL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DDL1FC2J?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-23T08:07:18.534912-05:00"
+  },
+  {
+   "numero": 124,
+   "produto": "ASUS ROG Pelta Wireless Gaming Headset with Detachable Mic",
+   "preco_de": 129.99,
+   "preco_por": 64.99,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41ojiD49RCL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-23T08:07:18.534912-05:00"
+  },
   {
    "numero": 119,
    "produto": "Levi's Men's 505 Regular Fit Jeans",
@@ -1682,6 +1734,10 @@
   "117": "https://www.amazon.com/dp/B0018OHCXA?tag=bestpicks06bb-20",
   "118": "https://www.amazon.com/dp/B00UV3TGUG?tag=bestpicks06bb-20",
   "119": "https://www.amazon.com/dp/B0018OKNQI?tag=bestpicks06bb-20",
-  "120": "https://www.amazon.com/dp/B00UV3TH00?tag=bestpicks06bb-20"
+  "120": "https://www.amazon.com/dp/B00UV3TH00?tag=bestpicks06bb-20",
+  "121": "https://www.amazon.com/dp/B0DJV2319P?tag=bestpicks06bb-20",
+  "122": "https://www.amazon.com/dp/B0CLQYKB8K?tag=bestpicks06bb-20",
+  "123": "https://www.amazon.com/dp/B0DDL1FC2J?tag=bestpicks06bb-20",
+  "124": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=bestpicks06bb-20"
  }
 }

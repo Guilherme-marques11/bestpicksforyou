@@ -1778,6 +1778,34 @@
     "categoria": "clothing",
     "termina_em": null,
     "postado_em": "2026-12-23T12:07:27.778890-05:00"
+   },
+   {
+    "numero": 127,
+    "produto": "Tommy Hilfiger Men's Stretch Poly Hooded Packable Jacket",
+    "preco_de": 99.99,
+    "preco_por": 43.19,
+    "desconto": 57,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31UTZL+OgJL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0B5YMZN2N?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-23T17:07:25.696310-05:00"
+   },
+   {
+    "numero": 128,
+    "produto": "Columbia Men's Powder Lite II Hooded Jacket",
+    "preco_de": 175.0,
+    "preco_por": 82.5,
+    "desconto": 53,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41NP50--c4L._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0CLQTKMQ6?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": "2026-12-26T07:59:59.000Z",
+    "postado_em": "2026-12-23T17:07:25.696310-05:00"
    }
   ]
  }

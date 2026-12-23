@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-23T12:08:10.873515-05:00",
+ "atualizado_em": "2026-12-23T17:07:25.912097-05:00",
  "ofertas": [
+  {
+   "numero": 127,
+   "produto": "Tommy Hilfiger Men's Stretch Poly Hooded Packable Jacket",
+   "preco_de": 99.99,
+   "preco_por": 43.19,
+   "desconto": 57,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31UTZL+OgJL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0B5YMZN2N?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-23T17:07:23.191998-05:00"
+  },
+  {
+   "numero": 128,
+   "produto": "Columbia Men's Powder Lite II Hooded Jacket",
+   "preco_de": 175.0,
+   "preco_por": 82.5,
+   "desconto": 53,
+   "cupom": null,
+   "termina_em": "2026-12-26T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41NP50--c4L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLQTKMQ6?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-23T17:07:23.191998-05:00"
+  },
   {
    "numero": 125,
    "produto": "Levi's Women's Vintage Shortalls",
@@ -1766,6 +1792,8 @@
   "123": "https://www.amazon.com/dp/B0DDL1FC2J?tag=bestpicks06bb-20",
   "124": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=bestpicks06bb-20",
   "125": "https://www.amazon.com/dp/B0DJV5QJP7?tag=bestpicks06bb-20",
-  "126": "https://www.amazon.com/dp/B0FNDLZTJS?tag=bestpicks06bb-20"
+  "126": "https://www.amazon.com/dp/B0FNDLZTJS?tag=bestpicks06bb-20",
+  "127": "https://www.amazon.com/dp/B0B5YMZN2N?tag=bestpicks06bb-20",
+  "128": "https://www.amazon.com/dp/B0CLQTKMQ6?tag=bestpicks06bb-20"
  }
 }

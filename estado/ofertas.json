@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 127,
+  "proximo_numero": 129,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2142,6 +2142,38 @@
       "numero": 126,
       "preparado_em": "2026-12-23T12:07:25.505445-05:00",
       "postado_em": "2026-12-23T12:08:10.859746-05:00"
+    },
+    "B0B5YMZN2N": {
+      "produto": "Tommy Hilfiger Men's Stretch Poly Hooded Packable Jacket",
+      "preco_de": 99.99,
+      "preco_por": 43.19,
+      "desconto": 57,
+      "link": "https://www.amazon.com/dp/B0B5YMZN2N?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31UTZL+OgJL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0B5YMZN2N",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 127,
+      "preparado_em": "2026-12-23T17:07:23.191998-05:00"
+    },
+    "B0CLQTKMQ6": {
+      "produto": "Columbia Men's Powder Lite II Hooded Jacket",
+      "preco_de": 175.0,
+      "preco_por": 82.5,
+      "desconto": 53,
+      "link": "https://www.amazon.com/dp/B0CLQTKMQ6?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41NP50--c4L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CLQTKMQ6",
+      "categoria": "clothing",
+      "termina_em": "2026-12-26T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 128,
+      "preparado_em": "2026-12-23T17:07:23.191998-05:00"
     }
   }
 }

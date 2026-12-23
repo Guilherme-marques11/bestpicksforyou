@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-23T08:08:01.344550-05:00",
+ "atualizado_em": "2026-12-23T12:07:27.918661-05:00",
  "ofertas": [
+  {
+   "numero": 125,
+   "produto": "Levi's Women's Vintage Shortalls",
+   "preco_de": 79.95,
+   "preco_por": 31.98,
+   "desconto": 60,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31E7GGPnaQL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJV5QJP7?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-23T12:07:25.505445-05:00"
+  },
+  {
+   "numero": 126,
+   "produto": "Aelfric Eden Embroidery Puppy Baggy Barrel Sweatpants Casual Y2K…",
+   "preco_de": 89.95,
+   "preco_por": 38.74,
+   "desconto": 57,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31nLmZfsPCL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FNDLZTJS?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-23T12:07:25.505445-05:00"
+  },
   {
    "numero": 121,
    "produto": "Levi's Women's Vintage Shortalls",
@@ -1738,6 +1764,8 @@
   "121": "https://www.amazon.com/dp/B0DJV2319P?tag=bestpicks06bb-20",
   "122": "https://www.amazon.com/dp/B0CLQYKB8K?tag=bestpicks06bb-20",
   "123": "https://www.amazon.com/dp/B0DDL1FC2J?tag=bestpicks06bb-20",
-  "124": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=bestpicks06bb-20"
+  "124": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=bestpicks06bb-20",
+  "125": "https://www.amazon.com/dp/B0DJV5QJP7?tag=bestpicks06bb-20",
+  "126": "https://www.amazon.com/dp/B0FNDLZTJS?tag=bestpicks06bb-20"
  }
 }

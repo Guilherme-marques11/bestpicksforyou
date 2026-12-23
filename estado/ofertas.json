@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 125,
+  "proximo_numero": 127,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2108,6 +2108,38 @@
       "numero": 124,
       "preparado_em": "2026-12-23T08:07:18.534912-05:00",
       "postado_em": "2026-12-23T08:08:01.331459-05:00"
+    },
+    "B0DJV5QJP7": {
+      "produto": "Levi's Women's Vintage Shortalls",
+      "preco_de": 79.95,
+      "preco_por": 31.98,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0DJV5QJP7?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31E7GGPnaQL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DJV5QJP7",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 125,
+      "preparado_em": "2026-12-23T12:07:25.505445-05:00"
+    },
+    "B0FNDLZTJS": {
+      "produto": "Aelfric Eden Embroidery Puppy Baggy Barrel Sweatpants Casual Y2K…",
+      "preco_de": 89.95,
+      "preco_por": 38.74,
+      "desconto": 57,
+      "link": "https://www.amazon.com/dp/B0FNDLZTJS?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31nLmZfsPCL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0FNDLZTJS",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 126,
+      "preparado_em": "2026-12-23T12:07:25.505445-05:00"
     }
   }
 }

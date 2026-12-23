@@ -1750,6 +1750,34 @@
     "categoria": "electronics",
     "termina_em": null,
     "postado_em": "2026-12-23T08:07:21.470832-05:00"
+   },
+   {
+    "numero": 125,
+    "produto": "Levi's Women's Vintage Shortalls",
+    "preco_de": 79.95,
+    "preco_por": 31.98,
+    "desconto": 60,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31E7GGPnaQL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0DJV5QJP7?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-23T12:07:27.778890-05:00"
+   },
+   {
+    "numero": 126,
+    "produto": "Aelfric Eden Embroidery Puppy Baggy Barrel Sweatpants Casual Y2K…",
+    "preco_de": 89.95,
+    "preco_por": 38.74,
+    "desconto": 57,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31nLmZfsPCL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0FNDLZTJS?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-23T12:07:27.778890-05:00"
    }
   ]
  }

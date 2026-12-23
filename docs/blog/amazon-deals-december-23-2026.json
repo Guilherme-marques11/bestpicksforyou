@@ -2,10 +2,10 @@
  "slug": "amazon-deals-december-23-2026",
  "tipo": "dia",
  "data": "2026-12-23",
- "titulo": "Amazon Deals for December 23, 2026: 4 Hand-Picked Discounts",
- "descricao": "4 Amazon deals we hand-picked on December 23, 2026, up to 60% off.",
+ "titulo": "Amazon Deals for December 23, 2026: 6 Hand-Picked Discounts",
+ "descricao": "6 Amazon deals we hand-picked on December 23, 2026, up to 60% off.",
  "intro": [
-  "These are the 4 Amazon deals we shared on Instagram and Facebook on Wednesday, December 23, 2026, across clothing, sports and electronics.",
+  "These are the 6 Amazon deals we shared on Instagram and Facebook on Wednesday, December 23, 2026, across clothing, sports and electronics.",
   "The biggest discount of the day was Levi's Women's Vintage Shortalls at 60% off the list price.",
   "You'll also find them in our Christmas deals roundup.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
@@ -66,6 +66,34 @@
    "categoria": "electronics",
    "termina_em": null,
    "postado_em": "2026-12-23T08:07:21.470832-05:00"
+  },
+  {
+   "numero": 125,
+   "produto": "Levi's Women's Vintage Shortalls",
+   "preco_de": 79.95,
+   "preco_por": 31.98,
+   "desconto": 60,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31E7GGPnaQL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJV5QJP7?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-23T12:07:27.778890-05:00"
+  },
+  {
+   "numero": 126,
+   "produto": "Aelfric Eden Embroidery Puppy Baggy Barrel Sweatpants Casual Y2K…",
+   "preco_de": 89.95,
+   "preco_por": 38.74,
+   "desconto": 57,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31nLmZfsPCL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FNDLZTJS?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-23T12:07:27.778890-05:00"
   }
  ],
  "ocasioes": [

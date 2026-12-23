@@ -2157,7 +2157,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 127,
-      "preparado_em": "2026-12-23T17:07:23.191998-05:00"
+      "preparado_em": "2026-12-23T17:07:23.191998-05:00",
+      "postado_em": "2026-12-23T17:08:21.673443-05:00"
     },
     "B0CLQTKMQ6": {
       "produto": "Columbia Men's Powder Lite II Hooded Jacket",
@@ -2173,7 +2174,8 @@
       "termina_em": "2026-12-26T07:59:59.000Z",
       "so_prime": false,
       "numero": 128,
-      "preparado_em": "2026-12-23T17:07:23.191998-05:00"
+      "preparado_em": "2026-12-23T17:07:23.191998-05:00",
+      "postado_em": "2026-12-23T17:08:21.673443-05:00"
     }
   }
 }

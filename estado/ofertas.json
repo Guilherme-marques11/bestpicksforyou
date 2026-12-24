@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 131,
+  "proximo_numero": 133,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2210,6 +2210,38 @@
       "numero": 130,
       "preparado_em": "2026-12-24T08:07:24.301415-05:00",
       "postado_em": "2026-12-24T08:08:08.457915-05:00"
+    },
+    "B0CLQ9BY1W": {
+      "produto": "Columbia Men's Snow Gun II Pant",
+      "preco_de": 100.0,
+      "preco_por": 49.08,
+      "desconto": 51,
+      "link": "https://www.amazon.com/dp/B0CLQ9BY1W?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31xVVuVx+5L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CLQ9BY1W",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 131,
+      "preparado_em": "2026-12-24T12:07:24.414220-05:00"
+    },
+    "B01MT7SIOU": {
+      "produto": "Warner's Women's Easy Does It Underarm Smoothing with Seamless…",
+      "preco_de": 44.0,
+      "preco_por": 21.99,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B01MT7SIOU?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41TDgFzIq1L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B01MT7SIOU",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 132,
+      "preparado_em": "2026-12-24T12:07:24.414220-05:00"
     }
   }
 }

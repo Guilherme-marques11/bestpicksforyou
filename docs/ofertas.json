@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-24T08:08:08.482624-05:00",
+ "atualizado_em": "2026-12-24T12:07:25.897208-05:00",
  "ofertas": [
+  {
+   "numero": 131,
+   "produto": "Columbia Men's Snow Gun II Pant",
+   "preco_de": 100.0,
+   "preco_por": 49.08,
+   "desconto": 51,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31xVVuVx+5L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLQ9BY1W?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-24T12:07:24.414220-05:00"
+  },
+  {
+   "numero": 132,
+   "produto": "Warner's Women's Easy Does It Underarm Smoothing with Seamless…",
+   "preco_de": 44.0,
+   "preco_por": 21.99,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41TDgFzIq1L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B01MT7SIOU?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-24T12:07:24.414220-05:00"
+  },
   {
    "numero": 129,
    "produto": "HBselect Jelly Bras for Women No Underwire 3PCS Comfort Wireless Push…",
@@ -1822,6 +1848,8 @@
   "127": "https://www.amazon.com/dp/B0B5YMZN2N?tag=bestpicks06bb-20",
   "128": "https://www.amazon.com/dp/B0CLQTKMQ6?tag=bestpicks06bb-20",
   "129": "https://www.amazon.com/dp/B0FBGNJPL8?tag=bestpicks06bb-20",
-  "130": "https://www.amazon.com/dp/B0CLR8CQ7X?tag=bestpicks06bb-20"
+  "130": "https://www.amazon.com/dp/B0CLR8CQ7X?tag=bestpicks06bb-20",
+  "131": "https://www.amazon.com/dp/B0CLQ9BY1W?tag=bestpicks06bb-20",
+  "132": "https://www.amazon.com/dp/B01MT7SIOU?tag=bestpicks06bb-20"
  }
 }

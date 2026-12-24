@@ -1836,6 +1836,34 @@
     "categoria": "clothing",
     "termina_em": "2026-12-26T07:59:59.000Z",
     "postado_em": "2026-12-24T08:07:25.985477-05:00"
+   },
+   {
+    "numero": 131,
+    "produto": "Columbia Men's Snow Gun II Pant",
+    "preco_de": 100.0,
+    "preco_por": 49.08,
+    "desconto": 51,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31xVVuVx+5L._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0CLQ9BY1W?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-24T12:07:25.683123-05:00"
+   },
+   {
+    "numero": 132,
+    "produto": "Warner's Women's Easy Does It Underarm Smoothing with Seamless…",
+    "preco_de": 44.0,
+    "preco_por": 21.99,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41TDgFzIq1L._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B01MT7SIOU?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-24T12:07:25.683123-05:00"
    }
   ]
  }

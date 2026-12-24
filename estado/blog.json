@@ -1864,6 +1864,34 @@
     "categoria": "clothing",
     "termina_em": null,
     "postado_em": "2026-12-24T12:07:25.683123-05:00"
+   },
+   {
+    "numero": 133,
+    "produto": "Niorasen Merino Wool Socks for Men & Women",
+    "preco_de": 24.99,
+    "preco_por": 11.99,
+    "desconto": 52,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/51eimg-CoEL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0D6RT162M?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": "2027-01-05T07:59:59.000Z",
+    "postado_em": "2026-12-24T17:07:21.529840-05:00"
+   },
+   {
+    "numero": 134,
+    "produto": "DOCKERS Men's B&T Easy Khaki Pants",
+    "preco_de": 66.0,
+    "preco_por": 33.0,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41H7plytVrL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B01MYBHZSB?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-24T17:07:21.529840-05:00"
    }
   ]
  }

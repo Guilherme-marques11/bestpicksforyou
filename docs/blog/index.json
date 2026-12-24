@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-24T12:07:25.909362-05:00",
+ "atualizado_em": "2026-12-24T17:07:21.736781-05:00",
  "dias": [
   {
    "slug": "amazon-deals-december-24-2026",
    "tipo": "dia",
    "data": "2026-12-24",
-   "titulo": "Amazon Deals for December 24, 2026: 4 Hand-Picked Discounts",
-   "descricao": "4 Amazon deals we hand-picked on December 24, 2026, up to 57% off.",
-   "total": 4,
+   "titulo": "Amazon Deals for December 24, 2026: 6 Hand-Picked Discounts",
+   "descricao": "6 Amazon deals we hand-picked on December 24, 2026, up to 57% off.",
+   "total": 6,
    "maior_desconto": 57,
    "imagem": "https://m.media-amazon.com/images/I/31uawv249RL._SL500_.jpg",
    "ocasioes": [
@@ -126,12 +126,12 @@
    "nome": "Christmas",
    "inicio": "2026-12-01",
    "fim": "2026-12-24",
-   "titulo": "Christmas Amazon Deals 2026: 132 Picks Worth a Look",
+   "titulo": "Christmas Amazon Deals 2026: 134 Picks Worth a Look",
    "descricao": "Every Amazon deal we hand-picked for Christmas 2026, with discounts up to 80%.",
-   "total": 132,
+   "total": 134,
    "maior_desconto": 80,
    "ativa": true,
-   "imagem": "https://m.media-amazon.com/images/I/41TDgFzIq1L._SL500_.jpg"
+   "imagem": "https://m.media-amazon.com/images/I/41H7plytVrL._SL500_.jpg"
   }
  ],
  "proximas": [

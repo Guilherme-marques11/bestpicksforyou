@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-24T12:08:08.343231-05:00",
+ "atualizado_em": "2026-12-24T17:07:21.729504-05:00",
  "ofertas": [
+  {
+   "numero": 133,
+   "produto": "Niorasen Merino Wool Socks for Men & Women",
+   "preco_de": 24.99,
+   "preco_por": 11.99,
+   "desconto": 52,
+   "cupom": null,
+   "termina_em": "2027-01-05T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51eimg-CoEL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0D6RT162M?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-24T17:07:19.041173-05:00"
+  },
+  {
+   "numero": 134,
+   "produto": "DOCKERS Men's B&T Easy Khaki Pants",
+   "preco_de": 66.0,
+   "preco_por": 33.0,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41H7plytVrL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B01MYBHZSB?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-24T17:07:19.041173-05:00"
+  },
   {
    "numero": 131,
    "produto": "Columbia Men's Snow Gun II Pant",
@@ -1850,6 +1876,8 @@
   "129": "https://www.amazon.com/dp/B0FBGNJPL8?tag=bestpicks06bb-20",
   "130": "https://www.amazon.com/dp/B0CLR8CQ7X?tag=bestpicks06bb-20",
   "131": "https://www.amazon.com/dp/B0CLQ9BY1W?tag=bestpicks06bb-20",
-  "132": "https://www.amazon.com/dp/B01MT7SIOU?tag=bestpicks06bb-20"
+  "132": "https://www.amazon.com/dp/B01MT7SIOU?tag=bestpicks06bb-20",
+  "133": "https://www.amazon.com/dp/B0D6RT162M?tag=bestpicks06bb-20",
+  "134": "https://www.amazon.com/dp/B01MYBHZSB?tag=bestpicks06bb-20"
  }
 }

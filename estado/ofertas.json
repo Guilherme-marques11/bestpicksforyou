@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 133,
+  "proximo_numero": 135,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2244,6 +2244,38 @@
       "numero": 132,
       "preparado_em": "2026-12-24T12:07:24.414220-05:00",
       "postado_em": "2026-12-24T12:08:08.319998-05:00"
+    },
+    "B0D6RT162M": {
+      "produto": "Niorasen Merino Wool Socks for Men & Women",
+      "preco_de": 24.99,
+      "preco_por": 11.99,
+      "desconto": 52,
+      "link": "https://www.amazon.com/dp/B0D6RT162M?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/51eimg-CoEL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0D6RT162M",
+      "categoria": "clothing",
+      "termina_em": "2027-01-05T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 133,
+      "preparado_em": "2026-12-24T17:07:19.041173-05:00"
+    },
+    "B01MYBHZSB": {
+      "produto": "DOCKERS Men's B&T Easy Khaki Pants",
+      "preco_de": 66.0,
+      "preco_por": 33.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B01MYBHZSB?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41H7plytVrL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B01MYBHZSB",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 134,
+      "preparado_em": "2026-12-24T17:07:19.041173-05:00"
     }
   }
 }

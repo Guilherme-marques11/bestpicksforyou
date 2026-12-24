@@ -4,14 +4,42 @@
  "nome": "Christmas",
  "inicio": "2026-12-01",
  "fim": "2026-12-24",
- "titulo": "Christmas Amazon Deals 2026: 128 Picks Worth a Look",
+ "titulo": "Christmas Amazon Deals 2026: 130 Picks Worth a Look",
  "descricao": "Every Amazon deal we hand-picked for Christmas 2026, with discounts up to 80%.",
  "intro": [
   "Holiday shopping on a budget: these are the Amazon deals we hand-picked in December before Christmas, with gift ideas for kids, family, friends and the home. Check the delivery date on Amazon before you order to make sure it arrives in time.",
-  "We collected the 128 deals we posted between December 1, 2026 and December 24, 2026. This page keeps growing while the event lasts.",
+  "We collected the 130 deals we posted between December 1, 2026 and December 24, 2026. This page keeps growing while the event lasts.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
  ],
  "ofertas": [
+  {
+   "numero": 130,
+   "produto": "Columbia Men's Powder Lite II Hooded Jacket",
+   "preco_de": 175.0,
+   "preco_por": 82.5,
+   "desconto": 53,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41NP50--c4L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLR8CQ7X?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": "2026-12-26T07:59:59.000Z",
+   "postado_em": "2026-12-24T08:07:25.985477-05:00"
+  },
+  {
+   "numero": 129,
+   "produto": "HBselect Jelly Bras for Women No Underwire 3PCS Comfort Wireless Push…",
+   "preco_de": 45.99,
+   "preco_por": 19.99,
+   "desconto": 57,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31uawv249RL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FBGNJPL8?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-24T08:07:25.985477-05:00"
+  },
   {
    "numero": 128,
    "produto": "Columbia Men's Powder Lite II Hooded Jacket",
@@ -1806,6 +1834,7 @@
   }
  ],
  "dias": [
+  "amazon-deals-december-24-2026",
   "amazon-deals-december-23-2026",
   "amazon-deals-december-22-2026",
   "amazon-deals-december-21-2026",

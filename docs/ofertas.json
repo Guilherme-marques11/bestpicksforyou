@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-23T17:08:21.684181-05:00",
+ "atualizado_em": "2026-12-24T08:07:26.199611-05:00",
  "ofertas": [
+  {
+   "numero": 129,
+   "produto": "HBselect Jelly Bras for Women No Underwire 3PCS Comfort Wireless Push…",
+   "preco_de": 45.99,
+   "preco_por": 19.99,
+   "desconto": 57,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31uawv249RL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FBGNJPL8?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-24T08:07:24.301415-05:00"
+  },
+  {
+   "numero": 130,
+   "produto": "Columbia Men's Powder Lite II Hooded Jacket",
+   "preco_de": 175.0,
+   "preco_por": 82.5,
+   "desconto": 53,
+   "cupom": null,
+   "termina_em": "2026-12-26T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41NP50--c4L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLR8CQ7X?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-24T08:07:24.301415-05:00"
+  },
   {
    "numero": 127,
    "produto": "Tommy Hilfiger Men's Stretch Poly Hooded Packable Jacket",
@@ -1794,6 +1820,8 @@
   "125": "https://www.amazon.com/dp/B0DJV5QJP7?tag=bestpicks06bb-20",
   "126": "https://www.amazon.com/dp/B0FNDLZTJS?tag=bestpicks06bb-20",
   "127": "https://www.amazon.com/dp/B0B5YMZN2N?tag=bestpicks06bb-20",
-  "128": "https://www.amazon.com/dp/B0CLQTKMQ6?tag=bestpicks06bb-20"
+  "128": "https://www.amazon.com/dp/B0CLQTKMQ6?tag=bestpicks06bb-20",
+  "129": "https://www.amazon.com/dp/B0FBGNJPL8?tag=bestpicks06bb-20",
+  "130": "https://www.amazon.com/dp/B0CLR8CQ7X?tag=bestpicks06bb-20"
  }
 }

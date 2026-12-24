@@ -1807,6 +1807,36 @@
     "termina_em": "2026-12-26T07:59:59.000Z",
     "postado_em": "2026-12-23T17:07:25.696310-05:00"
    }
+  ],
+  "2026-12-24": [
+   {
+    "numero": 129,
+    "produto": "HBselect Jelly Bras for Women No Underwire 3PCS Comfort Wireless Push…",
+    "preco_de": 45.99,
+    "preco_por": 19.99,
+    "desconto": 57,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31uawv249RL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0FBGNJPL8?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-24T08:07:25.985477-05:00"
+   },
+   {
+    "numero": 130,
+    "produto": "Columbia Men's Powder Lite II Hooded Jacket",
+    "preco_de": 175.0,
+    "preco_por": 82.5,
+    "desconto": 53,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41NP50--c4L._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0CLR8CQ7X?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": "2026-12-26T07:59:59.000Z",
+    "postado_em": "2026-12-24T08:07:25.985477-05:00"
+   }
   ]
  }
 }

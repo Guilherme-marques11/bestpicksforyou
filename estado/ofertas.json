@@ -2259,7 +2259,8 @@
       "termina_em": "2027-01-05T07:59:59.000Z",
       "so_prime": false,
       "numero": 133,
-      "preparado_em": "2026-12-24T17:07:19.041173-05:00"
+      "preparado_em": "2026-12-24T17:07:19.041173-05:00",
+      "postado_em": "2026-12-24T17:07:59.269189-05:00"
     },
     "B01MYBHZSB": {
       "produto": "DOCKERS Men's B&T Easy Khaki Pants",
@@ -2275,7 +2276,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 134,
-      "preparado_em": "2026-12-24T17:07:19.041173-05:00"
+      "preparado_em": "2026-12-24T17:07:19.041173-05:00",
+      "postado_em": "2026-12-24T17:07:59.269189-05:00"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 135,
+  "proximo_numero": 137,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2278,6 +2278,38 @@
       "numero": 134,
       "preparado_em": "2026-12-24T17:07:19.041173-05:00",
       "postado_em": "2026-12-24T17:07:59.269189-05:00"
+    },
+    "B0C77W2NCB": {
+      "produto": "Workout Shorts Women 3 Pack Seamless Scrunch Butt Tummy Control Gym…",
+      "preco_de": 26.99,
+      "preco_por": 13.49,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0C77W2NCB?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31mOHnVhaFL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0C77W2NCB",
+      "categoria": "clothing",
+      "termina_em": "2026-12-30T05:00:00.000Z",
+      "so_prime": false,
+      "numero": 135,
+      "preparado_em": "2026-12-25T08:07:24.553548-05:00"
+    },
+    "B01NA0C8IO": {
+      "produto": "DOCKERS Men's Easy Khaki Pleat Pants Stretch Cotton-Blend Chino…",
+      "preco_de": 66.0,
+      "preco_por": 33.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B01NA0C8IO?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31o5fUSoVsL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B01NA0C8IO",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 136,
+      "preparado_em": "2026-12-25T08:07:24.553548-05:00"
     }
   }
 }

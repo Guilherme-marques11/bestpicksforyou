@@ -1,6 +1,17 @@
 {
- "atualizado_em": "2026-12-24T17:07:21.736781-05:00",
+ "atualizado_em": "2026-12-25T08:07:27.314032-05:00",
  "dias": [
+  {
+   "slug": "amazon-deals-december-25-2026",
+   "tipo": "dia",
+   "data": "2026-12-25",
+   "titulo": "Amazon Deals for December 25, 2026: 2 Hand-Picked Discounts",
+   "descricao": "2 Amazon deals we hand-picked on December 25, 2026, up to 50% off.",
+   "total": 2,
+   "maior_desconto": 50,
+   "imagem": "https://m.media-amazon.com/images/I/31mOHnVhaFL._SL500_.jpg",
+   "ocasioes": []
+  },
   {
    "slug": "amazon-deals-december-24-2026",
    "tipo": "dia",
@@ -130,7 +141,7 @@
    "descricao": "Every Amazon deal we hand-picked for Christmas 2026, with discounts up to 80%.",
    "total": 134,
    "maior_desconto": 80,
-   "ativa": true,
+   "ativa": false,
    "imagem": "https://m.media-amazon.com/images/I/41H7plytVrL._SL500_.jpg"
   }
  ],

@@ -2,10 +2,10 @@
  "slug": "amazon-deals-december-25-2026",
  "tipo": "dia",
  "data": "2026-12-25",
- "titulo": "Amazon Deals for December 25, 2026: 2 Hand-Picked Discounts",
- "descricao": "2 Amazon deals we hand-picked on December 25, 2026, up to 50% off.",
+ "titulo": "Amazon Deals for December 25, 2026: 4 Hand-Picked Discounts",
+ "descricao": "4 Amazon deals we hand-picked on December 25, 2026, up to 50% off.",
  "intro": [
-  "These are the 2 Amazon deals we shared on Instagram and Facebook on Friday, December 25, 2026, across clothing.",
+  "These are the 4 Amazon deals we shared on Instagram and Facebook on Friday, December 25, 2026, across clothing.",
   "The biggest discount of the day was Workout Shorts Women 3 Pack Seamless Scrunch Butt Tummy Control Gym… at 50% off the list price.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
  ],
@@ -37,6 +37,34 @@
    "categoria": "clothing",
    "termina_em": null,
    "postado_em": "2026-12-25T08:07:26.995193-05:00"
+  },
+  {
+   "numero": 137,
+   "produto": "Columbia Womens Suttle Mountain Long Insulated Jacket",
+   "preco_de": 250.0,
+   "preco_por": 125.0,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41pp0ojtkrL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJYTCB1V?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": "2026-12-26T07:59:59.000Z",
+   "postado_em": "2026-12-25T12:07:24.360671-05:00"
+  },
+  {
+   "numero": 138,
+   "produto": "ANRABESS Womens Short Sleeve Henley Tops V Neck Dressy Casual Blouses…",
+   "preco_de": 19.99,
+   "preco_por": 9.99,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41Kg0k7e0HL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJJPN62D?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-25T12:07:24.360671-05:00"
   }
  ],
  "ocasioes": []

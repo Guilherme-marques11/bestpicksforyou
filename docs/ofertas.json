@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-25T08:08:20.415814-05:00",
+ "atualizado_em": "2026-12-25T12:07:24.545047-05:00",
  "ofertas": [
+  {
+   "numero": 137,
+   "produto": "Columbia Womens Suttle Mountain Long Insulated Jacket",
+   "preco_de": 250.0,
+   "preco_por": 125.0,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": "2026-12-26T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41pp0ojtkrL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJYTCB1V?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-25T12:07:21.768980-05:00"
+  },
+  {
+   "numero": 138,
+   "produto": "ANRABESS Womens Short Sleeve Henley Tops V Neck Dressy Casual Blouses…",
+   "preco_de": 19.99,
+   "preco_por": 9.99,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41Kg0k7e0HL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJJPN62D?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-25T12:07:21.768980-05:00"
+  },
   {
    "numero": 135,
    "produto": "Workout Shorts Women 3 Pack Seamless Scrunch Butt Tummy Control Gym…",
@@ -1906,6 +1932,8 @@
   "133": "https://www.amazon.com/dp/B0D6RT162M?tag=bestpicks06bb-20",
   "134": "https://www.amazon.com/dp/B01MYBHZSB?tag=bestpicks06bb-20",
   "135": "https://www.amazon.com/dp/B0C77W2NCB?tag=bestpicks06bb-20",
-  "136": "https://www.amazon.com/dp/B01NA0C8IO?tag=bestpicks06bb-20"
+  "136": "https://www.amazon.com/dp/B01NA0C8IO?tag=bestpicks06bb-20",
+  "137": "https://www.amazon.com/dp/B0DJYTCB1V?tag=bestpicks06bb-20",
+  "138": "https://www.amazon.com/dp/B0DJJPN62D?tag=bestpicks06bb-20"
  }
 }

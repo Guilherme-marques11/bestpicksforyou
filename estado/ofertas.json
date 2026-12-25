@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 137,
+  "proximo_numero": 139,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2312,6 +2312,38 @@
       "numero": 136,
       "preparado_em": "2026-12-25T08:07:24.553548-05:00",
       "postado_em": "2026-12-25T08:08:20.391144-05:00"
+    },
+    "B0DJYTCB1V": {
+      "produto": "Columbia Womens Suttle Mountain Long Insulated Jacket",
+      "preco_de": 250.0,
+      "preco_por": 125.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0DJYTCB1V?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41pp0ojtkrL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DJYTCB1V",
+      "categoria": "clothing",
+      "termina_em": "2026-12-26T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 137,
+      "preparado_em": "2026-12-25T12:07:21.768980-05:00"
+    },
+    "B0DJJPN62D": {
+      "produto": "ANRABESS Womens Short Sleeve Henley Tops V Neck Dressy Casual Blouses…",
+      "preco_de": 19.99,
+      "preco_por": 9.99,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0DJJPN62D?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Kg0k7e0HL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DJJPN62D",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 138,
+      "preparado_em": "2026-12-25T12:07:21.768980-05:00"
     }
   }
 }

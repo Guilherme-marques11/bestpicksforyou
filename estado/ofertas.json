@@ -2293,7 +2293,8 @@
       "termina_em": "2026-12-30T05:00:00.000Z",
       "so_prime": false,
       "numero": 135,
-      "preparado_em": "2026-12-25T08:07:24.553548-05:00"
+      "preparado_em": "2026-12-25T08:07:24.553548-05:00",
+      "postado_em": "2026-12-25T08:08:20.391144-05:00"
     },
     "B01NA0C8IO": {
       "produto": "DOCKERS Men's Easy Khaki Pleat Pants Stretch Cotton-Blend Chino…",
@@ -2309,7 +2310,8 @@
       "termina_em": null,
       "so_prime": false,
       "numero": 136,
-      "preparado_em": "2026-12-25T08:07:24.553548-05:00"
+      "preparado_em": "2026-12-25T08:07:24.553548-05:00",
+      "postado_em": "2026-12-25T08:08:20.391144-05:00"
     }
   }
 }

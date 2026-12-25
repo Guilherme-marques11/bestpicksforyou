@@ -2,11 +2,11 @@
  "slug": "amazon-deals-december-25-2026",
  "tipo": "dia",
  "data": "2026-12-25",
- "titulo": "Amazon Deals for December 25, 2026: 4 Hand-Picked Discounts",
- "descricao": "4 Amazon deals we hand-picked on December 25, 2026, up to 50% off.",
+ "titulo": "Amazon Deals for December 25, 2026: 6 Hand-Picked Discounts",
+ "descricao": "6 Amazon deals we hand-picked on December 25, 2026, up to 59% off.",
  "intro": [
-  "These are the 4 Amazon deals we shared on Instagram and Facebook on Friday, December 25, 2026, across clothing.",
-  "The biggest discount of the day was Workout Shorts Women 3 Pack Seamless Scrunch Butt Tummy Control Gym… at 50% off the list price.",
+  "These are the 6 Amazon deals we shared on Instagram and Facebook on Friday, December 25, 2026, across clothing.",
+  "The biggest discount of the day was Tommy Hilfiger Men's Cotton Classics 3-Pack Woven Boxer at 59% off the list price.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
  ],
  "ofertas": [
@@ -65,6 +65,34 @@
    "categoria": "clothing",
    "termina_em": null,
    "postado_em": "2026-12-25T12:07:24.360671-05:00"
+  },
+  {
+   "numero": 139,
+   "produto": "Tommy Hilfiger Men's Cotton Classics 3-Pack Woven Boxer",
+   "preco_de": 46.0,
+   "preco_por": 18.99,
+   "desconto": 59,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41HkyRqE5-L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B09KYGY111?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-25T17:07:21.384553-05:00"
+  },
+  {
+   "numero": 140,
+   "produto": "Zeagoo 3/4 Length Sleeve Womens Tops Boho Fall Shirt Loose Fit Dressy…",
+   "preco_de": 19.99,
+   "preco_por": 9.99,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41bQc6efM5L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0GYNLZ5RL?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-25T17:07:21.384553-05:00"
   }
  ],
  "ocasioes": []

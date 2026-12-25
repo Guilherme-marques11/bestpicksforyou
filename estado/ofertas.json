@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 139,
+  "proximo_numero": 141,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2346,6 +2346,38 @@
       "numero": 138,
       "preparado_em": "2026-12-25T12:07:21.768980-05:00",
       "postado_em": "2026-12-25T12:08:01.703923-05:00"
+    },
+    "B09KYGY111": {
+      "produto": "Tommy Hilfiger Men's Cotton Classics 3-Pack Woven Boxer",
+      "preco_de": 46.0,
+      "preco_por": 18.99,
+      "desconto": 59,
+      "link": "https://www.amazon.com/dp/B09KYGY111?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41HkyRqE5-L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B09KYGY111",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 139,
+      "preparado_em": "2026-12-25T17:07:18.300826-05:00"
+    },
+    "B0GYNLZ5RL": {
+      "produto": "Zeagoo 3/4 Length Sleeve Womens Tops Boho Fall Shirt Loose Fit Dressy…",
+      "preco_de": 19.99,
+      "preco_por": 9.99,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0GYNLZ5RL?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41bQc6efM5L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0GYNLZ5RL",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 140,
+      "preparado_em": "2026-12-25T17:07:18.300826-05:00"
     }
   }
 }

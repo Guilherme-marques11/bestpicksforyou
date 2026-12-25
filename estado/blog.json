@@ -1950,6 +1950,34 @@
     "categoria": "clothing",
     "termina_em": null,
     "postado_em": "2026-12-25T12:07:24.360671-05:00"
+   },
+   {
+    "numero": 139,
+    "produto": "Tommy Hilfiger Men's Cotton Classics 3-Pack Woven Boxer",
+    "preco_de": 46.0,
+    "preco_por": 18.99,
+    "desconto": 59,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41HkyRqE5-L._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B09KYGY111?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-25T17:07:21.384553-05:00"
+   },
+   {
+    "numero": 140,
+    "produto": "Zeagoo 3/4 Length Sleeve Womens Tops Boho Fall Shirt Loose Fit Dressy…",
+    "preco_de": 19.99,
+    "preco_por": 9.99,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41bQc6efM5L._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0GYNLZ5RL?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-25T17:07:21.384553-05:00"
    }
   ]
  }

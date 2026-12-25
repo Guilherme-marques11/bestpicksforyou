@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-25T12:08:01.716945-05:00",
+ "atualizado_em": "2026-12-25T17:07:21.563549-05:00",
  "ofertas": [
+  {
+   "numero": 139,
+   "produto": "Tommy Hilfiger Men's Cotton Classics 3-Pack Woven Boxer",
+   "preco_de": 46.0,
+   "preco_por": 18.99,
+   "desconto": 59,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41HkyRqE5-L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B09KYGY111?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-25T17:07:18.300826-05:00"
+  },
+  {
+   "numero": 140,
+   "produto": "Zeagoo 3/4 Length Sleeve Womens Tops Boho Fall Shirt Loose Fit Dressy…",
+   "preco_de": 19.99,
+   "preco_por": 9.99,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41bQc6efM5L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0GYNLZ5RL?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-25T17:07:18.300826-05:00"
+  },
   {
    "numero": 137,
    "produto": "Columbia Womens Suttle Mountain Long Insulated Jacket",
@@ -1934,6 +1960,8 @@
   "135": "https://www.amazon.com/dp/B0C77W2NCB?tag=bestpicks06bb-20",
   "136": "https://www.amazon.com/dp/B01NA0C8IO?tag=bestpicks06bb-20",
   "137": "https://www.amazon.com/dp/B0DJYTCB1V?tag=bestpicks06bb-20",
-  "138": "https://www.amazon.com/dp/B0DJJPN62D?tag=bestpicks06bb-20"
+  "138": "https://www.amazon.com/dp/B0DJJPN62D?tag=bestpicks06bb-20",
+  "139": "https://www.amazon.com/dp/B09KYGY111?tag=bestpicks06bb-20",
+  "140": "https://www.amazon.com/dp/B0GYNLZ5RL?tag=bestpicks06bb-20"
  }
 }

@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 147,
+  "proximo_numero": 149,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2482,6 +2482,38 @@
       "numero": 146,
       "preparado_em": "2026-12-26T12:07:23.740234-05:00",
       "postado_em": "2026-12-26T12:08:06.631647-05:00"
+    },
+    "B01HIUTCA8": {
+      "produto": "Champion Men's Powerblend Fleece Pullover Hoodie",
+      "preco_de": 50.0,
+      "preco_por": 25.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B01HIUTCA8?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41roYdxr29L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B01HIUTCA8",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 147,
+      "preparado_em": "2026-12-26T17:07:20.964746-05:00"
+    },
+    "B0CLQVJXV5": {
+      "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
+      "preco_de": 100.0,
+      "preco_por": 50.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0CLQVJXV5?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31xpN+M9PxL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CLQVJXV5",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 148,
+      "preparado_em": "2026-12-26T17:07:20.964746-05:00"
     }
   }
 }

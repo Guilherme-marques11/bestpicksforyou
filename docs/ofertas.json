@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-26T12:08:06.651884-05:00",
+ "atualizado_em": "2026-12-26T17:07:23.766776-05:00",
  "ofertas": [
+  {
+   "numero": 147,
+   "produto": "Champion Men's Powerblend Fleece Pullover Hoodie",
+   "preco_de": 50.0,
+   "preco_por": 25.0,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41roYdxr29L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B01HIUTCA8?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-26T17:07:20.964746-05:00"
+  },
+  {
+   "numero": 148,
+   "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
+   "preco_de": 100.0,
+   "preco_por": 50.0,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31xpN+M9PxL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLQVJXV5?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-26T17:07:20.964746-05:00"
+  },
   {
    "numero": 145,
    "produto": "Champion Men's Powerblend Fleece Pullover Hoodie",
@@ -2046,6 +2072,8 @@
   "143": "https://www.amazon.com/dp/B0GMTNSFR3?tag=bestpicks06bb-20",
   "144": "https://www.amazon.com/dp/B0CRMP3RQT?tag=bestpicks06bb-20",
   "145": "https://www.amazon.com/dp/B01HIUTCVM?tag=bestpicks06bb-20",
-  "146": "https://www.amazon.com/dp/B0DJYX9M1G?tag=bestpicks06bb-20"
+  "146": "https://www.amazon.com/dp/B0DJYX9M1G?tag=bestpicks06bb-20",
+  "147": "https://www.amazon.com/dp/B01HIUTCA8?tag=bestpicks06bb-20",
+  "148": "https://www.amazon.com/dp/B0CLQVJXV5?tag=bestpicks06bb-20"
  }
 }

@@ -2064,6 +2064,34 @@
     "categoria": "clothing",
     "termina_em": null,
     "postado_em": "2026-12-26T12:07:25.686354-05:00"
+   },
+   {
+    "numero": 147,
+    "produto": "Champion Men's Powerblend Fleece Pullover Hoodie",
+    "preco_de": 50.0,
+    "preco_por": 25.0,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41roYdxr29L._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B01HIUTCA8?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-26T17:07:23.522424-05:00"
+   },
+   {
+    "numero": 148,
+    "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
+    "preco_de": 100.0,
+    "preco_por": 50.0,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31xpN+M9PxL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0CLQVJXV5?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-26T17:07:23.522424-05:00"
    }
   ]
  }

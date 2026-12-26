@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-26T12:07:25.884162-05:00",
+ "atualizado_em": "2026-12-26T17:07:23.778556-05:00",
  "dias": [
   {
    "slug": "amazon-deals-december-26-2026",
    "tipo": "dia",
    "data": "2026-12-26",
-   "titulo": "Amazon Deals for December 26, 2026: 6 Hand-Picked Discounts",
-   "descricao": "6 Amazon deals we hand-picked on December 26, 2026, up to 52% off.",
-   "total": 6,
+   "titulo": "Amazon Deals for December 26, 2026: 8 Hand-Picked Discounts",
+   "descricao": "8 Amazon deals we hand-picked on December 26, 2026, up to 52% off.",
+   "total": 8,
    "maior_desconto": 52,
    "imagem": "https://m.media-amazon.com/images/I/41+FBlVcW6L._SL500_.jpg",
    "ocasioes": [
@@ -150,12 +150,12 @@
    "nome": "After Christmas",
    "inicio": "2026-12-26",
    "fim": "2026-12-31",
-   "titulo": "After Christmas Amazon Deals 2026: 6 Picks Worth a Look",
+   "titulo": "After Christmas Amazon Deals 2026: 8 Picks Worth a Look",
    "descricao": "Every Amazon deal we hand-picked for After Christmas 2026, with discounts up to 52%.",
-   "total": 6,
+   "total": 8,
    "maior_desconto": 52,
    "ativa": true,
-   "imagem": "https://m.media-amazon.com/images/I/41pp0ojtkrL._SL500_.jpg"
+   "imagem": "https://m.media-amazon.com/images/I/31xpN+M9PxL._SL500_.jpg"
   },
   {
    "slug": "christmas-deals-2026",

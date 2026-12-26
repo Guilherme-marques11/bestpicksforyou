@@ -2036,6 +2036,34 @@
     "categoria": "home",
     "termina_em": "2027-01-01T07:59:59.000Z",
     "postado_em": "2026-12-26T08:07:24.748426-05:00"
+   },
+   {
+    "numero": 145,
+    "produto": "Champion Men's Powerblend Fleece Pullover Hoodie",
+    "preco_de": 50.0,
+    "preco_por": 25.0,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/4165OT-DPPL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B01HIUTCVM?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-26T12:07:25.686354-05:00"
+   },
+   {
+    "numero": 146,
+    "produto": "Columbia Womens Suttle Mountain Long Insulated Jacket",
+    "preco_de": 250.0,
+    "preco_por": 125.0,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41pp0ojtkrL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0DJYX9M1G?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-26T12:07:25.686354-05:00"
    }
   ]
  }

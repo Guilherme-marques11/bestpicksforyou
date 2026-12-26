@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 145,
+  "proximo_numero": 147,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2448,6 +2448,38 @@
       "numero": 144,
       "preparado_em": "2026-12-26T08:07:21.967703-05:00",
       "postado_em": "2026-12-26T08:08:11.704300-05:00"
+    },
+    "B01HIUTCVM": {
+      "produto": "Champion Men's Powerblend Fleece Pullover Hoodie",
+      "preco_de": 50.0,
+      "preco_por": 25.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B01HIUTCVM?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/4165OT-DPPL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B01HIUTCVM",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 145,
+      "preparado_em": "2026-12-26T12:07:23.740234-05:00"
+    },
+    "B0DJYX9M1G": {
+      "produto": "Columbia Womens Suttle Mountain Long Insulated Jacket",
+      "preco_de": 250.0,
+      "preco_por": 125.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0DJYX9M1G?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41pp0ojtkrL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DJYX9M1G",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 146,
+      "preparado_em": "2026-12-26T12:07:23.740234-05:00"
     }
   }
 }

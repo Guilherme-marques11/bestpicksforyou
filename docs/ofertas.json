@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-26T08:08:11.733340-05:00",
+ "atualizado_em": "2026-12-26T12:07:25.873058-05:00",
  "ofertas": [
+  {
+   "numero": 145,
+   "produto": "Champion Men's Powerblend Fleece Pullover Hoodie",
+   "preco_de": 50.0,
+   "preco_por": 25.0,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/4165OT-DPPL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B01HIUTCVM?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-26T12:07:23.740234-05:00"
+  },
+  {
+   "numero": 146,
+   "produto": "Columbia Womens Suttle Mountain Long Insulated Jacket",
+   "preco_de": 250.0,
+   "preco_por": 125.0,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41pp0ojtkrL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DJYX9M1G?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-26T12:07:23.740234-05:00"
+  },
   {
    "numero": 141,
    "produto": "Warner's womens Cloud 9 Super Soft",
@@ -2018,6 +2044,8 @@
   "141": "https://www.amazon.com/dp/B0948VXM4D?tag=bestpicks06bb-20",
   "142": "https://www.amazon.com/dp/B076VTDB7B?tag=bestpicks06bb-20",
   "143": "https://www.amazon.com/dp/B0GMTNSFR3?tag=bestpicks06bb-20",
-  "144": "https://www.amazon.com/dp/B0CRMP3RQT?tag=bestpicks06bb-20"
+  "144": "https://www.amazon.com/dp/B0CRMP3RQT?tag=bestpicks06bb-20",
+  "145": "https://www.amazon.com/dp/B01HIUTCVM?tag=bestpicks06bb-20",
+  "146": "https://www.amazon.com/dp/B0DJYX9M1G?tag=bestpicks06bb-20"
  }
 }

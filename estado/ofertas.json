@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 141,
+  "proximo_numero": 145,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2380,6 +2380,70 @@
       "numero": 140,
       "preparado_em": "2026-12-25T17:07:18.300826-05:00",
       "postado_em": "2026-12-25T17:07:59.093536-05:00"
+    },
+    "B0948VXM4D": {
+      "produto": "Warner's womens Cloud 9 Super Soft",
+      "preco_de": 46.0,
+      "preco_por": 21.99,
+      "desconto": 52,
+      "link": "https://www.amazon.com/dp/B0948VXM4D?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41+FBlVcW6L._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0948VXM4D",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 141,
+      "preparado_em": "2026-12-26T08:07:21.967703-05:00"
+    },
+    "B076VTDB7B": {
+      "produto": "Columbia Women's Benton Springs Full Zip Fleece Jacket",
+      "preco_de": 65.0,
+      "preco_por": 32.5,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B076VTDB7B?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31raaKM5XoL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B076VTDB7B",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 142,
+      "preparado_em": "2026-12-26T08:07:21.967703-05:00"
+    },
+    "B0GMTNSFR3": {
+      "produto": "JBL Tune 730BT",
+      "preco_de": 89.95,
+      "preco_por": 44.95,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0GMTNSFR3?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41mgDNYv-hL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0GMTNSFR3",
+      "categoria": "electronics",
+      "termina_em": "2026-12-31T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 143,
+      "preparado_em": "2026-12-26T08:07:21.967703-05:00"
+    },
+    "B0CRMP3RQT": {
+      "produto": "STANLEY Quencher H2.0 Flow State Tumbler",
+      "preco_de": 45.0,
+      "preco_por": 22.5,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0CRMP3RQT?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/21bE+MJ1MJL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CRMP3RQT",
+      "categoria": "home",
+      "termina_em": "2027-01-01T07:59:59.000Z",
+      "so_prime": false,
+      "numero": 144,
+      "preparado_em": "2026-12-26T08:07:21.967703-05:00"
     }
   }
 }

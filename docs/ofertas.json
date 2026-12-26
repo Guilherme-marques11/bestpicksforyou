@@ -1,6 +1,58 @@
 {
- "atualizado_em": "2026-12-25T17:07:59.106387-05:00",
+ "atualizado_em": "2026-12-26T08:07:25.101376-05:00",
  "ofertas": [
+  {
+   "numero": 141,
+   "produto": "Warner's womens Cloud 9 Super Soft",
+   "preco_de": 46.0,
+   "preco_por": 21.99,
+   "desconto": 52,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41+FBlVcW6L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0948VXM4D?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-26T08:07:21.967703-05:00"
+  },
+  {
+   "numero": 142,
+   "produto": "Columbia Women's Benton Springs Full Zip Fleece Jacket",
+   "preco_de": 65.0,
+   "preco_por": 32.5,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31raaKM5XoL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B076VTDB7B?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-26T08:07:21.967703-05:00"
+  },
+  {
+   "numero": 143,
+   "produto": "JBL Tune 730BT",
+   "preco_de": 89.95,
+   "preco_por": 44.95,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": "2026-12-31T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41mgDNYv-hL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0GMTNSFR3?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-26T08:07:21.967703-05:00"
+  },
+  {
+   "numero": 144,
+   "produto": "STANLEY Quencher H2.0 Flow State Tumbler",
+   "preco_de": 45.0,
+   "preco_por": 22.5,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": "2027-01-01T07:59:59.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/21bE+MJ1MJL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CRMP3RQT?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-26T08:07:21.967703-05:00"
+  },
   {
    "numero": 139,
    "produto": "Tommy Hilfiger Men's Cotton Classics 3-Pack Woven Boxer",
@@ -1962,6 +2014,10 @@
   "137": "https://www.amazon.com/dp/B0DJYTCB1V?tag=bestpicks06bb-20",
   "138": "https://www.amazon.com/dp/B0DJJPN62D?tag=bestpicks06bb-20",
   "139": "https://www.amazon.com/dp/B09KYGY111?tag=bestpicks06bb-20",
-  "140": "https://www.amazon.com/dp/B0GYNLZ5RL?tag=bestpicks06bb-20"
+  "140": "https://www.amazon.com/dp/B0GYNLZ5RL?tag=bestpicks06bb-20",
+  "141": "https://www.amazon.com/dp/B0948VXM4D?tag=bestpicks06bb-20",
+  "142": "https://www.amazon.com/dp/B076VTDB7B?tag=bestpicks06bb-20",
+  "143": "https://www.amazon.com/dp/B0GMTNSFR3?tag=bestpicks06bb-20",
+  "144": "https://www.amazon.com/dp/B0CRMP3RQT?tag=bestpicks06bb-20"
  }
 }

@@ -1,6 +1,19 @@
 {
- "atualizado_em": "2026-12-25T17:07:21.572466-05:00",
+ "atualizado_em": "2026-12-26T08:07:25.115995-05:00",
  "dias": [
+  {
+   "slug": "amazon-deals-december-26-2026",
+   "tipo": "dia",
+   "data": "2026-12-26",
+   "titulo": "Amazon Deals for December 26, 2026: 4 Hand-Picked Discounts",
+   "descricao": "4 Amazon deals we hand-picked on December 26, 2026, up to 52% off.",
+   "total": 4,
+   "maior_desconto": 52,
+   "imagem": "https://m.media-amazon.com/images/I/41+FBlVcW6L._SL500_.jpg",
+   "ocasioes": [
+    "after-christmas-deals-2026"
+   ]
+  },
   {
    "slug": "amazon-deals-december-25-2026",
    "tipo": "dia",
@@ -132,6 +145,19 @@
  ],
  "ocasioes": [
   {
+   "slug": "after-christmas-deals-2026",
+   "tipo": "ocasiao",
+   "nome": "After Christmas",
+   "inicio": "2026-12-26",
+   "fim": "2026-12-31",
+   "titulo": "After Christmas Amazon Deals 2026: 4 Picks Worth a Look",
+   "descricao": "Every Amazon deal we hand-picked for After Christmas 2026, with discounts up to 52%.",
+   "total": 4,
+   "maior_desconto": 52,
+   "ativa": true,
+   "imagem": "https://m.media-amazon.com/images/I/21bE+MJ1MJL._SL500_.jpg"
+  },
+  {
    "slug": "christmas-deals-2026",
    "tipo": "ocasiao",
    "nome": "Christmas",
@@ -147,11 +173,6 @@
  ],
  "proximas": [
   {
-   "nome": "After Christmas",
-   "inicio": "2026-12-26",
-   "fim": "2026-12-31"
-  },
-  {
    "nome": "New Year",
    "inicio": "2027-01-01",
    "fim": "2027-01-10"
@@ -165,6 +186,11 @@
    "nome": "Mother's Day",
    "inicio": "2027-04-25",
    "fim": "2027-05-09"
+  },
+  {
+   "nome": "Memorial Day",
+   "inicio": "2027-05-24",
+   "fim": "2027-05-31"
   }
  ]
 }

@@ -1,0 +1,77 @@
+{
+ "slug": "amazon-deals-december-26-2026",
+ "tipo": "dia",
+ "data": "2026-12-26",
+ "titulo": "Amazon Deals for December 26, 2026: 4 Hand-Picked Discounts",
+ "descricao": "4 Amazon deals we hand-picked on December 26, 2026, up to 52% off.",
+ "intro": [
+  "These are the 4 Amazon deals we shared on Instagram and Facebook on Saturday, December 26, 2026, across clothing, electronics and home.",
+  "The biggest discount of the day was Warner's womens Cloud 9 Super Soft at 52% off the list price.",
+  "You'll also find them in our After Christmas deals roundup.",
+  "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
+ ],
+ "ofertas": [
+  {
+   "numero": 141,
+   "produto": "Warner's womens Cloud 9 Super Soft",
+   "preco_de": 46.0,
+   "preco_por": 21.99,
+   "desconto": 52,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41+FBlVcW6L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0948VXM4D?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-26T08:07:24.748426-05:00"
+  },
+  {
+   "numero": 142,
+   "produto": "Columbia Women's Benton Springs Full Zip Fleece Jacket",
+   "preco_de": 65.0,
+   "preco_por": 32.5,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31raaKM5XoL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B076VTDB7B?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-26T08:07:24.748426-05:00"
+  },
+  {
+   "numero": 143,
+   "produto": "JBL Tune 730BT",
+   "preco_de": 89.95,
+   "preco_por": 44.95,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41mgDNYv-hL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0GMTNSFR3?tag=bestpicks06bb-20",
+   "categoria": "electronics",
+   "termina_em": "2026-12-31T07:59:59.000Z",
+   "postado_em": "2026-12-26T08:07:24.748426-05:00"
+  },
+  {
+   "numero": 144,
+   "produto": "STANLEY Quencher H2.0 Flow State Tumbler",
+   "preco_de": 45.0,
+   "preco_por": 22.5,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/21bE+MJ1MJL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CRMP3RQT?tag=bestpicks06bb-20",
+   "categoria": "home",
+   "termina_em": "2027-01-01T07:59:59.000Z",
+   "postado_em": "2026-12-26T08:07:24.748426-05:00"
+  }
+ ],
+ "ocasioes": [
+  {
+   "slug": "after-christmas-deals-2026",
+   "nome": "After Christmas"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 149,
+  "proximo_numero": 151,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2516,6 +2516,38 @@
       "numero": 148,
       "preparado_em": "2026-12-26T17:07:20.964746-05:00",
       "postado_em": "2026-12-26T17:08:03.341794-05:00"
+    },
+    "B082TJ143F": {
+      "produto": "Volcom mens Vmonty Stretch Chino Shorts",
+      "preco_de": 50.0,
+      "preco_por": 17.99,
+      "desconto": 64,
+      "link": "https://www.amazon.com/dp/B082TJ143F?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31B8D8BrHeL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B082TJ143F",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 149,
+      "preparado_em": "2026-12-27T08:07:21.869133-05:00"
+    },
+    "B0CLR7MBTX": {
+      "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
+      "preco_de": 100.0,
+      "preco_por": 50.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0CLR7MBTX?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31xpN+M9PxL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CLR7MBTX",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 150,
+      "preparado_em": "2026-12-27T08:07:21.869133-05:00"
     }
   }
 }

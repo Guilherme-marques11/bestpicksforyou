@@ -4,14 +4,42 @@
  "nome": "After Christmas",
  "inicio": "2026-12-26",
  "fim": "2026-12-31",
- "titulo": "After Christmas Amazon Deals 2026: 8 Picks Worth a Look",
- "descricao": "Every Amazon deal we hand-picked for After Christmas 2026, with discounts up to 52%.",
+ "titulo": "After Christmas Amazon Deals 2026: 10 Picks Worth a Look",
+ "descricao": "Every Amazon deal we hand-picked for After Christmas 2026, with discounts up to 64%.",
  "intro": [
   "The week after Christmas is a great time to pick up what you didn't get as a gift. These are the Amazon deals we found between Christmas and New Year's Eve.",
-  "We collected the 8 deals we posted between December 26, 2026 and December 31, 2026. This page keeps growing while the event lasts.",
+  "We collected the 10 deals we posted between December 26, 2026 and December 31, 2026. This page keeps growing while the event lasts.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
  ],
  "ofertas": [
+  {
+   "numero": 150,
+   "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
+   "preco_de": 100.0,
+   "preco_por": 50.0,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31xpN+M9PxL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLR7MBTX?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-27T08:07:25.011018-05:00"
+  },
+  {
+   "numero": 149,
+   "produto": "Volcom mens Vmonty Stretch Chino Shorts",
+   "preco_de": 50.0,
+   "preco_por": 17.99,
+   "desconto": 64,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31B8D8BrHeL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B082TJ143F?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-27T08:07:25.011018-05:00"
+  },
   {
    "numero": 148,
    "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
@@ -126,6 +154,7 @@
   }
  ],
  "dias": [
+  "amazon-deals-december-27-2026",
   "amazon-deals-december-26-2026"
  ]
 }

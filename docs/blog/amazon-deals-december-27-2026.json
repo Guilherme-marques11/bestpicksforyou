@@ -1,0 +1,49 @@
+{
+ "slug": "amazon-deals-december-27-2026",
+ "tipo": "dia",
+ "data": "2026-12-27",
+ "titulo": "Amazon Deals for December 27, 2026: 2 Hand-Picked Discounts",
+ "descricao": "2 Amazon deals we hand-picked on December 27, 2026, up to 64% off.",
+ "intro": [
+  "These are the 2 Amazon deals we shared on Instagram and Facebook on Sunday, December 27, 2026, across clothing.",
+  "The biggest discount of the day was Volcom mens Vmonty Stretch Chino Shorts at 64% off the list price.",
+  "You'll also find them in our After Christmas deals roundup.",
+  "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
+ ],
+ "ofertas": [
+  {
+   "numero": 149,
+   "produto": "Volcom mens Vmonty Stretch Chino Shorts",
+   "preco_de": 50.0,
+   "preco_por": 17.99,
+   "desconto": 64,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31B8D8BrHeL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B082TJ143F?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-27T08:07:25.011018-05:00"
+  },
+  {
+   "numero": 150,
+   "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
+   "preco_de": 100.0,
+   "preco_por": 50.0,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31xpN+M9PxL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLR7MBTX?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-27T08:07:25.011018-05:00"
+  }
+ ],
+ "ocasioes": [
+  {
+   "slug": "after-christmas-deals-2026",
+   "nome": "After Christmas"
+  }
+ ]
+}

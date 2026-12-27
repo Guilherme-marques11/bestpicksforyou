@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-26T17:08:03.369832-05:00",
+ "atualizado_em": "2026-12-27T08:07:25.182883-05:00",
  "ofertas": [
+  {
+   "numero": 149,
+   "produto": "Volcom mens Vmonty Stretch Chino Shorts",
+   "preco_de": 50.0,
+   "preco_por": 17.99,
+   "desconto": 64,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31B8D8BrHeL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B082TJ143F?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-27T08:07:21.869133-05:00"
+  },
+  {
+   "numero": 150,
+   "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
+   "preco_de": 100.0,
+   "preco_por": 50.0,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31xpN+M9PxL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLR7MBTX?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-27T08:07:21.869133-05:00"
+  },
   {
    "numero": 147,
    "produto": "Champion Men's Powerblend Fleece Pullover Hoodie",
@@ -2074,6 +2100,8 @@
   "145": "https://www.amazon.com/dp/B01HIUTCVM?tag=bestpicks06bb-20",
   "146": "https://www.amazon.com/dp/B0DJYX9M1G?tag=bestpicks06bb-20",
   "147": "https://www.amazon.com/dp/B01HIUTCA8?tag=bestpicks06bb-20",
-  "148": "https://www.amazon.com/dp/B0CLQVJXV5?tag=bestpicks06bb-20"
+  "148": "https://www.amazon.com/dp/B0CLQVJXV5?tag=bestpicks06bb-20",
+  "149": "https://www.amazon.com/dp/B082TJ143F?tag=bestpicks06bb-20",
+  "150": "https://www.amazon.com/dp/B0CLR7MBTX?tag=bestpicks06bb-20"
  }
 }

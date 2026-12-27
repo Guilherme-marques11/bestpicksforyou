@@ -2122,6 +2122,34 @@
     "categoria": "clothing",
     "termina_em": null,
     "postado_em": "2026-12-27T08:07:25.011018-05:00"
+   },
+   {
+    "numero": 151,
+    "produto": "Columbia Mens Ascender Softshell Full Zip Rain Jacket",
+    "preco_de": 125.0,
+    "preco_por": 62.5,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31Olnnw67DL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0CLRB4QLM?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-27T12:07:22.479727-05:00"
+   },
+   {
+    "numero": 152,
+    "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
+    "preco_de": 100.0,
+    "preco_por": 50.0,
+    "desconto": 50,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31xpN+M9PxL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0CLR98667?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-27T12:07:22.479727-05:00"
    }
   ]
  }

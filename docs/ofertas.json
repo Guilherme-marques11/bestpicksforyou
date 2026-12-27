@@ -1,6 +1,32 @@
 {
- "atualizado_em": "2026-12-27T08:08:04.610814-05:00",
+ "atualizado_em": "2026-12-27T12:07:22.635541-05:00",
  "ofertas": [
+  {
+   "numero": 151,
+   "produto": "Columbia Mens Ascender Softshell Full Zip Rain Jacket",
+   "preco_de": 125.0,
+   "preco_por": 62.5,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31Olnnw67DL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLRB4QLM?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-27T12:07:19.160713-05:00"
+  },
+  {
+   "numero": 152,
+   "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
+   "preco_de": 100.0,
+   "preco_por": 50.0,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31xpN+M9PxL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLR98667?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-27T12:07:19.160713-05:00"
+  },
   {
    "numero": 149,
    "produto": "Volcom mens Vmonty Stretch Chino Shorts",
@@ -2102,6 +2128,8 @@
   "147": "https://www.amazon.com/dp/B01HIUTCA8?tag=bestpicks06bb-20",
   "148": "https://www.amazon.com/dp/B0CLQVJXV5?tag=bestpicks06bb-20",
   "149": "https://www.amazon.com/dp/B082TJ143F?tag=bestpicks06bb-20",
-  "150": "https://www.amazon.com/dp/B0CLR7MBTX?tag=bestpicks06bb-20"
+  "150": "https://www.amazon.com/dp/B0CLR7MBTX?tag=bestpicks06bb-20",
+  "151": "https://www.amazon.com/dp/B0CLRB4QLM?tag=bestpicks06bb-20",
+  "152": "https://www.amazon.com/dp/B0CLR98667?tag=bestpicks06bb-20"
  }
 }

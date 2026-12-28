@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 154,
+  "proximo_numero": 156,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2601,6 +2601,38 @@
       "numero": 153,
       "preparado_em": "2026-12-28T08:07:25.371708-05:00",
       "postado_em": "2026-12-28T08:08:13.572018-05:00"
+    },
+    "B01H7HOS2Y": {
+      "produto": "Champion Men's Powerblend Fleece Joggers",
+      "preco_de": 45.0,
+      "preco_por": 17.28,
+      "desconto": 62,
+      "link": "https://www.amazon.com/dp/B01H7HOS2Y?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31DGe2HDccL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B01H7HOS2Y",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 154,
+      "preparado_em": "2026-12-28T12:07:25.989192-05:00"
+    },
+    "B07VWBQ2XV": {
+      "produto": "Puma Evercat Contender 3.0 Backpack Bag",
+      "preco_de": 40.0,
+      "preco_por": 18.0,
+      "desconto": 55,
+      "link": "https://www.amazon.com/dp/B07VWBQ2XV?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/418CMiWs8yL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B07VWBQ2XV",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 155,
+      "preparado_em": "2026-12-28T12:07:25.989192-05:00"
     }
   }
 }

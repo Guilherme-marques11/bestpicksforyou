@@ -2166,6 +2166,34 @@
     "categoria": "clothing",
     "termina_em": null,
     "postado_em": "2026-12-28T08:07:27.392454-05:00"
+   },
+   {
+    "numero": 154,
+    "produto": "Champion Men's Powerblend Fleece Joggers",
+    "preco_de": 45.0,
+    "preco_por": 17.28,
+    "desconto": 62,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31DGe2HDccL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B01H7HOS2Y?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-28T12:07:29.134079-05:00"
+   },
+   {
+    "numero": 155,
+    "produto": "Puma Evercat Contender 3.0 Backpack Bag",
+    "preco_de": 40.0,
+    "preco_por": 18.0,
+    "desconto": 55,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/418CMiWs8yL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B07VWBQ2XV?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-28T12:07:29.134079-05:00"
    }
   ]
  }

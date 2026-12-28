@@ -1,6 +1,19 @@
 {
- "atualizado_em": "2026-12-28T12:08:10.976196-05:00",
+ "atualizado_em": "2026-12-28T17:07:26.585667-05:00",
  "ofertas": [
+  {
+   "numero": 156,
+   "produto": "HUGGIES Bodysuit",
+   "preco_de": 40.0,
+   "preco_por": 17.3,
+   "desconto": 57,
+   "cupom": null,
+   "termina_em": "2027-01-03T08:00:00.000Z",
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41EmEIBsTRL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0GYGB2HS9?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-28T17:07:23.556048-05:00"
+  },
   {
    "numero": 154,
    "produto": "Champion Men's Powerblend Fleece Joggers",
@@ -2172,6 +2185,7 @@
   "152": "https://www.amazon.com/dp/B0CLR98667?tag=bestpicks06bb-20",
   "153": "https://www.amazon.com/dp/B0CLQYKPNJ?tag=bestpicks06bb-20",
   "154": "https://www.amazon.com/dp/B01H7HOS2Y?tag=bestpicks06bb-20",
-  "155": "https://www.amazon.com/dp/B07VWBQ2XV?tag=bestpicks06bb-20"
+  "155": "https://www.amazon.com/dp/B07VWBQ2XV?tag=bestpicks06bb-20",
+  "156": "https://www.amazon.com/dp/B0GYGB2HS9?tag=bestpicks06bb-20"
  }
 }

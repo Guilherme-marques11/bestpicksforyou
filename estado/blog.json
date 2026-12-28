@@ -2194,6 +2194,20 @@
     "categoria": "clothing",
     "termina_em": null,
     "postado_em": "2026-12-28T12:07:29.134079-05:00"
+   },
+   {
+    "numero": 156,
+    "produto": "HUGGIES Bodysuit",
+    "preco_de": 40.0,
+    "preco_por": 17.3,
+    "desconto": 57,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/41EmEIBsTRL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0GYGB2HS9?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": "2027-01-03T08:00:00.000Z",
+    "postado_em": "2026-12-28T17:07:26.405718-05:00"
    }
   ]
  }

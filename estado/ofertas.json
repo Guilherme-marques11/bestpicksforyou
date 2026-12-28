@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 156,
+  "proximo_numero": 157,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2635,6 +2635,22 @@
       "numero": 155,
       "preparado_em": "2026-12-28T12:07:25.989192-05:00",
       "postado_em": "2026-12-28T12:08:10.963700-05:00"
+    },
+    "B0GYGB2HS9": {
+      "produto": "HUGGIES Bodysuit",
+      "preco_de": 40.0,
+      "preco_por": 17.3,
+      "desconto": 57,
+      "link": "https://www.amazon.com/dp/B0GYGB2HS9?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41EmEIBsTRL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0GYGB2HS9",
+      "categoria": "clothing",
+      "termina_em": "2027-01-03T08:00:00.000Z",
+      "so_prime": false,
+      "numero": 156,
+      "preparado_em": "2026-12-28T17:07:23.556048-05:00"
     }
   }
 }

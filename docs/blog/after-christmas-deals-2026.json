@@ -4,14 +4,28 @@
  "nome": "After Christmas",
  "inicio": "2026-12-26",
  "fim": "2026-12-31",
- "titulo": "After Christmas Amazon Deals 2026: 15 Picks Worth a Look",
+ "titulo": "After Christmas Amazon Deals 2026: 16 Picks Worth a Look",
  "descricao": "Every Amazon deal we hand-picked for After Christmas 2026, with discounts up to 64%.",
  "intro": [
   "The week after Christmas is a great time to pick up what you didn't get as a gift. These are the Amazon deals we found between Christmas and New Year's Eve.",
-  "We collected the 15 deals we posted between December 26, 2026 and December 31, 2026. This page keeps growing while the event lasts.",
+  "We collected the 16 deals we posted between December 26, 2026 and December 31, 2026. This page keeps growing while the event lasts.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
  ],
  "ofertas": [
+  {
+   "numero": 156,
+   "produto": "HUGGIES Bodysuit",
+   "preco_de": 40.0,
+   "preco_por": 17.3,
+   "desconto": 57,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41EmEIBsTRL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0GYGB2HS9?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": "2027-01-03T08:00:00.000Z",
+   "postado_em": "2026-12-28T17:07:26.405718-05:00"
+  },
   {
    "numero": 155,
    "produto": "Puma Evercat Contender 3.0 Backpack Bag",

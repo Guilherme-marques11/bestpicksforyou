@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 153,
+  "proximo_numero": 154,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2584,6 +2584,22 @@
       "numero": 152,
       "preparado_em": "2026-12-27T12:07:19.160713-05:00",
       "postado_em": "2026-12-27T12:08:23.525321-05:00"
+    },
+    "B0CLQYKPNJ": {
+      "produto": "Columbia Women's Powder Lite II Mid Jacket",
+      "preco_de": 190.0,
+      "preco_por": 95.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0CLQYKPNJ?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ttBQbwBKL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CLQYKPNJ",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 153,
+      "preparado_em": "2026-12-28T08:07:25.371708-05:00"
     }
   }
 }

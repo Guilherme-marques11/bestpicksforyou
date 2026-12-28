@@ -4,14 +4,28 @@
  "nome": "After Christmas",
  "inicio": "2026-12-26",
  "fim": "2026-12-31",
- "titulo": "After Christmas Amazon Deals 2026: 12 Picks Worth a Look",
+ "titulo": "After Christmas Amazon Deals 2026: 13 Picks Worth a Look",
  "descricao": "Every Amazon deal we hand-picked for After Christmas 2026, with discounts up to 64%.",
  "intro": [
   "The week after Christmas is a great time to pick up what you didn't get as a gift. These are the Amazon deals we found between Christmas and New Year's Eve.",
-  "We collected the 12 deals we posted between December 26, 2026 and December 31, 2026. This page keeps growing while the event lasts.",
+  "We collected the 13 deals we posted between December 26, 2026 and December 31, 2026. This page keeps growing while the event lasts.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
  ],
  "ofertas": [
+  {
+   "numero": 153,
+   "produto": "Columbia Women's Powder Lite II Mid Jacket",
+   "preco_de": 190.0,
+   "preco_por": 95.0,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41ttBQbwBKL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLQYKPNJ?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-28T08:07:27.392454-05:00"
+  },
   {
    "numero": 152,
    "produto": "Columbia Men's Watertight II Waterproof Rain Jacket",
@@ -182,6 +196,7 @@
   }
  ],
  "dias": [
+  "amazon-deals-december-28-2026",
   "amazon-deals-december-27-2026",
   "amazon-deals-december-26-2026"
  ]

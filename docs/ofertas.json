@@ -1,6 +1,19 @@
 {
- "atualizado_em": "2026-12-27T17:07:25.770441-05:00",
+ "atualizado_em": "2026-12-28T08:07:27.505688-05:00",
  "ofertas": [
+  {
+   "numero": 153,
+   "produto": "Columbia Women's Powder Lite II Mid Jacket",
+   "preco_de": 190.0,
+   "preco_por": 95.0,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41ttBQbwBKL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CLQYKPNJ?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-28T08:07:25.371708-05:00"
+  },
   {
    "numero": 151,
    "produto": "Columbia Mens Ascender Softshell Full Zip Rain Jacket",
@@ -2130,6 +2143,7 @@
   "149": "https://www.amazon.com/dp/B082TJ143F?tag=bestpicks06bb-20",
   "150": "https://www.amazon.com/dp/B0CLR7MBTX?tag=bestpicks06bb-20",
   "151": "https://www.amazon.com/dp/B0CLRB4QLM?tag=bestpicks06bb-20",
-  "152": "https://www.amazon.com/dp/B0CLR98667?tag=bestpicks06bb-20"
+  "152": "https://www.amazon.com/dp/B0CLR98667?tag=bestpicks06bb-20",
+  "153": "https://www.amazon.com/dp/B0CLQYKPNJ?tag=bestpicks06bb-20"
  }
 }

@@ -2224,6 +2224,48 @@
     "categoria": "shoes",
     "termina_em": null,
     "postado_em": "2026-12-29T08:07:41.987414-05:00"
+   },
+   {
+    "numero": 158,
+    "produto": "UGG Women's Classic Micro Boot",
+    "preco_de": 139.95,
+    "preco_por": 55.96,
+    "desconto": 60,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/21V0nCvVCuL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B0DPRDX7ZS?tag=bestpicks06bb-20",
+    "categoria": "shoes",
+    "termina_em": null,
+    "postado_em": "2026-12-29T17:07:43.613757-05:00"
+   },
+   {
+    "numero": 159,
+    "produto": "New Balance Men's 608 V5 Casual Comfort Cross Trainer",
+    "preco_de": 79.99,
+    "preco_por": 32.39,
+    "desconto": 60,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31ntzoF6BxL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B08D1116YN?tag=bestpicks06bb-20",
+    "categoria": "shoes",
+    "termina_em": null,
+    "postado_em": "2026-12-29T17:07:43.613757-05:00"
+   },
+   {
+    "numero": 160,
+    "produto": "Levi's Women's Ribcage Straight Ankle Jeans",
+    "preco_de": 84.95,
+    "preco_por": 35.46,
+    "desconto": 58,
+    "cupom": null,
+    "loja": "Amazon",
+    "imagem": "https://m.media-amazon.com/images/I/31uQm3YDtUL._SL500_.jpg",
+    "link": "https://www.amazon.com/dp/B09N65JFVG?tag=bestpicks06bb-20",
+    "categoria": "clothing",
+    "termina_em": null,
+    "postado_em": "2026-12-29T17:07:43.613757-05:00"
    }
   ]
  }

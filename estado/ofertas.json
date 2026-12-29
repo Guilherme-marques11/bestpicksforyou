@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 158,
+  "proximo_numero": 161,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2669,6 +2669,54 @@
       "numero": 157,
       "preparado_em": "2026-12-29T08:07:40.941540-05:00",
       "postado_em": "2026-12-29T08:08:47.425578-05:00"
+    },
+    "B0DPRDX7ZS": {
+      "produto": "UGG Women's Classic Micro Boot",
+      "preco_de": 139.95,
+      "preco_por": 55.96,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B0DPRDX7ZS?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/21V0nCvVCuL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0DPRDX7ZS",
+      "categoria": "shoes",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 158,
+      "preparado_em": "2026-12-29T17:07:41.646533-05:00"
+    },
+    "B08D1116YN": {
+      "produto": "New Balance Men's 608 V5 Casual Comfort Cross Trainer",
+      "preco_de": 79.99,
+      "preco_por": 32.39,
+      "desconto": 60,
+      "link": "https://www.amazon.com/dp/B08D1116YN?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31ntzoF6BxL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B08D1116YN",
+      "categoria": "shoes",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 159,
+      "preparado_em": "2026-12-29T17:07:41.646533-05:00"
+    },
+    "B09N65JFVG": {
+      "produto": "Levi's Women's Ribcage Straight Ankle Jeans",
+      "preco_de": 84.95,
+      "preco_por": 35.46,
+      "desconto": 58,
+      "link": "https://www.amazon.com/dp/B09N65JFVG?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/31uQm3YDtUL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B09N65JFVG",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 160,
+      "preparado_em": "2026-12-29T17:07:41.646533-05:00"
     }
   }
 }

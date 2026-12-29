@@ -581,7 +581,187 @@ class SlidesLaranja(SlidesClaro):
         return img
 
 
-ESTILOS = {"classico": Slides, "claro": SlidesClaro, "laranja": SlidesLaranja}
+# =====================================================================
+#  Estilo 4 — "colorido": fundo em degradê vivo (muda todo dia) e o
+#  produto em destaque já na capa. Usado no post único do dia.
+# =====================================================================
+PALETAS = [  # (cor de cima, cor de baixo, destaque)
+    ((255, 94, 58), (255, 42, 104), (255, 230, 80)),    # laranja → rosa
+    ((0, 176, 255), (122, 66, 255), (255, 230, 80)),    # azul → roxo
+    ((0, 200, 150), (0, 120, 220), (255, 236, 100)),    # verde-água → azul
+    ((255, 70, 150), (140, 60, 255), (255, 236, 100)),  # pink → roxo
+    ((255, 150, 0), (255, 60, 60), (255, 255, 255)),    # amarelo-laranja → vermelho
+    ((40, 200, 90), (0, 150, 200), (255, 236, 100)),    # verde → azul
+]
+
+
+def _degrade(c1, c2):
+    topo = Image.new("RGB", (W, H), c1)
+    base = Image.new("RGB", (W, H), c2)
+    mascara = Image.linear_gradient("L").resize((W, H))
+    img = Image.composite(base, topo, mascara)
+    sobre = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ds = ImageDraw.Draw(sobre)
+    ds.ellipse([W - 420, -300, W + 300, 420], fill=(255, 255, 255, 40))
+    ds.ellipse([-320, H - 380, 360, H + 300], fill=(255, 255, 255, 30))
+    for i in range(14):  # confetes
+        x = (i * 173) % W
+        y = (i * 311) % (H // 2)
+        r = 8 + (i % 3) * 5
+        ds.ellipse([x, y, x + r, y + r], fill=(255, 255, 255, 70))
+    img.paste(sobre, (0, 0), sobre)
+    return img
+
+
+def _cartao(img, box, raio=44):
+    """Cartão branco com sombra suave."""
+    from PIL import ImageFilter
+    x0, y0, x1, y1 = box
+    sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sombra).rounded_rectangle([x0 + 6, y0 + 22, x1 + 6, y1 + 22], radius=raio, fill=(0, 0, 0, 90))
+    sombra = sombra.filter(ImageFilter.GaussianBlur(22))
+    img.paste(sombra, (0, 0), sombra)
+    ImageDraw.Draw(img).rounded_rectangle(box, radius=raio, fill=BRANCO)
+
+
+def _selo_desconto(d, cx, cy, r, txt, fundo, cor):
+    import math
+    pontos = []
+    for i in range(32):
+        a = math.pi * 2 * i / 32
+        rr = r if i % 2 == 0 else r * 0.86
+        pontos.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    d.polygon(pontos, fill=fundo)
+    f = fonte_que_cabe(d, txt, "Bold", 64, r * 1.5)
+    tw = d.textlength(txt, font=f)
+    a_, _ = f.getmetrics()
+    d.text((cx - tw / 2, cy - a_ / 2 - 6), txt, font=f, fill=cor)
+
+
+class SlidesColorido(SlidesClaro):
+    def __init__(self, cfg: dict):
+        super().__init__(cfg)
+        from datetime import date
+        self.c1, self.c2, self.hi = PALETAS[date.today().toordinal() % len(PALETAS)]
+
+    def _base(self):
+        img = _degrade(self.c1, self.c2)
+        return img, ImageDraw.Draw(img)
+
+    def _marca(self, d, y=MARGEM, cor=None):
+        d.text((MARGEM, y), self.cfg["marca"]["nome"].upper(), font=fonte("Bold", 30), fill=cor or BRANCO)
+
+    def capa(self, ofertas, quando):
+        img, d = self._base()
+        self._marca(d, y=56)
+        d.text((MARGEM, 100), "TODAY'S DEALS", font=fonte("Bold", 92), fill=BRANCO)
+        d.text((MARGEM, 215), data_extenso(quando), font=fonte("Medium", 38), fill=BRANCO)
+
+        com_foto = [o for o in ofertas if o.get("_img") is not None]
+        heroi = max(com_foto or ofertas, key=lambda o: o.get("desconto") or 0)
+        # produto principal grande
+        box = (MARGEM, 300, W - MARGEM, 900)
+        _cartao(img, box)
+        d = ImageDraw.Draw(img)
+        if heroi.get("_img") is not None:
+            t = caber(heroi["_img"], box[2] - box[0] - 90, box[3] - box[1] - 90)
+            img.paste(t, (box[0] + (box[2] - box[0] - t.width) // 2, box[1] + (box[3] - box[1] - t.height) // 2))
+        if heroi.get("desconto"):
+            _selo_desconto(d, box[2] - 40, box[1] + 30, 118, f"-{heroi['desconto']}%", self.hi, PRETO)
+        pill(d, box[0] + 28, box[1] + 28, f"#{heroi['numero']}", fonte("Bold", 40), PRETO, BRANCO)
+
+        # os outros produtos em miniatura
+        outros = [o for o in com_foto if o is not heroi][:3]
+        if outros:
+            lado, gap = 236, 36
+            total = len(outros) * lado + (len(outros) - 1) * gap
+            x = (W - total) // 2
+            y = 950
+            for o in outros:
+                _cartao(img, (x, y, x + lado, y + lado), raio=32)
+                t = caber(o["_img"], lado - 36, lado - 36)
+                img.paste(t, (x + (lado - t.width) // 2, y + (lado - t.height) // 2))
+                d = ImageDraw.Draw(img)
+                if o.get("desconto"):
+                    pill(d, x + 10, y + 10, f"-{o['desconto']}%", fonte("Bold", 28), self.hi, PRETO, pad_x=14, pad_y=8)
+                x += lado + gap
+        n = len(ofertas)
+        f = fonte("Bold", 36)
+        rod = f"{n} hand-picked deal{'s' if n > 1 else ''}  •  swipe"
+        tw = d.textlength(rod, font=f)
+        x0 = (W - tw - 60) / 2
+        d.text((x0, H - 100), rod, font=f, fill=BRANCO)
+        seta(d, x0 + tw + 20, H - 75, self.hi)
+        return img
+
+    def produto(self, o):
+        img, d = self._base()
+        self._marca(d, y=56)
+        box = (MARGEM, 120, W - MARGEM, 820)
+        _cartao(img, box)
+        d = ImageDraw.Draw(img)
+        if o.get("_img") is not None:
+            t = caber(o["_img"], box[2] - box[0] - 90, box[3] - box[1] - 90)
+            img.paste(t, (box[0] + (box[2] - box[0] - t.width) // 2, box[1] + (box[3] - box[1] - t.height) // 2))
+        else:
+            f = fonte("Bold", 48)
+            texto_centro(d, (box[1] + box[3]) / 2 - 30, "photo at link", f, (180, 180, 180))
+        pill(d, box[0] + 28, box[1] + 28, f"#{o['numero']}", fonte("Bold", 40), PRETO, BRANCO)
+        if o.get("desconto"):
+            _selo_desconto(d, box[2] - 40, box[1] + 30, 108, f"-{o['desconto']}%", self.hi, PRETO)
+
+        y = 858
+        if o.get("loja"):
+            d.text((MARGEM, y), o["loja"].upper(), font=fonte("Bold", 28), fill=BRANCO)
+            y += 42
+        f_nome = fonte("Bold", 46)
+        for linha in quebrar(d, o["produto"], f_nome, W - 2 * MARGEM, max_linhas=2):
+            d.text((MARGEM, y), linha, font=f_nome, fill=BRANCO)
+            y += 60
+        y += 16
+        f_por = fonte("Bold", 92)
+        preco = moeda(o["preco_por"])
+        tw = d.textlength(preco, font=f_por)
+        d.rounded_rectangle([MARGEM, y, MARGEM + tw + 64, y + 128], radius=28, fill=BRANCO)
+        d.text((MARGEM + 32, y + 4), preco, font=f_por, fill=self.c2)
+        if o.get("preco_de") and o["preco_de"] > o["preco_por"]:
+            f_de = fonte("Medium", 38)
+            x = MARGEM + tw + 96
+            txt = moeda(o["preco_de"])
+            d.text((x, y + 16), "was", font=fonte("Medium", 28), fill=BRANCO)
+            d.text((x, y + 52), txt, font=f_de, fill=BRANCO)
+            d.line([x, y + 76, x + d.textlength(txt, font=f_de), y + 76], fill=BRANCO, width=4)
+        y += 150
+        selos(d, o, MARGEM, y, [(PRETO, self.hi), (BRANCO, PRETO), (PRETO, BRANCO)])
+        link = f"{self.site}/{o['numero']}"
+        f = fonte_que_cabe(d, link, "Bold", 36, W - 2 * MARGEM - 260)
+        d.text((MARGEM, H - 92), link, font=f, fill=BRANCO)
+        f2 = fonte("Medium", 30)
+        d.text((W - MARGEM - d.textlength("or link in bio", font=f2), H - 86), "or link in bio", font=f2, fill=self.hi)
+        return img
+
+    def final(self, ofertas):
+        img, d = self._base()
+        self._marca(d)
+        d.text((MARGEM, 200), "See one", font=fonte("Bold", 116), fill=BRANCO)
+        d.text((MARGEM, 336), "you like?", font=fonte("Bold", 116), fill=self.hi)
+        y = 570
+        f = fonte("Medium", 44)
+        for i, l in enumerate(["Tap the link in our bio", "Pick the deal number"], 1):
+            d.text((MARGEM, y), f"{i}.", font=fonte("Bold", 44), fill=self.hi)
+            d.text((MARGEM + 60, y), l, font=f, fill=BRANCO)
+            y += 80
+        url = f"{self.site}/number"
+        box = (MARGEM, y + 20, W - MARGEM, y + 120)
+        _cartao(img, box, raio=24)
+        d = ImageDraw.Draw(img)
+        fu = fonte_que_cabe(d, url, "Bold", 42, W - 2 * MARGEM - 80)
+        d.text((MARGEM + 30, y + 44), url, font=fu, fill=self.c2)
+        self._rodape_final(d, BRANCO, BRANCO, cor_link=self.hi)
+        return img
+
+
+ESTILOS = {"classico": Slides, "claro": SlidesClaro, "laranja": SlidesLaranja, "colorido": SlidesColorido}
 
 
 def estilo_do_horario(cfg: dict) -> str:

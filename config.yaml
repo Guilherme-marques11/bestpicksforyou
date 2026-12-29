@@ -19,15 +19,14 @@ site_url: "https://guilherme-marques11.github.io/bestpicksforyou"   # trocar par
 
 # Horários dos posts (Brasília). Disparos automáticos fora destas janelas
 # (até 90 min depois de cada horário) são ignorados.
-horarios_brasilia: ["10:07", "14:07", "19:07"]
+horarios_brasilia: ["19:07"]   # 1 post por dia
 
 # Um design diferente para cada post do dia (mesmas cores da marca).
 # Chave = a partir de que hora (Brasília) vale cada design.
 #   classico = fundo preto | claro = fundo creme com faixa preta | laranja = fundo laranja
+#   colorido = degradê vivo que muda todo dia, produto em destaque na capa
 estilos_por_horario:
-  "0": "classico"
-  "12": "claro"
-  "17": "laranja"
+  "0": "colorido"
 
 # Links que aparecem nos posts. Vazio = usa o site do GitHub (site_url).
 # Quando a página /deals do bestpicksforyou.com estiver no ar, preencha:

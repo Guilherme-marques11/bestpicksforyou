@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 157,
+  "proximo_numero": 158,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2652,6 +2652,22 @@
       "numero": 156,
       "preparado_em": "2026-12-28T17:07:23.556048-05:00",
       "postado_em": "2026-12-28T17:08:19.628003-05:00"
+    },
+    "B0CKMC1BGB": {
+      "produto": "Adidas Men's Lite Racer Adapt 7.0",
+      "preco_de": 70.0,
+      "preco_por": 35.0,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0CKMC1BGB?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/3199KLnJzDL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0CKMC1BGB",
+      "categoria": "shoes",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 157,
+      "preparado_em": "2026-12-29T08:07:40.941540-05:00"
     }
   }
 }

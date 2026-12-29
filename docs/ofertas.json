@@ -1,6 +1,19 @@
 {
- "atualizado_em": "2026-12-28T17:08:19.642418-05:00",
+ "atualizado_em": "2026-12-29T08:07:42.153519-05:00",
  "ofertas": [
+  {
+   "numero": 157,
+   "produto": "Adidas Men's Lite Racer Adapt 7.0",
+   "preco_de": 70.0,
+   "preco_por": 35.0,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/3199KLnJzDL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CKMC1BGB?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-29T08:07:40.941540-05:00"
+  },
   {
    "numero": 156,
    "produto": "HUGGIES Bodysuit",
@@ -2186,6 +2199,7 @@
   "153": "https://www.amazon.com/dp/B0CLQYKPNJ?tag=bestpicks06bb-20",
   "154": "https://www.amazon.com/dp/B01H7HOS2Y?tag=bestpicks06bb-20",
   "155": "https://www.amazon.com/dp/B07VWBQ2XV?tag=bestpicks06bb-20",
-  "156": "https://www.amazon.com/dp/B0GYGB2HS9?tag=bestpicks06bb-20"
+  "156": "https://www.amazon.com/dp/B0GYGB2HS9?tag=bestpicks06bb-20",
+  "157": "https://www.amazon.com/dp/B0CKMC1BGB?tag=bestpicks06bb-20"
  }
 }

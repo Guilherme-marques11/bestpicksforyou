@@ -4,14 +4,28 @@
  "nome": "After Christmas",
  "inicio": "2026-12-26",
  "fim": "2026-12-31",
- "titulo": "After Christmas Amazon Deals 2026: 16 Picks Worth a Look",
+ "titulo": "After Christmas Amazon Deals 2026: 17 Picks Worth a Look",
  "descricao": "Every Amazon deal we hand-picked for After Christmas 2026, with discounts up to 64%.",
  "intro": [
   "The week after Christmas is a great time to pick up what you didn't get as a gift. These are the Amazon deals we found between Christmas and New Year's Eve.",
-  "We collected the 16 deals we posted between December 26, 2026 and December 31, 2026. This page keeps growing while the event lasts.",
+  "We collected the 17 deals we posted between December 26, 2026 and December 31, 2026. This page keeps growing while the event lasts.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
  ],
  "ofertas": [
+  {
+   "numero": 157,
+   "produto": "Adidas Men's Lite Racer Adapt 7.0",
+   "preco_de": 70.0,
+   "preco_por": 35.0,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/3199KLnJzDL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CKMC1BGB?tag=bestpicks06bb-20",
+   "categoria": "shoes",
+   "termina_em": null,
+   "postado_em": "2026-12-29T08:07:41.987414-05:00"
+  },
   {
    "numero": 156,
    "produto": "HUGGIES Bodysuit",
@@ -238,6 +252,7 @@
   }
  ],
  "dias": [
+  "amazon-deals-december-29-2026",
   "amazon-deals-december-28-2026",
   "amazon-deals-december-27-2026",
   "amazon-deals-december-26-2026"

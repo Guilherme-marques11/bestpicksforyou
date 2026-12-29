@@ -1,0 +1,35 @@
+{
+ "slug": "amazon-deals-december-29-2026",
+ "tipo": "dia",
+ "data": "2026-12-29",
+ "titulo": "Amazon Deals for December 29, 2026: 1 Hand-Picked Discounts",
+ "descricao": "1 Amazon deals we hand-picked on December 29, 2026, up to 50% off.",
+ "intro": [
+  "These are the 1 Amazon deals we shared on Instagram and Facebook on Tuesday, December 29, 2026, across shoes.",
+  "The biggest discount of the day was Adidas Men's Lite Racer Adapt 7.0 at 50% off the list price.",
+  "You'll also find them in our After Christmas deals roundup.",
+  "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
+ ],
+ "ofertas": [
+  {
+   "numero": 157,
+   "produto": "Adidas Men's Lite Racer Adapt 7.0",
+   "preco_de": 70.0,
+   "preco_por": 35.0,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/3199KLnJzDL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CKMC1BGB?tag=bestpicks06bb-20",
+   "categoria": "shoes",
+   "termina_em": null,
+   "postado_em": "2026-12-29T08:07:41.987414-05:00"
+  }
+ ],
+ "ocasioes": [
+  {
+   "slug": "after-christmas-deals-2026",
+   "nome": "After Christmas"
+  }
+ ]
+}

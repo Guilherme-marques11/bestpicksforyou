@@ -74,6 +74,23 @@ class CreatorsAPI:
             raise ErroAmazon(f"searchItems falhou ({r.status_code}): {r.text[:300]}")
         return (r.json().get("searchResult") or {}).get("items") or []
 
+    def itens(self, asins: list[str]) -> list[dict]:
+        """getItems: dados de ASINs escolhidos (até 10 por chamada)."""
+        espera = 1.1 - (time.time() - self._ultima)
+        if espera > 0:
+            time.sleep(espera)
+        corpo = {"partnerTag": self.tag, "marketplace": self.marketplace, "resources": RECURSOS,
+                 "itemIds": asins[:10], "itemIdType": "ASIN"}
+        r = requests.post(f"{API}/getItems", json=corpo, timeout=40, headers={
+            "Authorization": f"Bearer {self.token}",
+            "Content-Type": "application/json",
+            "x-marketplace": self.marketplace,
+        })
+        self._ultima = time.time()
+        if r.status_code >= 400:
+            raise ErroAmazon(f"getItems falhou ({r.status_code}): {r.text[:300]}")
+        return (r.json().get("itemsResult") or {}).get("items") or []
+
 
 # ---------- conversão da resposta da Amazon para o formato de oferta ----------
 
@@ -96,7 +113,7 @@ def titulo_curto(t: str, limite: int = 70) -> str:
     return t
 
 
-def para_oferta(item: dict) -> dict | None:
+def para_oferta(item: dict, exigir_desconto: bool = True) -> dict | None:
     listagens = (item.get("offersV2") or {}).get("listings") or []
     if not listagens:
         return None
@@ -111,7 +128,7 @@ def para_oferta(item: dict) -> dict | None:
     if not por:
         return None
     pct = (preco.get("savings") or {}).get("percentage") or desconto_pct(de, por)
-    if not pct:
+    if not pct and exigir_desconto:
         return None
     titulo = ((item.get("itemInfo") or {}).get("title") or {}).get("displayValue") or ""
     imagem = (((item.get("images") or {}).get("primary") or {}).get("large") or {}).get("url", "")
@@ -122,7 +139,7 @@ def para_oferta(item: dict) -> dict | None:
         "produto": titulo_curto(titulo),
         "preco_de": de if de and de > por else None,
         "preco_por": por,
-        "desconto": int(pct),
+        "desconto": int(pct or 0),
         "link": link,
         "imagem": imagem,
         "loja": "Amazon",
@@ -176,3 +193,16 @@ def buscar_ofertas(cfg: dict, dia_do_ano: int, ja_usados: set[str]) -> list[dict
             escolhidas += 1
         print(f"Amazon: '{b['palavras']}' -> {len(itens)} itens, {len(melhores)} aproveitáveis")
     return sorted(achadas.values(), key=lambda x: x["desconto"], reverse=True)
+
+
+def buscar_por_asins(cfg: dict, asins: list[str]) -> list[dict]:
+    """Post especial: os ASINs escolhidos, na ordem dada, com preço da própria Amazon."""
+    api = CreatorsAPI(cfg["ofertas"]["amazon_tag"], cfg["amazon"].get("marketplace", "www.amazon.com"))
+    por_asin = {}
+    for it in api.itens(asins):
+        o = para_oferta(it, exigir_desconto=False)
+        if o:
+            por_asin[o["asin"]] = o
+        else:
+            print(f"[aviso] ASIN {it.get('asin')} sem preço/oferta disponível agora; ficou de fora")
+    return [por_asin[a] for a in asins if a in por_asin]

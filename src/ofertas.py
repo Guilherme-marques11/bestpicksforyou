@@ -91,6 +91,10 @@ def _usadas_recentemente(cfg: dict, estado: dict) -> set[str]:
 
 
 def candidatas(cfg: dict, estado: dict) -> list[dict]:
+    especiais = [x.strip() for x in os.environ.get("ASINS_ESPECIAIS", "").split(",") if x.strip()]
+    if especiais:  # post especial (disparo manual com ASINs escolhidos)
+        from . import amazon
+        return amazon.buscar_por_asins(cfg, especiais)
     fonte = cfg["ofertas"].get("fonte", "planilha")
     usadas = _usadas_recentemente(cfg, estado)
     lista: list[dict] = []

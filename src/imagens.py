@@ -654,7 +654,9 @@ class SlidesColorido(SlidesClaro):
     def capa(self, ofertas, quando):
         img, d = self._base()
         self._marca(d, y=56)
-        d.text((MARGEM, 100), "TODAY'S DEALS", font=fonte("Bold", 92), fill=BRANCO)
+        import os
+        titulo = os.environ.get("TITULO_CAPA", "").strip().upper() or "TODAY'S DEALS"
+        d.text((MARGEM, 100), titulo, font=fonte_que_cabe(d, titulo, "Bold", 92, W - 2 * MARGEM), fill=BRANCO)
         d.text((MARGEM, 215), data_extenso(quando), font=fonte("Medium", 38), fill=BRANCO)
 
         com_foto = [o for o in ofertas if o.get("_img") is not None]

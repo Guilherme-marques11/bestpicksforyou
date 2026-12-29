@@ -21,6 +21,8 @@ GANCHOS_PADRAO = [
 
 
 def gancho(cfg: dict, ofertas: list[dict], dia_do_ano: int) -> str:
+    if os.environ.get("ABERTURA_LEGENDA", "").strip():  # frase de abertura escolhida no disparo manual
+        return os.environ["ABERTURA_LEGENDA"].strip()
     chave = os.environ.get("ANTHROPIC_API_KEY", "").strip()
     if cfg["legenda"].get("usar_claude") and chave:
         try:

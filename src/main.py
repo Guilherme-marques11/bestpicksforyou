@@ -52,7 +52,12 @@ def preparar() -> bool:
     estado = carregar_estado()
     # O agendamento do GitHub às vezes atrasa ou pula. Cada horário tem um disparo
     # reserva 40 min depois; se o principal já postou, o reserva não faz nada.
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" or os.environ.get("DISPARO_AGENDADO") == "1":
+    # Disparos do cron-job.org chegam como workflow_dispatch com modo_teste=false; por isso
+    # todo disparo real (que não seja um post especial com ASINs escolhidos) respeita os horários.
+    especial = bool(os.environ.get("ASINS_ESPECIAIS", "").strip())
+    agendado = (os.environ.get("GITHUB_EVENT_NAME") == "schedule" or os.environ.get("DISPARO_AGENDADO") == "1"
+                or (not modo_teste() and not especial))
+    if agendado:
         if not dentro_da_janela(cfg):
             print("Fora dos horários de post (o agendamento chegou muito atrasado); não vai postar.")
             return False

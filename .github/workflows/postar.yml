@@ -10,6 +10,18 @@ on:
         description: "Só gerar (não publicar nas redes)"
         type: boolean
         default: true
+      asins:
+        description: "Post especial: ASINs separados por vírgula (vazio = ofertas normais)"
+        type: string
+        default: ""
+      titulo_capa:
+        description: "Título da capa no post especial (ex.: BOB AND BRAD PICKS)"
+        type: string
+        default: ""
+      abertura:
+        description: "Primeira frase da legenda no post especial (vazio = automática)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -24,6 +36,9 @@ env:
   SITE_URL: ${{ vars.SITE_URL }}   # vazio = usa o site_url do config.yaml
   OFERTAS_CSV_URL: ${{ secrets.OFERTAS_CSV_URL }}
   MODO_TESTE: ${{ github.event_name == 'workflow_dispatch' && inputs.modo_teste && '1' || '' }}
+  ASINS_ESPECIAIS: ${{ inputs.asins }}
+  TITULO_CAPA: ${{ inputs.titulo_capa }}
+  ABERTURA_LEGENDA: ${{ inputs.abertura }}
 
 jobs:
   preparar:

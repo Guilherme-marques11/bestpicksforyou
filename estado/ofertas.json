@@ -1,5 +1,5 @@
 {
-  "proximo_numero": 161,
+  "proximo_numero": 162,
   "ofertas": {
     "B0HMD3SSKC": {
       "produto": "Smart Watch for Women with Flashlight/2 Straps/Heart Rate/Sleep…",
@@ -2720,6 +2720,22 @@
       "numero": 160,
       "preparado_em": "2026-12-29T17:07:41.646533-05:00",
       "postado_em": "2026-12-29T17:08:27.681592-05:00"
+    },
+    "B0BTY2WQWN": {
+      "produto": "Yesteel Hug Ring Gifts for Granddaughter Daughter",
+      "preco_de": 59.99,
+      "preco_por": 29.99,
+      "desconto": 50,
+      "link": "https://www.amazon.com/dp/B0BTY2WQWN?tag=bestpicks06bb-20",
+      "imagem": "https://m.media-amazon.com/images/I/41RWdhzXqLL._SL500_.jpg",
+      "loja": "Amazon",
+      "cupom": "",
+      "asin": "B0BTY2WQWN",
+      "categoria": "clothing",
+      "termina_em": null,
+      "so_prime": false,
+      "numero": 161,
+      "preparado_em": "2026-12-30T17:07:22.117053-05:00"
     }
   }
 }

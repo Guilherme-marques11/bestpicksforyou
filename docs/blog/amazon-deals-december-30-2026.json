@@ -1,0 +1,35 @@
+{
+ "slug": "amazon-deals-december-30-2026",
+ "tipo": "dia",
+ "data": "2026-12-30",
+ "titulo": "Amazon Deals for December 30, 2026: 1 Hand-Picked Discounts",
+ "descricao": "1 Amazon deals we hand-picked on December 30, 2026, up to 50% off.",
+ "intro": [
+  "These are the 1 Amazon deals we shared on Instagram and Facebook on Wednesday, December 30, 2026, across clothing.",
+  "The biggest discount of the day was Yesteel Hug Ring Gifts for Granddaughter Daughter at 50% off the list price.",
+  "You'll also find them in our After Christmas deals roundup.",
+  "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
+ ],
+ "ofertas": [
+  {
+   "numero": 161,
+   "produto": "Yesteel Hug Ring Gifts for Granddaughter Daughter",
+   "preco_de": 59.99,
+   "preco_por": 29.99,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41RWdhzXqLL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0BTY2WQWN?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-30T17:07:24.067649-05:00"
+  }
+ ],
+ "ocasioes": [
+  {
+   "slug": "after-christmas-deals-2026",
+   "nome": "After Christmas"
+  }
+ ]
+}

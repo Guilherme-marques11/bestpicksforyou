@@ -4,14 +4,28 @@
  "nome": "After Christmas",
  "inicio": "2026-12-26",
  "fim": "2026-12-31",
- "titulo": "After Christmas Amazon Deals 2026: 20 Picks Worth a Look",
+ "titulo": "After Christmas Amazon Deals 2026: 21 Picks Worth a Look",
  "descricao": "Every Amazon deal we hand-picked for After Christmas 2026, with discounts up to 64%.",
  "intro": [
   "The week after Christmas is a great time to pick up what you didn't get as a gift. These are the Amazon deals we found between Christmas and New Year's Eve.",
-  "We collected the 20 deals we posted between December 26, 2026 and December 31, 2026. This page keeps growing while the event lasts.",
+  "We collected the 21 deals we posted between December 26, 2026 and December 31, 2026. This page keeps growing while the event lasts.",
   "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
  ],
  "ofertas": [
+  {
+   "numero": 161,
+   "produto": "Yesteel Hug Ring Gifts for Granddaughter Daughter",
+   "preco_de": 59.99,
+   "preco_por": 29.99,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41RWdhzXqLL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0BTY2WQWN?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-30T17:07:24.067649-05:00"
+  },
   {
    "numero": 160,
    "produto": "Levi's Women's Ribcage Straight Ankle Jeans",
@@ -294,6 +308,7 @@
   }
  ],
  "dias": [
+  "amazon-deals-december-30-2026",
   "amazon-deals-december-29-2026",
   "amazon-deals-december-28-2026",
   "amazon-deals-december-27-2026",

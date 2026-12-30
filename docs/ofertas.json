@@ -1,6 +1,19 @@
 {
- "atualizado_em": "2026-12-29T17:08:27.710794-05:00",
+ "atualizado_em": "2026-12-30T17:07:24.386095-05:00",
  "ofertas": [
+  {
+   "numero": 161,
+   "produto": "Yesteel Hug Ring Gifts for Granddaughter Daughter",
+   "preco_de": 59.99,
+   "preco_por": 29.99,
+   "desconto": 50,
+   "cupom": null,
+   "termina_em": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41RWdhzXqLL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0BTY2WQWN?tag=bestpicks06bb-20",
+   "postado_em": "2026-12-30T17:07:22.117053-05:00"
+  },
   {
    "numero": 158,
    "produto": "UGG Women's Classic Micro Boot",
@@ -2242,6 +2255,7 @@
   "157": "https://www.amazon.com/dp/B0CKMC1BGB?tag=bestpicks06bb-20",
   "158": "https://www.amazon.com/dp/B0DPRDX7ZS?tag=bestpicks06bb-20",
   "159": "https://www.amazon.com/dp/B08D1116YN?tag=bestpicks06bb-20",
-  "160": "https://www.amazon.com/dp/B09N65JFVG?tag=bestpicks06bb-20"
+  "160": "https://www.amazon.com/dp/B09N65JFVG?tag=bestpicks06bb-20",
+  "161": "https://www.amazon.com/dp/B0BTY2WQWN?tag=bestpicks06bb-20"
  }
 }

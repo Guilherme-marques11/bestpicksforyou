@@ -1,0 +1,77 @@
+{
+ "slug": "amazon-deals-december-31-2026",
+ "tipo": "dia",
+ "data": "2026-12-31",
+ "titulo": "Amazon Deals for December 31, 2026: 4 Hand-Picked Discounts",
+ "descricao": "4 Amazon deals we hand-picked on December 31, 2026, up to 53% off.",
+ "intro": [
+  "These are the 4 Amazon deals we shared on Instagram and Facebook on Thursday, December 31, 2026, across clothing, electronics and tools.",
+  "The biggest discount of the day was Levi's Men's 505 Regular Fit Jeans at 53% off the list price.",
+  "You'll also find them in our After Christmas deals roundup.",
+  "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
+ ],
+ "ofertas": [
+  {
+   "numero": 162,
+   "produto": "Levi's Men's 505 Regular Fit Jeans",
+   "preco_de": 74.95,
+   "preco_por": 34.98,
+   "desconto": 53,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31NUEs3WYjL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B08BF8MK8G?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2026-12-31T17:07:22.469622-05:00"
+  },
+  {
+   "numero": 163,
+   "produto": "JBL Tune 530BT",
+   "preco_de": 59.95,
+   "preco_por": 29.95,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41Q12y1rNXL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0GHY4PR3N?tag=bestpicks06bb-20",
+   "categoria": "electronics",
+   "termina_em": null,
+   "postado_em": "2026-12-31T17:07:22.469622-05:00"
+  },
+  {
+   "numero": 164,
+   "produto": "Beats Solo 4 On-Ear Headphones",
+   "preco_de": 199.95,
+   "preco_por": 99.0,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31NEn54gv5L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CZPLV566?tag=bestpicks06bb-20",
+   "categoria": "electronics",
+   "termina_em": null,
+   "postado_em": "2026-12-31T17:07:22.469622-05:00"
+  },
+  {
+   "numero": 165,
+   "produto": "JOYROOM 9 Pack Magnetic Cable Clips",
+   "preco_de": 19.99,
+   "preco_por": 9.99,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41ebUhGvhHL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0CH159ZNT?tag=bestpicks06bb-20",
+   "categoria": "tools",
+   "termina_em": null,
+   "postado_em": "2026-12-31T17:07:22.469622-05:00"
+  }
+ ],
+ "ocasioes": [
+  {
+   "slug": "after-christmas-deals-2026",
+   "nome": "After Christmas"
+  }
+ ]
+}

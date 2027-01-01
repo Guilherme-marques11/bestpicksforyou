@@ -1,6 +1,19 @@
 {
- "atualizado_em": "2026-12-31T17:07:23.358511-05:00",
+ "atualizado_em": "2027-01-01T17:07:20.859965-05:00",
  "dias": [
+  {
+   "slug": "amazon-deals-january-1-2027",
+   "tipo": "dia",
+   "data": "2027-01-01",
+   "titulo": "Amazon Deals for January 1, 2027: 5 Hand-Picked Discounts",
+   "descricao": "5 Amazon deals we hand-picked on January 1, 2027, up to 62% off.",
+   "total": 5,
+   "maior_desconto": 62,
+   "imagem": "https://m.media-amazon.com/images/I/31ABZqGGQ8L._SL500_.jpg",
+   "ocasioes": [
+    "new-year-deals-2027"
+   ]
+  },
   {
    "slug": "amazon-deals-december-31-2026",
    "tipo": "dia",
@@ -210,6 +223,19 @@
  ],
  "ocasioes": [
   {
+   "slug": "new-year-deals-2027",
+   "tipo": "ocasiao",
+   "nome": "New Year",
+   "inicio": "2027-01-01",
+   "fim": "2027-01-10",
+   "titulo": "New Year Amazon Deals 2027: 5 Picks Worth a Look",
+   "descricao": "Every Amazon deal we hand-picked for New Year 2027, with discounts up to 62%.",
+   "total": 5,
+   "maior_desconto": 62,
+   "ativa": true,
+   "imagem": "https://m.media-amazon.com/images/I/51Q0Ags4kBL._SL500_.jpg"
+  },
+  {
    "slug": "after-christmas-deals-2026",
    "tipo": "ocasiao",
    "nome": "After Christmas",
@@ -219,7 +245,7 @@
    "descricao": "Every Amazon deal we hand-picked for After Christmas 2026, with discounts up to 64%.",
    "total": 25,
    "maior_desconto": 64,
-   "ativa": true,
+   "ativa": false,
    "imagem": "https://m.media-amazon.com/images/I/41ebUhGvhHL._SL500_.jpg"
   },
   {
@@ -238,11 +264,6 @@
  ],
  "proximas": [
   {
-   "nome": "New Year",
-   "inicio": "2027-01-01",
-   "fim": "2027-01-10"
-  },
-  {
    "nome": "Valentine's Day",
    "inicio": "2027-02-01",
    "fim": "2027-02-14"
@@ -256,6 +277,11 @@
    "nome": "Memorial Day",
    "inicio": "2027-05-24",
    "fim": "2027-05-31"
+  },
+  {
+   "nome": "Father's Day",
+   "inicio": "2027-06-06",
+   "fim": "2027-06-20"
   }
  ]
 }

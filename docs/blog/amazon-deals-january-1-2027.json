@@ -1,0 +1,91 @@
+{
+ "slug": "amazon-deals-january-1-2027",
+ "tipo": "dia",
+ "data": "2027-01-01",
+ "titulo": "Amazon Deals for January 1, 2027: 5 Hand-Picked Discounts",
+ "descricao": "5 Amazon deals we hand-picked on January 1, 2027, up to 62% off.",
+ "intro": [
+  "These are the 5 Amazon deals we shared on Instagram and Facebook on Friday, January 1, 2027, across clothing, video games, shoes and toys.",
+  "The biggest discount of the day was Columbia Men's Voodoo Falls 590 Turbodown II Jacket at 62% off the list price.",
+  "You'll also find them in our New Year deals roundup.",
+  "Amazon prices change often. Every link opens the product on Amazon, where you can see today's price before you buy."
+ ],
+ "ofertas": [
+  {
+   "numero": 166,
+   "produto": "Columbia Men's Voodoo Falls 590 Turbodown II Jacket",
+   "preco_de": 160.0,
+   "preco_por": 61.55,
+   "desconto": 62,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31ABZqGGQ8L._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0DWX9HVK5?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2027-01-01T17:07:19.950751-05:00"
+  },
+  {
+   "numero": 167,
+   "produto": "adidas Mens 3-Stripes Tricot Regular Fit Open Hem Sportswear Track…",
+   "preco_de": 45.0,
+   "preco_por": 22.5,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/31ANTz9-oJL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0D22RGQQS?tag=bestpicks06bb-20",
+   "categoria": "clothing",
+   "termina_em": null,
+   "postado_em": "2027-01-01T17:07:19.950751-05:00"
+  },
+  {
+   "numero": 168,
+   "produto": "EA Sports Madden NFL 27",
+   "preco_de": 69.99,
+   "preco_por": 34.97,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/61i4mpAfgRL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0H2K3RD7C?tag=bestpicks06bb-20",
+   "categoria": "video-games",
+   "termina_em": null,
+   "postado_em": "2027-01-01T17:07:19.950751-05:00"
+  },
+  {
+   "numero": 169,
+   "produto": "JENN ARDOR Comfortable Red Slip on Dress Shoes for Women Round Toe…",
+   "preco_de": 45.99,
+   "preco_por": 22.99,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/41gNvp4ltkL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0FCYCRB1M?tag=bestpicks06bb-20",
+   "categoria": "shoes",
+   "termina_em": "2027-01-09T17:00:00.000Z",
+   "postado_em": "2027-01-01T17:07:19.950751-05:00"
+  },
+  {
+   "numero": 170,
+   "produto": "Asmodee Spot It! Classic Card Game",
+   "preco_de": 10.99,
+   "preco_por": 5.5,
+   "desconto": 50,
+   "cupom": null,
+   "loja": "Amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51Q0Ags4kBL._SL500_.jpg",
+   "link": "https://www.amazon.com/dp/B0D51F42SW?tag=bestpicks06bb-20",
+   "categoria": "toys",
+   "termina_em": null,
+   "postado_em": "2027-01-01T17:07:19.950751-05:00"
+  }
+ ],
+ "ocasioes": [
+  {
+   "slug": "new-year-deals-2027",
+   "nome": "New Year"
+  }
+ ]
+}
